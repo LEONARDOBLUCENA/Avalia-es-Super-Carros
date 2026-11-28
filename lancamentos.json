@@ -18150,5 +18150,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-27T18:08:31.472Z",
     "confirmed_at": null
+  },
+  {
+    "id": "7e07f197-0e8b-4de9-8a5c-969356347f22",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Elisa volz gimenes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-28T21:16:34.252Z",
+    "confirmed_at": null
   }
 ]
