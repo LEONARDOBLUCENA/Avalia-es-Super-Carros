@@ -18172,5 +18172,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T13:11:17.320Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5b1bbe23-3103-4f83-9bb4-b4f67ce0291b",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Rosângela Vieira Costa",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T13:11:34.399Z",
+    "confirmed_at": null
   }
 ]
