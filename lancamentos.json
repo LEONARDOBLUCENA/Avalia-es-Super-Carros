@@ -18337,5 +18337,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T23:18:43.608Z",
     "confirmed_at": null
+  },
+  {
+    "id": "4dc3de0c-cd59-4942-977f-6615786e6bb6",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Mateus Port",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T23:24:23.440Z",
+    "confirmed_at": null
   }
 ]
