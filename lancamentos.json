@@ -18326,5 +18326,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T21:15:29.305Z",
     "confirmed_at": null
+  },
+  {
+    "id": "c0e6b0b8-75a1-450d-9ee4-cf5c9a2dd8d6",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Tiago Port",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T23:18:43.608Z",
+    "confirmed_at": null
   }
 ]
