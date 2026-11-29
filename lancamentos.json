@@ -18205,5 +18205,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T14:06:27.309Z",
     "confirmed_at": null
+  },
+  {
+    "id": "cadb582d-0a6d-4041-8107-461fddb17df9",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Ramires Bruno",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T14:06:42.393Z",
+    "confirmed_at": null
   }
 ]
