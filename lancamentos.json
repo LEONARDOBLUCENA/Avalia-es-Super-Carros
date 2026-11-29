@@ -18348,5 +18348,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T23:24:23.440Z",
     "confirmed_at": null
+  },
+  {
+    "id": "3d4c29ca-6476-47b9-a917-bba24c4534e9",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Prime video",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T23:30:54.794Z",
+    "confirmed_at": null
   }
 ]
