@@ -18293,5 +18293,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T16:12:46.299Z",
     "confirmed_at": null
+  },
+  {
+    "id": "06b19053-dec7-462b-8c11-bf7636ae086a",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Enzo Carneiro",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T21:07:35.212Z",
+    "confirmed_at": null
   }
 ]
