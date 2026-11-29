@@ -18183,5 +18183,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T13:11:34.399Z",
     "confirmed_at": null
+  },
+  {
+    "id": "bcee36ee-2a1f-4fec-9477-79f60464da72",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Edson Rodrigues",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T14:06:12.605Z",
+    "confirmed_at": null
   }
 ]
