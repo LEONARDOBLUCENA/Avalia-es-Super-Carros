@@ -18238,5 +18238,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-29T14:37:01.645Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1b8060b9-f763-488a-9a43-1bbed12bdbf3",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Gabriela Tavares",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-29T14:44:38.471Z",
+    "confirmed_at": null
   }
 ]
