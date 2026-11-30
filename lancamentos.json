@@ -18653,11 +18653,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Stefany Lopes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KTGQwWldkR3Q0WkhSd2NrTkRVM2RXWTFsUllWRRAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-30T17:49:09.264Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-11-30T19:23:00.259Z"
   },
   {
     "id": "b7787251-2a65-447e-9122-2b931d0b4fe8",
