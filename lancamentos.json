@@ -18321,11 +18321,13 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Davi Nascimento",
-    "status": "confirmado",
+    "status": "rejeitado",
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsNWJsQm9PRmx5UWw4eFlrRktjbVJ1ZFhGRVVrRRAB",
     "mes_referencia": "2026-09",
     "created_at": "2026-11-29T21:15:29.305Z",
-    "confirmed_at": "2026-11-30T19:21:03.431Z"
+    "confirmed_at": "2026-11-30T19:21:03.431Z",
+    "rejected_at": "2026-11-30T19:21:16.523Z",
+    "rejected_review_id": null
   },
   {
     "id": "c0e6b0b8-75a1-450d-9ee4-cf5c9a2dd8d6",
