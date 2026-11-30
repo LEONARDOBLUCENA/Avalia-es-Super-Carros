@@ -18735,5 +18735,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-30T20:03:04.326Z",
     "confirmed_at": null
+  },
+  {
+    "id": "701cdc14-5c5c-4a01-860d-0ad20df157ad",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Kelly velho",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-30T20:05:48.832Z",
+    "confirmed_at": null
   }
 ]
