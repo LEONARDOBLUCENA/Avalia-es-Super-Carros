@@ -18708,10 +18708,10 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Emiliano Souza",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwS0xWZ3dkVzVtZFZOb2NsQlJjekpQTjJ4c2IxRRAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-30T18:08:06.542Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-11-30T19:22:07.617Z"
   }
 ]
