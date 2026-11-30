@@ -18686,11 +18686,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Artur Corrêa Haito",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5UWFqWk5aMjVLZVRGU1pHZGhTSEZvYW1sRlZIYxAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-30T18:05:06.147Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-11-30T19:22:31.394Z"
   },
   {
     "id": "07cefe28-6df2-4d1a-af26-72a3522c842e",
