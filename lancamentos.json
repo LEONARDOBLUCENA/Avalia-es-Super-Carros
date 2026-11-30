@@ -18623,5 +18623,16 @@
     "mes_referencia": null,
     "created_at": "2026-11-30T17:48:14.036Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d92e4395-582b-4e1d-92af-0422f5f745b9",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Gabriel Magalhaes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-11-30T17:48:27.652Z",
+    "confirmed_at": null
   }
 ]
