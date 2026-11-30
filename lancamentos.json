@@ -18510,11 +18510,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Clarissa Martins",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4eFJTMHliMk01VG5WVFRuaDJibU10V0V4bE9GRRAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-30T17:41:01.405Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-11-30T19:25:34.076Z"
   },
   {
     "id": "55fd6887-d2c9-4c51-8b87-c01c689806b7",
