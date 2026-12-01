@@ -18823,5 +18823,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-01T04:15:16.103Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ee2f0b2b-3b52-48c1-b0a5-1bb8db077e33",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Paulo Virgilio Lima",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-01T04:16:03.128Z",
+    "confirmed_at": null
   }
 ]
