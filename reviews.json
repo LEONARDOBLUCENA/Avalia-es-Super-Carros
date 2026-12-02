@@ -1,5 +1,54 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BNGVIQm1Va3RqWjFBMlVGbGhZVUp0VldnMmNFRRAB",
+    "author_name": "Alexandra Fortuna",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-02T00:53:50.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toTlgwWmlXWFZ1U2pCNE1YZHRSamhQZEhGdVpsRRAB",
+    "author_name": "Daniele Belchior",
+    "rating": 5,
+    "review_text": "Maravilhoso, porém os preços são altos",
+    "review_time": "2026-12-01T22:34:07.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkVWQwdHFVblV3T1RkMFNVVlBjRVZEZVZGTVVWRRAB",
+    "author_name": "Ana Paula dos Anjos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-01T21:02:44.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taUGIwcG9NMGhSWDB4NFdtMWxja2xsYm5sVmFYYxAB",
+    "author_name": "Pierre Santos",
+    "rating": 5,
+    "review_text": "É lindo. Mas não saí gastando menos de 800 pila.",
+    "review_time": "2026-12-01T18:53:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Jd1ZXOXdhakZHTFVoNWIzVlhXRkYzYzFJMWRIYxAB",
+    "author_name": "Raizila Silva gomes",
+    "rating": 5,
+    "review_text": "Tem carros maravilhosos como o Audi rs6 e até um supra!",
+    "review_time": "2026-12-01T14:40:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kwdFlVUjJSVlUwWlhsR1RXMUZXVEZtVVVWT2IwRRAB",
+    "author_name": "Facundo Agustin",
+    "rating": 5,
+    "review_text": "¡Un lugar impresionante para los amantes de los autos! Tiene una colección increíble de vehículos y modelos espectaculares. Aunque no hice ninguna actividad, recorrer el lugar y ver los autos de cerca ya vale la pena. Muy recomendable para visitar en Gramado.",
+    "review_time": "2026-12-01T09:19:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KbmVFUkJhbXRsZVdGSlVsUlFXakU0UW1SVVdsRRAB",
+    "author_name": "Luis carlos oliveira Da silva",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-01T08:52:00.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkQlgwMTBNa3ByVEdabE5tZFJWak0zZFc1ME9HYxAB",
     "author_name": "Jennifer Oliveira",
     "rating": 5,
