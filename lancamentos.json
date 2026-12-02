@@ -18422,11 +18422,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Augusto Felipe",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210R1owNTVWMlUxYlZCTldHSkRSM2RRVGkxaFozYxAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-30T14:04:54.186Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T18:03:47.664Z"
   },
   {
     "id": "dfc43df5-5b46-4de5-a987-8c1677a46c6c",
