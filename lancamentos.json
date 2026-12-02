@@ -18356,11 +18356,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Prime video",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5bGRETkpSbkJVY2prMU4wSnpOVUZuYVZaVFZWRRAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-29T23:30:54.794Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T17:56:54.079Z"
   },
   {
     "id": "307ea875-3a64-4abf-85b5-93688db324a7",
