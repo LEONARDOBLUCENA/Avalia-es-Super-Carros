@@ -18334,11 +18334,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Tiago Port",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oTk15MTVSMDltWVRrdGNGbEJTR3hJU0dKdFQwRRAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-29T23:18:43.608Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T17:48:56.884Z"
   },
   {
     "id": "4dc3de0c-cd59-4942-977f-6615786e6bb6",
