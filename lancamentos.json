@@ -18822,11 +18822,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Marco celso Franco de Freitas",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WdGRIaFhVV3BLVHpNMFNUaDNaR2hJZERGVmNsRRAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-12-01T04:15:16.103Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T18:58:42.913Z"
   },
   {
     "id": "ee2f0b2b-3b52-48c1-b0a5-1bb8db077e33",
