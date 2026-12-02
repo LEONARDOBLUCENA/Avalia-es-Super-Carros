@@ -18347,11 +18347,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Mateus Port",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsTmFXZElTMUpEYUZKNVZtY3pRV2xVU2kxMVdYYxAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-29T23:24:23.440Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T18:55:34.253Z"
   },
   {
     "id": "3d4c29ca-6476-47b9-a917-bba24c4534e9",
