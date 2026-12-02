@@ -18455,11 +18455,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Marques Santos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wMGFEazBiRTlwY1VKZlVscEdjVkIwTkZnME4zYxAB",
+    "mes_referencia": "2026-11",
     "created_at": "2026-11-30T15:51:44.182Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T18:04:19.279Z"
   },
   {
     "id": "5ccdd7f2-18a1-4d8a-89d7-481b2d9a0b0f",
