@@ -18867,5 +18867,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-02T18:49:26.602Z",
     "confirmed_at": null
+  },
+  {
+    "id": "cee0af7a-b841-492b-b47c-a2898a0ba13b",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "r a empreendimentos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-02T18:49:38.539Z",
+    "confirmed_at": null
   }
 ]
