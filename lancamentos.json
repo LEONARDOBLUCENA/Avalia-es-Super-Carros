@@ -18855,11 +18855,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Raizila Silva Gomes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Jd1ZXOXdhakZHTFVoNWIzVlhXRkYzYzFJMWRIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-01T15:14:36.548Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-02T18:59:15.455Z"
   },
   {
     "id": "0ebefd48-8ea4-4538-a4ab-af88c468db81",
