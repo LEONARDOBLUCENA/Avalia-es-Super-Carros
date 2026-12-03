@@ -19080,5 +19080,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T23:21:17.090Z",
     "confirmed_at": null
+  },
+  {
+    "id": "baaa95ef-203a-48b2-9960-98dcaab1183c",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Gean Carvalho",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T23:21:47.193Z",
+    "confirmed_at": null
   }
 ]
