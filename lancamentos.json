@@ -19003,5 +19003,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T20:44:50.687Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ee465826-c0ca-464e-a40d-83f472ead5de",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Mathias Castro",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T20:44:59.619Z",
+    "confirmed_at": null
   }
 ]
