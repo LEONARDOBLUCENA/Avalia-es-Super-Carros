@@ -19135,5 +19135,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T23:25:13.060Z",
     "confirmed_at": null
+  },
+  {
+    "id": "9273eaa5-07bc-4098-b0a2-54dd74357f57",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Luisa Coqueiro Arena",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T23:28:03.357Z",
+    "confirmed_at": null
   }
 ]
