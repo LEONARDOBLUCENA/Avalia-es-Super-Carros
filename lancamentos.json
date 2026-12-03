@@ -19036,5 +19036,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T23:17:13.808Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d6c94d72-187a-4af0-9886-aa9bce9e8111",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Sandrine Schenckel",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T23:18:29.792Z",
+    "confirmed_at": null
   }
 ]
