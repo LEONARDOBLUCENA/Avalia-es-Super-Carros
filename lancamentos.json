@@ -18910,11 +18910,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Ana Mendes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xremJERmtOek5yYm5kZlMwaG5ka3AzUlZCMVRYYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T12:42:20.473Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-03T15:11:55.966Z"
   },
   {
     "id": "3bd95850-59fe-4718-b1b5-77c50df3b7d4",
