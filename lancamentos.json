@@ -18888,11 +18888,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Barú Eventos & JM vajillas",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5VGJIZDBWMUJpVjNsblVGQmFiRjlyU3pKR1QzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T12:41:47.613Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-03T15:11:37.416Z"
   },
   {
     "id": "5e139400-491d-4417-bdbd-c470905a6946",
