@@ -18877,11 +18877,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "r a empreendimentos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KNlowNDBXaTFYTlZWblREQXdUbVZoWkZsNFVFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-02T18:49:38.539Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-03T15:11:28.366Z"
   },
   {
     "id": "caa751f0-639c-4382-89f9-cc2330daeb0b",
