@@ -19047,5 +19047,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T23:18:29.792Z",
     "confirmed_at": null
+  },
+  {
+    "id": "38611a8d-74b7-4921-a237-8451e806635c",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Matheus limberger",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T23:19:44.411Z",
+    "confirmed_at": null
   }
 ]
