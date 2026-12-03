@@ -18970,5 +18970,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T20:42:51.296Z",
     "confirmed_at": null
+  },
+  {
+    "id": "299c292f-7ff0-4f40-bd5b-6e011950342e",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Victor Crespo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T20:43:37.150Z",
+    "confirmed_at": null
   }
 ]
