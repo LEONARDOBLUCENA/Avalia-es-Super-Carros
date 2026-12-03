@@ -18959,5 +18959,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T20:42:04.358Z",
     "confirmed_at": null
+  },
+  {
+    "id": "296ab4a8-b1e3-4516-a383-dda884c62d6d",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Luisa Coqueiro Arena",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T20:42:51.296Z",
+    "confirmed_at": null
   }
 ]
