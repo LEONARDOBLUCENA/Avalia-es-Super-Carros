@@ -18937,5 +18937,16 @@
     "mes_referencia": "2026-12",
     "created_at": "2026-12-03T12:42:42.914Z",
     "confirmed_at": "2026-12-03T15:12:17.014Z"
+  },
+  {
+    "id": "7fbfc36d-87fe-4355-b3f6-bd7b283543e5",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Winicius Vale",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T20:41:53.233Z",
+    "confirmed_at": null
   }
 ]
