@@ -18921,11 +18921,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Ana Paula Gebrim",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OTGRFNXphRVZoYVhodU16ZGpWelZ2VTBaMmMyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T12:42:31.799Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-03T15:12:04.510Z"
   },
   {
     "id": "db7c12eb-b0f4-48fe-ad4f-364772dec692",
