@@ -1,5 +1,68 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5VGJIZDBWMUJpVjNsblVGQmFiRjlyU3pKR1QzYxAB",
+    "author_name": "Barú Eventos & JM vajillas",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T00:43:27.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwelVqZzBRMHRvVEcweVdXZEhibHBUTm5oTFptYxAB",
+    "author_name": "Vanderlino Silva de jesus",
+    "rating": 5,
+    "review_text": "Excelente !!!!correspondeu às espectativas.",
+    "review_time": "2026-12-02T21:31:30.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMGVHVlVRV3BXUjJNeWFsaElVMFZvY2taMVdsRRAB",
+    "author_name": "Lusa - O Corretor de Imóveis",
+    "rating": 3,
+    "review_text": "",
+    "review_time": "2026-12-02T18:36:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KNlowNDBXaTFYTlZWblREQXdUbVZoWkZsNFVFRRAB",
+    "author_name": "r a empreendimentos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-02T18:03:43.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWNlkxcHBhMVJ1TmswMVFUQm5SVVpGTjFSVVVGRRAB",
+    "author_name": "Bruno Perrout",
+    "rating": 5,
+    "review_text": "Excelente experiência e atendimento! Super recomendo",
+    "review_time": "2026-12-02T16:13:55.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xremJERmtOek5yYm5kZlMwaG5ka3AzUlZCMVRYYxAB",
+    "author_name": "Ana Mendes",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-02T14:53:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aalRYTmlTakZCUW5GRlJHbEJURlF5T0Rkb1FXYxAB",
+    "author_name": "Yago",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-02T13:57:48.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OTGRFNXphRVZoYVhodU16ZGpWelZ2VTBaMmMyYxAB",
+    "author_name": "Ana Paula Gebrim",
+    "rating": 5,
+    "review_text": "Excelente",
+    "review_time": "2026-12-02T13:56:34.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGVFUyMWZNa2xHWDBWYWFUQldiV1pvTUhCd1gzYxAB",
+    "author_name": "Thiago de Souza Gomes",
+    "rating": 2,
+    "review_text": "Carros bonitos, mas não vale o valor.",
+    "review_time": "2026-12-02T12:30:14.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BNGVIQm1Va3RqWjFBMlVGbGhZVUp0VldnMmNFRRAB",
     "author_name": "Alexandra Fortuna",
     "rating": 5,
