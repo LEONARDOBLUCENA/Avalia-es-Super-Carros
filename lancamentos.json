@@ -19113,5 +19113,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T23:22:50.309Z",
     "confirmed_at": null
+  },
+  {
+    "id": "47a460da-3aa2-4775-991f-9dcbddea0fec",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Marilene Correia",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T23:23:28.726Z",
+    "confirmed_at": null
   }
 ]
