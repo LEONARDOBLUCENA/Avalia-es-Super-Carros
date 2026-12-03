@@ -18904,5 +18904,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T12:42:09.122Z",
     "confirmed_at": null
+  },
+  {
+    "id": "a6a79ee8-8bc0-4059-af65-09c3436ca8bb",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Ana Mendes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T12:42:20.473Z",
+    "confirmed_at": null
   }
 ]
