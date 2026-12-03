@@ -19102,5 +19102,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-03T23:22:27.537Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e276fa43-a5ff-4dce-8a41-9ef67617dfc9",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Elaine Garcia",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-03T23:22:50.309Z",
+    "confirmed_at": null
   }
 ]
