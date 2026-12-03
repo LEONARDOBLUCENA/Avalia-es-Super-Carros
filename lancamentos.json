@@ -18899,11 +18899,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Vanderlino Silva de jesus",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwelVqZzBRMHRvVEcweVdXZEhibHBUTm5oTFptYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T12:42:09.122Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-03T15:11:47.108Z"
   },
   {
     "id": "a6a79ee8-8bc0-4059-af65-09c3436ca8bb",
