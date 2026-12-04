@@ -19190,5 +19190,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-04T14:51:42.639Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2c75329b-e266-4ac5-a7d9-9c340ceabfeb",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Juliana Moraes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-04T22:32:48.069Z",
+    "confirmed_at": null
   }
 ]
