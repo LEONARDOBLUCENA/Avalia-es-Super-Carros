@@ -19179,5 +19179,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-04T14:48:12.744Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2a543ace-1486-4317-959b-a19f257c3a74",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "poliana kethleen",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-04T14:51:42.639Z",
+    "confirmed_at": null
   }
 ]
