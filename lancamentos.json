@@ -19157,5 +19157,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-04T02:29:08.597Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ee858b86-18b5-437b-a7fd-e223f34b7a04",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Ghiovana Cardodo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-04T14:46:59.108Z",
+    "confirmed_at": null
   }
 ]
