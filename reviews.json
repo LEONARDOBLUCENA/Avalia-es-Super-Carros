@@ -1,5 +1,194 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kUFNHVkJVMHBuTUc1d2NHaGFiMTlVVDFZdFJVRRAB",
+    "author_name": "Ghiovana Cardodo",
+    "rating": 5,
+    "review_text": "Excelente atendimento",
+    "review_time": "2026-12-04T14:45:54.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kTFpHSTBjbHBXVVhGUmRXODJPRUU1WjA1NWRVRRAB",
+    "author_name": "Brian Codeço",
+    "rating": 5,
+    "review_text": "Excelente atendimento",
+    "review_time": "2026-12-04T14:45:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsU2RHdDRPVzFUWXpkNGJUSXdVMlZLYVhaUVowRRAB",
+    "author_name": "Luis felipe Maraschin",
+    "rating": 5,
+    "review_text": "Foi muito boa experiência os carros são bem rápidas, O atendimento é perfeito muito bom",
+    "review_time": "2026-12-04T14:33:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twQ1Jra3pURzg1U0Uxc2VUbFlORGxIU0VSaGVGRRAB",
+    "author_name": "poliana kethleen",
+    "rating": 5,
+    "review_text": "Legal",
+    "review_time": "2026-12-04T14:28:05.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aMFNWVmpXbFZWVWt4VFFtVkdVM1pXVFRCeWFFRRAB",
+    "author_name": "Jhonatan Henrique",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-04T14:18:59.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205V2J6bHhXRTV6UWpGNFRFVmZVMkpmVW1oamRHYxAB",
+    "author_name": "Érika Momo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-04T14:18:51.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pORU1qWkhUMWN4UWxJd2JsTTNkVXgzVG5kRk1uYxAB",
+    "author_name": "Rafaella Jordana",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-04T14:13:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WV2RHRXdhbFZWTW1ZNE1sUldURmxOYWs1QmNXYxAB",
+    "author_name": "Ulisses Linhares",
+    "rating": 4,
+    "review_text": "Excelente experiência! A Super Carros, em Gramado/RS, é um lugar muito legal e interessante para quem gosta de carros esportivos. O ambiente é atrativo, conta com uma grande variedade de veículos e oferece um ótimo atendimento. Outro destaque são os simuladores de corrida, que proporcionam uma experiência divertida e diferenciada aos visitantes. Vale muito a pena conhecer, principalmente para os apaixonados pelo mundo automobilístico. Recomendo a visita!",
+    "review_time": "2026-12-03T22:37:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tObU1ETTNhbVpyTXpSNlpscE9RVEI0WTNwdmIwRRAB",
+    "author_name": "Larissa Souza",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T21:39:09.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGamVUWkZRemhaYkU5MGEwUjFUSEo2TlcxSWVuYxAB",
+    "author_name": "Marilene Correa",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T21:09:03.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWc1FrUTNiMWxSTVZwS04xTkplSGxDVkVOS1dsRRAB",
+    "author_name": "Elaine Garcia",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T21:08:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5dGJrUkljWE4zVTIwdE5tSkVOR2RuWmxKS2NsRRAB",
+    "author_name": "Winicius Vale",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T20:29:58.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ORVZscGtTR2xwUjI5emRFVjRUWHBYWms5d1YxRRAB",
+    "author_name": "Katiuscia Santos de Oliveira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T20:07:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210cFJGVm1PSGt5YkVkR1pVVndhSEF0WWtscWQzYxAB",
+    "author_name": "Luana Nunes",
+    "rating": 5,
+    "review_text": "Lugar incrível,objetivo vim todo ano para esta experiência",
+    "review_time": "2026-12-03T19:16:20.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGd2RHZFBhMUJQZFVVMmJXWkphV0p1WTBKUVJYYxAB",
+    "author_name": "vinicius augusto",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T19:16:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ocVUzaHFNSE5hTUVjNGVsZzFVa00yTm1sVU5IYxAB",
+    "author_name": "Luisa Coqueiro Arena",
+    "rating": 5,
+    "review_text": "Foi incrível!!!",
+    "review_time": "2026-12-03T17:20:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pVelZFVmtTMmxuWVVsQmNrSkJWRzVTUzJFNE1sRRAB",
+    "author_name": "Paula Leles Barbosa",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T17:04:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KRmVWZFdUbGxZTUZwWlIzazNTUzA0TkdrMGVVRRAB",
+    "author_name": "Lucas Lima",
+    "rating": 5,
+    "review_text": "Para quem é fã de carros é excelente. Atenção a mais para o atendimento da Regiane.",
+    "review_time": "2026-12-03T16:37:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prelpGbFRkRk5tVm5KdmJIWkRkbFpJWkRRNVprRRAB",
+    "author_name": "Giovanna Nunes Giovanna Nunes",
+    "rating": 5,
+    "review_text": "Regiane atendimento maravilhoso",
+    "review_time": "2026-12-03T16:18:00.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pJelNuZGlaell4Wkdjek1UZFNOMmM0U1ZaV1MyYxAB",
+    "author_name": "Victor Crespo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T16:16:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKbFdXbFJTRWRpTFU0NVRWZGpjRlJNUlhOck1YYxAB",
+    "author_name": "Matheus Limberger",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T15:50:51.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kRmJYTjJhM2xKYWxaWGFtZFdRbUptUms4eVdVRRAB",
+    "author_name": "Maria Helena R. S. M. Lima",
+    "rating": 5,
+    "review_text": "Lorraine é otima vendedora",
+    "review_time": "2026-12-03T15:50:43.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201UmFsOTVVa0kyTFROdmMyNVhUbk16ZEd0VWRsRRAB",
+    "author_name": "Mathias Castro",
+    "rating": 5,
+    "review_text": "Excelente atendimento e ambiente . Coisa de outroo mundo . Perfeita experiência",
+    "review_time": "2026-12-03T15:17:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toa1RtWnFSRjlXVGpVemFsaG1kblJqUVhOaVprRRAB",
+    "author_name": "Milena Brito",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T15:04:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tacGJqUnpZekZqU21SUU1XeGxTalp2UTFGUVIxRRAB",
+    "author_name": "Luis Gustavo Abreu",
+    "rating": 5,
+    "review_text": "Sensacional",
+    "review_time": "2026-12-03T14:55:08.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aTWVHZFpiV053YzI5bVNWRmFWVXd6ZWxKdUxYYxAB",
+    "author_name": "Sandrine Schenckel",
+    "rating": 5,
+    "review_text": "Otima",
+    "review_time": "2026-12-03T14:36:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKVE5qWlZNM1poWkZOcE9XRnFaalZhYmpCNlRtYxAB",
+    "author_name": "Jane Souza",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-03T13:58:33.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5VGJIZDBWMUJpVjNsblVGQmFiRjlyU3pKR1QzYxAB",
     "author_name": "Barú Eventos & JM vajillas",
     "rating": 5,
