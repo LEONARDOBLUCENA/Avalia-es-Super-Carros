@@ -19201,5 +19201,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-04T22:32:48.069Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ede5947b-6f4c-4ae5-9e5e-856c209f52d2",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Diego Dianezi",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-04T22:33:05.860Z",
+    "confirmed_at": null
   }
 ]
