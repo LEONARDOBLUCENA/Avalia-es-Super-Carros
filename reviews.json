@@ -1,5 +1,103 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aSmVrcGFWMEpoV1VjelJqZG5VMFZWUmxNM2NuYxAB",
+    "author_name": "Fla Brandieri",
+    "rating": 5,
+    "review_text": "Experiência maravilhosa, equipe muito atenciosa amamos",
+    "review_time": "2026-12-05T17:58:00.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OVWMzcGlXVEI0YTBkNmRYUnNVM055YjFSNFRHYxAB",
+    "author_name": "Thaiane Oliveira",
+    "rating": 5,
+    "review_text": "Fomos muito bem atendidos,a atendente Isabelly foi maravilhosa com meu filho",
+    "review_time": "2026-12-05T16:27:21.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSb1NWSXdVblpMWjJSWlNrZDZSbEpyY0hkcmNWRRAB",
+    "author_name": "Elizangela Fsousa",
+    "rating": 5,
+    "review_text": "Atendimento impecável de todos.",
+    "review_time": "2026-12-05T14:55:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sdk1qUXdOVWxJZHpsNGFXeFZYMUpFTWtaTk9FRRAB",
+    "author_name": "Luiz Felipe Alves da Silva",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-05T14:52:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SeWFIZGlWMGQ1ZFVwUFlXODRWR0pJUmxkS09FRRAB",
+    "author_name": "Evelyn Matos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-05T14:26:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SQmQxVjFVVmxaYUZCcVVrZFNRekEwZFdOalYxRRAB",
+    "author_name": "Batera Militar Músico",
+    "rating": 5,
+    "review_text": "Experiência única. Primeira vez na vida andando em uma Ferrari Califórnia.",
+    "review_time": "2026-12-05T13:47:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oYWVHVm1OakJzTmpKalYzaDNOVGN3V2tWMWFIYxAB",
+    "author_name": "Matheus Lacerda",
+    "rating": 2,
+    "review_text": "Para quem aprecia supercarros, o local oferece uma proposta interessante. No entanto, embora compreendamos que se trata de um empreendimento comercial, a abordagem de vendas logo na chegada é bastante cansativa e excessiva. São oferecidos diversos serviços e experiências adicionais, sem que os respectivos valores sejam apresentados de maneira clara e objetiva.<br><br>A comunicação é confusa, dificultando a compreensão do custo total da experiência. Para quem pretende visitar o estabelecimento, recomendo solicitar uma explicação detalhada de cada item e confirmar o valor final antes de contratar qualquer serviço adicional.<br><br>Além disso, tivemos uma experiência particularmente frustrante e preocupante no simulador de Fórmula 1. O volante apresentava uma peça visivelmente quebrada, expondo uma ponta metálica cortante. Durante o movimento automático do volante, essa peça acabou causando um corte no pulso da minha esposa. Felizmente, o ferimento foi superficial, mas o acidente poderia ter tido consequências muito mais graves.<br><br>É inadmissível que um equipamento nessas condições permaneça disponível para utilização pelo público, especialmente considerando que se trata de uma das experiências de maior valor oferecidas pelo estabelecimento. A manutenção dos equipamentos e a segurança dos clientes deveriam ser prioridades.<br><br>De modo geral, o local possui uma proposta atrativa, mas precisa melhorar significativamente a transparência comercial, a qualidade do atendimento e, sobretudo, os protocolos de segurança. Infelizmente, esses problemas comprometeram bastante a nossa experiência.",
+    "review_time": "2026-12-05T01:10:51.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWSGNYVm5XbW81TjE4MVFXVlJRVVZIWTNaUWMxRRAB",
+    "author_name": "Danielly Aparecida",
+    "rating": 5,
+    "review_text": "Atendimento excelente, funcionários cordiais e experiência impecável. Super recomendo",
+    "review_time": "2026-12-04T21:09:05.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOaWFVUnJSVjl1UlU5cVkwSlVNV2hWV25CemRsRRAB",
+    "author_name": "Ruana Gonçalves",
+    "rating": 5,
+    "review_text": "Incrível a experiência dentro da super carros! Quem tiver a oportunidade precisa conhecer!",
+    "review_time": "2026-12-04T21:03:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wTmQxaERNaTAwTTFsaVJuRlNObVpXYjBGa1MxRRAB",
+    "author_name": "Rita Costa Moreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-04T20:51:33.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WR1pFZFlkMlIyZVU5T01WSm1SMVJuYmtKMVFWRRAB",
+    "author_name": "JURACIARA LIRA",
+    "rating": 4,
+    "review_text": "Espaço  bom.",
+    "review_time": "2026-12-04T20:35:54.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xacGEyMVRabXhyTkZSTlVsVk9VRkpKV1ZGTWNYYxAB",
+    "author_name": "Max Engenharia",
+    "rating": 5,
+    "review_text": "Foi maravilhoso",
+    "review_time": "2026-12-04T19:19:12.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tzM2IwZzBjMVZFZUVaR2F6VnhiVTU0UWxkU09VRRAB",
+    "author_name": "Diego Dianezi",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-04T18:59:17.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21FelN6QlNXVUp3WnpGcVRVeGtUVE5VUzBGb2NGRRAB",
+    "author_name": "Juliana Moraes",
+    "rating": 5,
+    "review_text": "Gostei",
+    "review_time": "2026-12-04T18:51:09.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kUFNHVkJVMHBuTUc1d2NHaGFiMTlVVDFZdFJVRRAB",
     "author_name": "Ghiovana Cardodo",
     "rating": 5,
