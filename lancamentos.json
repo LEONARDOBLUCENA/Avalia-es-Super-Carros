@@ -19245,5 +19245,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T21:57:47.080Z",
     "confirmed_at": null
+  },
+  {
+    "id": "9b33271b-4777-46b3-b7a0-463555ea86c6",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Ana Lais luz",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T21:58:17.120Z",
+    "confirmed_at": null
   }
 ]
