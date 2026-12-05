@@ -19366,5 +19366,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T23:12:19.435Z",
     "confirmed_at": null
+  },
+  {
+    "id": "55c854bb-ad94-4a36-988b-10687b2949a5",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Luis Felipe Alves da Silva",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T23:13:25.479Z",
+    "confirmed_at": null
   }
 ]
