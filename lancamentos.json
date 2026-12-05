@@ -19256,5 +19256,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T21:58:17.120Z",
     "confirmed_at": null
+  },
+  {
+    "id": "669cceb8-d9a7-4173-8014-d84371102e12",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Elizangela Fsousa",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T21:59:54.836Z",
+    "confirmed_at": null
   }
 ]
