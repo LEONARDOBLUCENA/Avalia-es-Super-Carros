@@ -19300,5 +19300,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T23:09:01.096Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f00a47d4-454c-40b4-af2f-9dc2ad59f02a",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Rita Costa Moreira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T23:09:35.143Z",
+    "confirmed_at": null
   }
 ]
