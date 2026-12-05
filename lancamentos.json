@@ -19223,5 +19223,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T14:27:44.241Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5b1dea11-aeb6-46da-b68a-f56369e5cb57",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Batera militar músico",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T18:51:16.465Z",
+    "confirmed_at": null
   }
 ]
