@@ -19267,5 +19267,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T21:59:54.836Z",
     "confirmed_at": null
+  },
+  {
+    "id": "8cb6b810-0548-4401-99b2-5b950e3892a9",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Silvana Carvalho",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T22:00:27.766Z",
+    "confirmed_at": null
   }
 ]
