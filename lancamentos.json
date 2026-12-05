@@ -19311,5 +19311,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T23:09:35.143Z",
     "confirmed_at": null
+  },
+  {
+    "id": "10e4d8f5-ff99-4823-8c9e-19253f482c15",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Ruana Gonçalves",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T23:10:03.660Z",
+    "confirmed_at": null
   }
 ]
