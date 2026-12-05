@@ -19234,5 +19234,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-05T18:51:16.465Z",
     "confirmed_at": null
+  },
+  {
+    "id": "cd2e7037-c20c-4c12-a7b9-8fc7a51035ed",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Carla Gabriela Pereira Souza Santana",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-05T21:57:47.080Z",
+    "confirmed_at": null
   }
 ]
