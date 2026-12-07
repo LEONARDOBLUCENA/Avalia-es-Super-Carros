@@ -19399,5 +19399,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-07T22:35:45.354Z",
     "confirmed_at": null
+  },
+  {
+    "id": "59fdedf6-58de-4a0f-ba77-d71a79aa48b5",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Luciene Rocha",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-07T22:35:54.078Z",
+    "confirmed_at": null
   }
 ]
