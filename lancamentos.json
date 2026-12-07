@@ -19443,5 +19443,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-07T22:37:53.075Z",
     "confirmed_at": null
+  },
+  {
+    "id": "10bdc988-c79b-44ca-a5a5-89f31d102868",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Marques Silveira Advocacia",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-07T22:38:15.142Z",
+    "confirmed_at": null
   }
 ]
