@@ -19421,5 +19421,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-07T22:36:19.594Z",
     "confirmed_at": null
+  },
+  {
+    "id": "17565130-56ac-4805-b38d-5bdb5066af59",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Rafael Gilvânia",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-07T22:36:41.565Z",
+    "confirmed_at": null
   }
 ]
