@@ -19410,5 +19410,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-07T22:35:54.078Z",
     "confirmed_at": null
+  },
+  {
+    "id": "4523ff0e-c233-420a-b490-ac863a059455",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Gilvânia Carvalho de Oliveira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-07T22:36:19.594Z",
+    "confirmed_at": null
   }
 ]
