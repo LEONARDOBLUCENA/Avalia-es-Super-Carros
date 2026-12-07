@@ -19388,5 +19388,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-07T22:35:30.088Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2d5f8a50-990d-4d1d-91a1-2fe5f465a759",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Tauane Silva",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-07T22:35:45.354Z",
+    "confirmed_at": null
   }
 ]
