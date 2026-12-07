@@ -19432,5 +19432,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-07T22:36:41.565Z",
     "confirmed_at": null
+  },
+  {
+    "id": "fc666353-0bf0-49b9-83ee-3471f4d39454",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Marco Antônio Siqueira Donula",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-07T22:37:53.075Z",
+    "confirmed_at": null
   }
 ]
