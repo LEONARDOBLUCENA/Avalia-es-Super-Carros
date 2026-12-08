@@ -19380,11 +19380,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luis Felipe Alves da Silva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sdk1qUXdOVWxJZHpsNGFXeFZYMUpFTWtaTk9FRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-05T23:13:25.479Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:09:35.246Z"
   },
   {
     "id": "3bb1c5b0-e9e4-43d0-917c-bf3a518242da",
