@@ -19666,10 +19666,10 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Paloma Valoes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aM1RHcFpWek0xVUdKSFlqbDFhRmxZT0daaFRuYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-08T17:40:21.411Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T18:41:29.717Z"
   }
 ]
