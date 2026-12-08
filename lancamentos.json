@@ -19539,5 +19539,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:29:55.457Z",
     "confirmed_at": null
+  },
+  {
+    "id": "3b55b6b3-012d-4cd6-a5c1-c7d37bfb54ed",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Carlos Alves",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:30:24.328Z",
+    "confirmed_at": null
   }
 ]
