@@ -19660,5 +19660,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:35:56.435Z",
     "confirmed_at": null
+  },
+  {
+    "id": "c81b7be6-9551-46cd-a25b-41b2ea8ceef3",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Paloma Valoes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:40:21.411Z",
+    "confirmed_at": null
   }
 ]
