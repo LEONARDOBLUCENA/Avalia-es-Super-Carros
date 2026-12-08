@@ -18965,11 +18965,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luisa Coqueiro Arena",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ocVUzaHFNSE5hTUVjNGVsZzFVa00yTm1sVU5IYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T20:42:51.296Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:42:49.894Z"
   },
   {
     "id": "299c292f-7ff0-4f40-bd5b-6e011950342e",
