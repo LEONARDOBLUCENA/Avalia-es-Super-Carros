@@ -19226,11 +19226,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Evelyn Matos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SeWFIZGlWMGQ1ZFVwUFlXODRWR0pJUmxkS09FRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-05T14:27:44.241Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:06:10.071Z"
   },
   {
     "id": "5b1dea11-aeb6-46da-b68a-f56369e5cb57",
