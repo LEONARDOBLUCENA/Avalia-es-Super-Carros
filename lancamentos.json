@@ -19572,5 +19572,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:31:04.276Z",
     "confirmed_at": null
+  },
+  {
+    "id": "767fbb6f-828a-4ef3-92bf-3df2655ae259",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Fabrina Campos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:31:11.794Z",
+    "confirmed_at": null
   }
 ]
