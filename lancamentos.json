@@ -19616,5 +19616,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:32:10.961Z",
     "confirmed_at": null
+  },
+  {
+    "id": "77f099d7-4add-46d3-8032-120d378eb97c",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Priscilla Brêtas",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:32:29.188Z",
+    "confirmed_at": null
   }
 ]
