@@ -19031,11 +19031,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Jane Souza",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKVE5qWlZNM1poWkZOcE9XRnFaalZhYmpCNlRtYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T23:17:13.808Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:56:52.062Z"
   },
   {
     "id": "d6c94d72-187a-4af0-9886-aa9bce9e8111",
