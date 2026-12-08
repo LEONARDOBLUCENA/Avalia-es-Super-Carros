@@ -19594,5 +19594,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:31:35.435Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5a5b3955-b927-415c-aa82-7ab3177267c0",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Argeu Ribeiro",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:31:48.205Z",
+    "confirmed_at": null
   }
 ]
