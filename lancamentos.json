@@ -19042,11 +19042,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Sandrine Schenckel",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aTWVHZFpiV053YzI5bVNWRmFWVXd6ZWxKdUxYYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T23:18:29.792Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:57:02.122Z"
   },
   {
     "id": "38611a8d-74b7-4921-a237-8451e806635c",
