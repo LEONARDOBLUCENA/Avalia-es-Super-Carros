@@ -19468,11 +19468,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Andre Zanforlin Horta Pereira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1NWJXUmxlWGxrT0ZNMU1FaHVPVXBXYVhaSU9GRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-07T22:39:05.368Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:11:53.176Z"
   },
   {
     "id": "e92eac1e-91d5-43b4-ba8d-0086c96bad5b",
