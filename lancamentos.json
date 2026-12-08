@@ -18976,11 +18976,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Victor Crespo",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pJelNuZGlaell4Wkdjek1UZFNOMmM0U1ZaV1MyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T20:43:37.150Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:43:00.704Z"
   },
   {
     "id": "2cc2b45f-2d18-4e28-924e-006815269838",
