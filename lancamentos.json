@@ -19077,11 +19077,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Lucas Lima",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KRmVWZFdUbGxZTUZwWlIzazNTUzA0TkdrMGVVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T23:21:17.090Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:57:46.570Z"
   },
   {
     "id": "baaa95ef-203a-48b2-9960-98dcaab1183c",
