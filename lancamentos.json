@@ -19605,5 +19605,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:31:48.205Z",
     "confirmed_at": null
+  },
+  {
+    "id": "6db7ec57-d37d-4757-a124-0c99566bc23a",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "ALESSANDRO YUKIO TANNO",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:32:10.961Z",
+    "confirmed_at": null
   }
 ]
