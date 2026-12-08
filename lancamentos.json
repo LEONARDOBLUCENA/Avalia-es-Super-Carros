@@ -19589,11 +19589,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Ana Fontes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twUVYzSlFjMkpYWkVNNWRsWTJOa2xRU1VOSFIyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-08T17:31:35.435Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T18:36:38.300Z"
   },
   {
     "id": "5a5b3955-b927-415c-aa82-7ab3177267c0",
