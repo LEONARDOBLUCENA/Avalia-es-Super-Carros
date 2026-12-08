@@ -19053,11 +19053,13 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Matheus limberger",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-03T23:19:44.411Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-08T14:57:17.546Z",
+    "rejected_review_id": null
   },
   {
     "id": "36b999e0-6ce0-434e-9bbe-e579cba614aa",
