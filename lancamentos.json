@@ -19600,11 +19600,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Argeu Ribeiro",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GaVlrNURPV2RrV2xoQlRuRjJkRUp2Y0dSd2FHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-08T17:31:48.205Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T18:38:31.936Z"
   },
   {
     "id": "6db7ec57-d37d-4757-a124-0c99566bc23a",
