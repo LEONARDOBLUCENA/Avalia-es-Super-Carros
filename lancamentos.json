@@ -19435,11 +19435,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Rafael Gilvânia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KU1RIZDJZWFU1Y25OQ1owazVNV015TjNWSlVHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-07T22:36:41.565Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:11:00.946Z"
   },
   {
     "id": "fc666353-0bf0-49b9-83ee-3471f4d39454",
