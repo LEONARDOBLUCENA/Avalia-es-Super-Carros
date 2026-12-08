@@ -19501,10 +19501,10 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Felipe Bedim",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pObVYyZHlVMlZRTW1reGRFeEVia2t3ZWxkU04yYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-07T22:46:48.990Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:13:43.603Z"
   }
 ]
