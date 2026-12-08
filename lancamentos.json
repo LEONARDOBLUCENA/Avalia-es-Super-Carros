@@ -19160,11 +19160,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luana Nunes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210cFJGVm1PSGt5YkVkR1pVVndhSEF0WWtscWQzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-04T02:29:08.597Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:59:36.292Z"
   },
   {
     "id": "ee858b86-18b5-437b-a7fd-e223f34b7a04",
