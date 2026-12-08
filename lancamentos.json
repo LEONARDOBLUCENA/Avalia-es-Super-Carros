@@ -19578,11 +19578,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Fabrina Campos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paclRURkpZMk0wV2tFM1dsWjVVRU16WjBkRVlVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-08T17:31:11.794Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T18:36:26.952Z"
   },
   {
     "id": "78e8ae74-83bb-4824-8941-cd4253b58763",
