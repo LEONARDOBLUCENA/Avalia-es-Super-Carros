@@ -19413,11 +19413,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luciene Rocha",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201WGNqWlpUREJZT0MxM2JHRnBVVVZHVDNSaVJFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-07T22:35:54.078Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:10:19.093Z"
   },
   {
     "id": "4523ff0e-c233-420a-b490-ac863a059455",
