@@ -19446,11 +19446,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Marco Antônio Siqueira Donula",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaVVNUSnFZVnBRY2tnM2EyTm5Na2xmU1dKTlNrRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-07T22:37:53.075Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:11:15.010Z"
   },
   {
     "id": "10bdc988-c79b-44ca-a5a5-89f31d102868",
