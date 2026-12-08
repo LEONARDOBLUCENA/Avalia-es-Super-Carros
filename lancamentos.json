@@ -19655,11 +19655,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Max Engenharia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xacGEyMVRabXhyTkZSTlVsVk9VRkpKV1ZGTWNYYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-08T17:35:56.435Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T18:40:45.294Z"
   },
   {
     "id": "c81b7be6-9551-46cd-a25b-41b2ea8ceef3",
