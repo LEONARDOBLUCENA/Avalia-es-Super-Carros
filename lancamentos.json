@@ -19270,11 +19270,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Elizangela Fsousa",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSb1NWSXdVblpMWjJSWlNrZDZSbEpyY0hkcmNWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-05T21:59:54.836Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:07:01.480Z"
   },
   {
     "id": "8cb6b810-0548-4401-99b2-5b950e3892a9",
