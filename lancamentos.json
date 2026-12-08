@@ -19649,5 +19649,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-08T17:35:18.014Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5ba1f51c-37f2-40d2-aa94-ca06293d2c90",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Max Engenharia",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-08T17:35:56.435Z",
+    "confirmed_at": null
   }
 ]
