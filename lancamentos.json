@@ -19182,11 +19182,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Brian Codeço",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kTFpHSTBjbHBXVVhGUmRXODJPRUU1WjA1NWRVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-04T14:48:12.744Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:00:02.590Z"
   },
   {
     "id": "2a543ace-1486-4317-959b-a19f257c3a74",
