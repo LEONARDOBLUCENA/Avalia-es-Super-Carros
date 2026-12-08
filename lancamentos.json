@@ -18943,11 +18943,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Winicius Vale",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5dGJrUkljWE4zVTIwdE5tSkVOR2RuWmxKS2NsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T20:41:53.233Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:42:21.045Z"
   },
   {
     "id": "61d37d6c-9790-49ed-a34d-325c1ec61d83",
