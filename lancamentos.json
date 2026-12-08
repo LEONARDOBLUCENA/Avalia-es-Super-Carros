@@ -18998,11 +18998,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Maria Helena R. S. M. Lima",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kRmJYTjJhM2xKYWxaWGFtZFdRbUptUms4eVdVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T20:44:50.687Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:52:52.328Z"
   },
   {
     "id": "ee465826-c0ca-464e-a40d-83f472ead5de",
