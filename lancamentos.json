@@ -19125,11 +19125,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Marilene Correia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGamVUWkZRemhaYkU5MGEwUjFUSEo2TlcxSWVuYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T23:23:28.726Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:58:45.853Z"
   },
   {
     "id": "7907c2b5-4a94-45be-bbea-6c0c682414e2",
