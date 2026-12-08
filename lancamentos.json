@@ -19114,11 +19114,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Elaine Garcia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWc1FrUTNiMWxSTVZwS04xTkplSGxDVkVOS1dsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T23:22:50.309Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:58:34.809Z"
   },
   {
     "id": "47a460da-3aa2-4775-991f-9dcbddea0fec",
