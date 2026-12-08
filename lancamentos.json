@@ -19009,11 +19009,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Mathias Castro",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201UmFsOTVVa0kyTFROdmMyNVhUbk16ZEd0VWRsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-03T20:44:59.619Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T14:56:30.496Z"
   },
   {
     "id": "9701d2ff-cd3f-4603-89cd-dd5786946d5f",
