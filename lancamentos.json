@@ -19147,11 +19147,13 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Luisa Coqueiro Arena",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-03T23:28:03.357Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-08T14:59:18.110Z",
+    "rejected_review_id": null
   },
   {
     "id": "66bb9001-6fb7-4b1c-a5eb-4931b2b0b9ab",
