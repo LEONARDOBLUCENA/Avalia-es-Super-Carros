@@ -19088,11 +19088,13 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Gean Carvalho",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-03T23:21:47.193Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-08T14:58:04.849Z",
+    "rejected_review_id": null
   },
   {
     "id": "e164a798-d920-4f12-a285-6a40ede063c1",
