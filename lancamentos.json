@@ -19545,11 +19545,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Carlos Alves",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aVVF6bDRVVEJZYTBkc1Jua3pSelZFWjFSdWRHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-08T17:30:24.328Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T18:12:47.560Z"
   },
   {
     "id": "61a8f531-5d6e-47ef-b9f4-c10caa089e00",
