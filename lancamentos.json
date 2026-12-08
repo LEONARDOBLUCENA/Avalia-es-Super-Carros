@@ -19204,11 +19204,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Juliana Moraes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21FelN6QlNXVUp3WnpGcVRVeGtUVE5VUzBGb2NGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-04T22:32:48.069Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-08T15:04:42.312Z"
   },
   {
     "id": "ede5947b-6f4c-4ae5-9e5e-856c209f52d2",
