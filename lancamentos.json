@@ -19682,5 +19682,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-10T02:22:59.923Z",
     "confirmed_at": null
+  },
+  {
+    "id": "4f88fa86-ff2d-49f5-8e5a-8a1e321b0542",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Carol santos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-10T02:28:38.849Z",
+    "confirmed_at": null
   }
 ]
