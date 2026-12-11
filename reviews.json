@@ -1,5 +1,47 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Wc2RHdGxVemN4T1hKMFZVMDJSRlZaTlVSMlJHYxAB",
+    "author_name": "Cleber Galvão",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-10T22:22:17.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taWVdVcElNVmxUVmtabE5FOUlTREJ2UkRobGRGRRAB",
+    "author_name": "Ricardo Ribeiro",
+    "rating": 5,
+    "review_text": "Exelente",
+    "review_time": "2026-12-10T22:21:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWcU5FUm1UbFp1VGt4alduRjBlRmh6V1ZsMVMxRRAB",
+    "author_name": "Ygor Ferreira",
+    "rating": 4,
+    "review_text": "Lohane, simpática e com ótimo atendimento.<br>Nos simuladores, tudo ok, atendimento perfeito.<br>Quanto às fotos, importante mais atenção em detalhes como olhos fechados ou detalhes do rosto, que na hora da escolha para pagamento, acaba restando poucas opcoes.<br>No geral, boa experiência!",
+    "review_time": "2026-12-10T21:27:42.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Od1JFUnVXRnBvVFdoMFlrZHdaM2xyYlc0eGRIYxAB",
+    "author_name": "Alberico Souza",
+    "rating": 5,
+    "review_text": "Excelente",
+    "review_time": "2026-12-10T21:10:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WR2RFNXJXRzFvYVVSaE1tWkJRMU5YVjI4MWNGRRAB",
+    "author_name": "Alessandra Resende",
+    "rating": 5,
+    "review_text": "Foi muito boa, recebi um bom atendimento",
+    "review_time": "2026-12-10T16:39:39.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKeGJsZHNOREpEYlhKWFZDMTZVVTFTVEZkdVowRRAB",
+    "author_name": "Deilon Fernandes",
+    "rating": 1,
+    "review_text": "150,00 reais para entrar e jogar 3 voltas em um vídeo game, não tem carros igual antigamente para ver e tirar fotos, e os poucos que tem, não pode entrar ou tocar.",
+    "review_time": "2026-12-10T10:59:56.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1V1JIUndOVXBRVDFaRmFVZHFiUzE0YUVkS1MyYxAB",
     "author_name": "Thiago q",
     "rating": 3,
