@@ -1,5 +1,89 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KWFMzRlZZek42VFUxMVNuaFlWWE5JTXpad1ZHYxAB",
+    "author_name": "Eduardo Mazzoni",
+    "rating": 4,
+    "review_text": "Ótima experiência de dirigir um carro esportivo",
+    "review_time": "2026-12-11T23:29:10.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSb2VWcGhYMU5tUmxkc00wbExiR0UzVnkxVlFYYxAB",
+    "author_name": "Franciele Fiel",
+    "rating": 3,
+    "review_text": "",
+    "review_time": "2026-12-11T22:53:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMU5FRk5hMlpLUkRCSU9FTmZkRGhpYmpsVVZtYxAB",
+    "author_name": "Altair Junior",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-11T20:49:46.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKSGNHODNhMTlUY2tKVVgzVm1VVUpmZW5Oek9FRRAB",
+    "author_name": "Lucas Miranda",
+    "rating": 5,
+    "review_text": "Um excelente atendimento, suporte e passeio, garante fotos",
+    "review_time": "2026-12-11T19:16:07.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21vMVJsZzJWbmhUVWs5NVJWRnFOVTlVZW1oVVNWRRAB",
+    "author_name": "Kelly Dutra",
+    "rating": 5,
+    "review_text": "Perfeito, uma experiência incrível.",
+    "review_time": "2026-12-11T16:46:40.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tRdGMyMXFRMVpyTkUxWFNIcFpjMVZSY0haNGIwRRAB",
+    "author_name": "Daniela Rebrin",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-11T16:20:59.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s0MGVIWTFXVVZKV21kWWRHaElWRGgwZVRSUFZuYxAB",
+    "author_name": "Tassia Priscila",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-11T14:56:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4R1RHUnphVVpNZVdKTFVGTjBaQzFyYTBoMk5uYxAB",
+    "author_name": "Helton Aguiar",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-11T14:56:27.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKc09FUjVjV0pyVVdVeGQySXhiMlY0ZW01bWRuYxAB",
+    "author_name": "Valéria Pimenta Canez",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-11T14:13:09.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWTFowNU1SVEp3VTBvMkxWWXlkMDA0V1RWcE5FRRAB",
+    "author_name": "Vinicius Souza",
+    "rating": 5,
+    "review_text": "Ótimo passeio",
+    "review_time": "2026-12-11T14:13:00.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Cak5XaE1ZVTVhT0VWRFZtbDJXVWRsYzJaUlkzYxAB",
+    "author_name": "Luiz Paulo Dallabrida",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-11T14:11:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taek0xaFFSRlI1ZFhoQlZrSlBTREF6TldWNGVGRRAB",
+    "author_name": "Ivete Figueiro de oliveira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-11T14:09:10.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Wc2RHdGxVemN4T1hKMFZVMDJSRlZaTlVSMlJHYxAB",
     "author_name": "Cleber Galvão",
     "rating": 5,
