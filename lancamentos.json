@@ -19715,5 +19715,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-12T19:44:05.795Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ab3a8309-eaea-4711-9a2b-31c5241ffbe7",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Yasmin Menezes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-12T19:44:24.868Z",
+    "confirmed_at": null
   }
 ]
