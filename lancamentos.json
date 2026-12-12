@@ -19693,5 +19693,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-10T02:28:38.849Z",
     "confirmed_at": null
+  },
+  {
+    "id": "fc88fa91-ebb3-4800-b673-8ebc1f6aa84f",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Eryka 44",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-12T19:43:56.429Z",
+    "confirmed_at": null
   }
 ]
