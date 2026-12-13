@@ -1,5 +1,68 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGdlZ6aHJaRUZFU0dVeFgwSTRSa3BOTTNwcU9YYxAB",
+    "author_name": "Paulo Jair Rodrigues",
+    "rating": 5,
+    "review_text": "Adorei",
+    "review_time": "2026-12-13T01:39:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205eFFqVm9jMkpZY1ZGTkxUVkpNMFpQU214bWIyYxAB",
+    "author_name": "Victor vinicius Silva",
+    "rating": 5,
+    "review_text": "Sensacional! Experiência única e incrível!!",
+    "review_time": "2026-12-12T20:47:08.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSSVNsTnRNRFpQWDNaMldIaHJXVkV3T1RaMWNWRRAB",
+    "author_name": "Eryka 44",
+    "rating": 5,
+    "review_text": "Super indico !!! Atendimento perfeito",
+    "review_time": "2026-12-12T17:11:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ad1ZuZGtNRkJTYm1wTlkxOXZWVEYxY1U4MFowRRAB",
+    "author_name": "Thiago P",
+    "rating": 5,
+    "review_text": "Excelente atendimento, dirigi dois carros, sensacional indescritível, recomendo muito!",
+    "review_time": "2026-12-12T17:10:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ocmJHVlhWRkl4Y0d0RkxXdE9kM0ZIY3pNd1pFRRAB",
+    "author_name": "Yasmin Menezes",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-12T16:58:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKak5UaHNVbVYwYWpGVVdtcHBjbDk1Y21Wd01VRRAB",
+    "author_name": "Taina De Moura",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-12T16:55:52.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sT1VWZzJkMWR0YVRsM1RVMDJjalV0VEhCdU1sRRAB",
+    "author_name": "Luiza Rezende",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-12T15:31:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aWldua3phRXR2VDBVNE1WaFhhbUZEYTBvM1YwRRAB",
+    "author_name": "Regiane Silva",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-12T14:45:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SQmFIQnJkSEZVYUMweGJYb3pkRkpIY2tzMGIxRRAB",
+    "author_name": "Franco Morette Azevedo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-12T14:33:34.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KWFMzRlZZek42VFUxMVNuaFlWWE5JTXpad1ZHYxAB",
     "author_name": "Eduardo Mazzoni",
     "rating": 4,
