@@ -19770,5 +19770,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-14T12:03:18.294Z",
     "confirmed_at": null
+  },
+  {
+    "id": "736f6e29-d08f-4dc4-b6f0-385a3d73fcd3",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Daniela Lebrin",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-14T12:04:25.971Z",
+    "confirmed_at": null
   }
 ]
