@@ -19828,11 +19828,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Alberico Souza",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Od1JFUnVXRnBvVFdoMFlrZHdaM2xyYlc0eGRIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-14T12:06:38.574Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-14T19:47:26.275Z"
   },
   {
     "id": "b0dab551-729e-42aa-ab76-4c359bb1e693",
