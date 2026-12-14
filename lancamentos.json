@@ -19692,11 +19692,13 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Carol santos",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-10T02:28:38.849Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-14T19:40:19.431Z",
+    "rejected_review_id": null
   },
   {
     "id": "fc88fa91-ebb3-4800-b673-8ebc1f6aa84f",
