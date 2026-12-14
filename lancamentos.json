@@ -19721,10 +19721,10 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Yasmin Menezes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ocmJHVlhWRkl4Y0d0RkxXdE9kM0ZIY3pNd1pFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-12T19:44:24.868Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-14T02:30:29.186Z"
   }
 ]
