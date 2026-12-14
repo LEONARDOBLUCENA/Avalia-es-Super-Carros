@@ -19781,5 +19781,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-14T12:04:25.971Z",
     "confirmed_at": null
+  },
+  {
+    "id": "9c56a753-b011-4a41-9883-3a34296c86ec",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Luiz Paulo Dallabrida",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-14T12:05:04.417Z",
+    "confirmed_at": null
   }
 ]
