@@ -19749,11 +19749,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Altair Junior",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMU5FRk5hMlpLUkRCSU9FTmZkRGhpYmpsVVZtYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-14T12:02:29.893Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-14T19:40:33.280Z"
   },
   {
     "id": "bbb6b361-a0bd-4c2d-822c-ed3259edb80f",
