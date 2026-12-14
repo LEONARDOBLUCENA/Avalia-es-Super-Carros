@@ -19726,5 +19726,16 @@
     "mes_referencia": "2026-12",
     "created_at": "2026-12-12T19:44:24.868Z",
     "confirmed_at": "2026-12-14T02:30:29.186Z"
+  },
+  {
+    "id": "2f637123-d7b8-4859-bc13-8f7920932679",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Paulo Jair Rodrigues",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-14T12:01:10.776Z",
+    "confirmed_at": null
   }
 ]
