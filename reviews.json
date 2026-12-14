@@ -1,5 +1,61 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poRlZqYzNUVFZCUXpWbWVrcG5Ra2RWY0d4MmJtYxAB",
+    "author_name": "Luiza Coelho",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-13T19:45:22.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkbU1rMU5ValpaTm5Wa1lXeHFkWHBOVGpkTE9IYxAB",
+    "author_name": "Clairton da Silveira",
+    "rating": 5,
+    "review_text": "Muito divertido, o nenê adorou",
+    "review_time": "2026-12-13T19:21:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSS2JGRnBYMkpuTTNrNU4yNHRTMnhUZGxwd04yYxAB",
+    "author_name": "Elisabete Suélen Ferreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-13T19:20:39.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xvMVVsQlpRVUZSWjNSSFJERjJZbW95ZEhwdlZsRRAB",
+    "author_name": "Weverton Vasconcelos",
+    "rating": 5,
+    "review_text": "Excelente atendimento parabéns",
+    "review_time": "2026-12-13T19:07:44.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pBd2VIaFVTRlp4UlhZekxWOWZRa1U0T0c1ZmFXYxAB",
+    "author_name": "Maikon Santos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-13T18:36:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pFMk0xSnNSbk5hWjJJMlJtUlRRbFEzTmpjNU1tYxAB",
+    "author_name": "Gabriela",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-13T18:35:39.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21JMWVYbEhNVFZrZEdsMllVRmliREYxY1UxT1pHYxAB",
+    "author_name": "Cauã Furtado Geraldo (Cfg)",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-13T14:50:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1Sk1YRnNkREJwWVhCVE1HSldhMlJWTW5GMmRWRRAB",
+    "author_name": "Igor Matheus",
+    "rating": 5,
+    "review_text": "Tive uma experiência bem legal no Supercarros! Dirigi uma Porsche 911 e um Mustang manual.<br><br>Um agradecimento especial ao Thales. Sem dúvidas, foi uma experiência que valeu muito a pena! 🏎️🔥",
+    "review_time": "2026-12-13T14:06:03.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGdlZ6aHJaRUZFU0dVeFgwSTRSa3BOTTNwcU9YYxAB",
     "author_name": "Paulo Jair Rodrigues",
     "rating": 5,
