@@ -19793,11 +19793,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luiz Paulo Dallabrida",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Cak5XaE1ZVTVhT0VWRFZtbDJXVWRsYzJaUlkzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-14T12:05:04.417Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-14T19:45:45.713Z"
   },
   {
     "id": "82bb13bf-4211-43c0-8c17-203d2b068e22",
