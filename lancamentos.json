@@ -19737,5 +19737,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-14T12:01:10.776Z",
     "confirmed_at": null
+  },
+  {
+    "id": "eca23825-a6a5-4ac9-948f-570fe8023d80",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Altair Junior",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-14T12:02:29.893Z",
+    "confirmed_at": null
   }
 ]
