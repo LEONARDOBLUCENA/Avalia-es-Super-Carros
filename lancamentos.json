@@ -19814,5 +19814,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-14T12:06:17.094Z",
     "confirmed_at": null
+  },
+  {
+    "id": "32e96a70-baba-4502-a4c5-f6d88bbed742",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Alberico Souza",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-14T12:06:38.574Z",
+    "confirmed_at": null
   }
 ]
