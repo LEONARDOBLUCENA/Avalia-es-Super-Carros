@@ -19782,11 +19782,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Daniela Lebrin",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tRdGMyMXFRMVpyTkUxWFNIcFpjMVZSY0haNGIwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-14T12:04:25.971Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-14T19:44:49.995Z"
   },
   {
     "id": "9c56a753-b011-4a41-9883-3a34296c86ec",
