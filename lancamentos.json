@@ -19804,11 +19804,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Ivete Figueiro de oliveira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taek0xaFFSRlI1ZFhoQlZrSlBTREF6TldWNGVGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-14T12:05:41.188Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-14T19:45:57.873Z"
   },
   {
     "id": "c4db4a6c-3c8d-4721-bba4-6eed20fb6c1e",
