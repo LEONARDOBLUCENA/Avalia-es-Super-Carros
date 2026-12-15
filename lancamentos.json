@@ -19998,5 +19998,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T18:10:16.578Z",
     "confirmed_at": null
+  },
+  {
+    "id": "267f0315-8855-4e63-aeb0-d8562a759123",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Amanda Souza",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:10:37.080Z",
+    "confirmed_at": null
   }
 ]
