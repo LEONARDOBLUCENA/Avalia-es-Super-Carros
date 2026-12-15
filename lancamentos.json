@@ -19965,5 +19965,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T18:08:50.165Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ec5b9f1e-abf2-4130-b513-9e60a6f69954",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "M@yara Lilian",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:09:10.470Z",
+    "confirmed_at": null
   }
 ]
