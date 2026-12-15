@@ -20031,5 +20031,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T18:14:40.237Z",
     "confirmed_at": null
+  },
+  {
+    "id": "6bc8c51e-8b75-43a2-b93d-4dfe5659c857",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "José Airton Lima",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:15:16.557Z",
+    "confirmed_at": null
   }
 ]
