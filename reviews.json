@@ -1,5 +1,103 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WR2FHaHBiMUJVU1VSdlZrSXdhblZQZGpac1lWRRAB",
+    "author_name": "André Sulzbach",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-15T01:40:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWaGRYSmpXaTFtWW05bWIxcFZSRkJTTUhVdFRtYxAB",
+    "author_name": "Michelle Hiraga",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-14T22:53:37.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25veVdYaFBNVzVtV1VSUlgwbFNURzVSUzJwZkxYYxAB",
+    "author_name": "williams de leon",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-14T21:55:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkSFp6QTVXalJRWnpKaVpERk1kbTFXWWw5eVIyYxAB",
+    "author_name": "Jairo Bautista (#1JSBB)",
+    "rating": 5,
+    "review_text": "Excelentes carros un poco alto el precio",
+    "review_time": "2026-12-14T21:43:23.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGNVNqZzJha3R1VGsxSmJrMXlUemRTYWtWSk1GRRAB",
+    "author_name": "Leonardo Floering",
+    "rating": 5,
+    "review_text": "Realizando sonhos.",
+    "review_time": "2026-12-14T21:10:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aTmRHWTVZalpSVEZWdWNVWkxhbEExZDNOc05tYxAB",
+    "author_name": "Brenda pessoa",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-14T21:09:23.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsTFUwaHpRMkUwYVZwRlNuVm9XRTFOVG1vdFNGRRAB",
+    "author_name": "Waldeir Voitki",
+    "rating": 1,
+    "review_text": "Péssima experiência, querem ser organizados.<br>Porém são mais perdidos que não sei o que.<br>Muita burocracia para poder somente ver os carros.<br>Eu particularmente não gostei.",
+    "review_time": "2026-12-14T21:08:34.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcmRpMXRPR1k0WmxaM00wcEtOM1ZaTFhKblpWRRAB",
+    "author_name": "Erica Lantiman",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-14T20:41:21.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KNFpVRndhelZ4YjJOT1V6TjBaV1k1YjFSYWJVRRAB",
+    "author_name": "M@yara Lilian",
+    "rating": 5,
+    "review_text": "Atendimento excelente",
+    "review_time": "2026-12-14T16:34:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oTVgzVktPV1ZVUmxWV2EzYzVRV05RTkVoSGNtYxAB",
+    "author_name": "Thierlan Celoni",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-14T16:34:38.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SSVlXdzVVbTFKVmpONmEyb3dValpVWm1abFFVRRAB",
+    "author_name": "Alexandre Morgado",
+    "rating": 5,
+    "review_text": "Experiência incrível.",
+    "review_time": "2026-12-14T15:14:03.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201RWEwVkVVVWw2YjJRMWNWZHBSek5KUkVwSFVtYxAB",
+    "author_name": "Amanda Souza",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-14T15:13:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aVmFYVlZORGRmU1dSWmFtdGtMVnBHWTE5aldYYxAB",
+    "author_name": "Frederico Marques",
+    "rating": 5,
+    "review_text": "Excelente experiência! Ótimo atendimento da Lohane. Recomendo!",
+    "review_time": "2026-12-14T14:35:52.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5NFRGWXRTa3hOTVRWSVlWcFRVM3BSWmpWck1GRRAB",
+    "author_name": "Maurinho Borba",
+    "rating": 4,
+    "review_text": "Para os amantes<br>de carros, é uma ótima experiência.",
+    "review_time": "2026-12-14T14:29:58.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poRlZqYzNUVFZCUXpWbWVrcG5Ra2RWY0d4MmJtYxAB",
     "author_name": "Luiza Coelho",
     "rating": 5,
