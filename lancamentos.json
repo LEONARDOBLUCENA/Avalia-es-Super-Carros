@@ -19954,5 +19954,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T18:07:19.708Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f446bb11-d44b-4edb-bd1a-014755da91a6",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Erica Lantiman",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:08:50.165Z",
+    "confirmed_at": null
   }
 ]
