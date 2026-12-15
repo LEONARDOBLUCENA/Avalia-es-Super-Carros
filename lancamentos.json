@@ -20042,5 +20042,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T18:15:16.557Z",
     "confirmed_at": null
+  },
+  {
+    "id": "c1867fe9-2220-441a-a6fc-af9334bd6491",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "lucas antonio",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:16:14.173Z",
+    "confirmed_at": null
   }
 ]
