@@ -20009,5 +20009,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T18:10:37.080Z",
     "confirmed_at": null
+  },
+  {
+    "id": "bbc5d2c0-3135-4c58-818b-adfea8069e74",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Frederico Marques",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:11:05.477Z",
+    "confirmed_at": null
   }
 ]
