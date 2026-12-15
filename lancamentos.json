@@ -19943,5 +19943,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-15T17:47:31.166Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2dea5b99-6578-47ad-b1a4-743edd267315",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Brenda pessoa",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T18:07:19.708Z",
+    "confirmed_at": null
   }
 ]
