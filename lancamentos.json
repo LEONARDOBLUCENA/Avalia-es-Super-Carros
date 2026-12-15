@@ -19844,5 +19844,16 @@
     "mes_referencia": "2026-12",
     "created_at": "2026-12-14T12:08:04.499Z",
     "confirmed_at": "2026-12-14T19:47:40.236Z"
+  },
+  {
+    "id": "9a721163-0d1a-4f58-9244-7a139379b9a5",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Luiza Coelho",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-15T12:26:01.192Z",
+    "confirmed_at": null
   }
 ]
