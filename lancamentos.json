@@ -19960,11 +19960,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Erica Lantiman",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcmRpMXRPR1k0WmxaM00wcEtOM1ZaTFhKblpWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-15T18:08:50.165Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-16T17:23:04.185Z"
   },
   {
     "id": "ec5b9f1e-abf2-4130-b513-9e60a6f69954",
