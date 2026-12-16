@@ -20026,11 +20026,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "damaris moura",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tVNWFubGFMVUpNWW1rMU4wNXZWbTAyUVdneWRXYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-15T18:14:40.237Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-16T17:24:35.297Z"
   },
   {
     "id": "6bc8c51e-8b75-43a2-b93d-4dfe5659c857",
