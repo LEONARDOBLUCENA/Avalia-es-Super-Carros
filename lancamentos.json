@@ -19872,11 +19872,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Elisabete Suélen Ferreira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSS2JGRnBYMkpuTTNrNU4yNHRTMnhUZGxwd04yYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-15T12:32:07.082Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-16T17:20:22.820Z"
   },
   {
     "id": "48b422e5-302f-4ce3-8881-84b1f95a3fa4",
