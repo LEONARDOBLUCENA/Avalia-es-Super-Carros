@@ -20015,11 +20015,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Frederico Marques",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aVmFYVlZORGRmU1dSWmFtdGtMVnBHWTE5aldYYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-15T18:11:05.477Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-16T17:24:20.530Z"
   },
   {
     "id": "9c033dda-a846-4aa7-ae5e-ad2ecd86a8d9",
