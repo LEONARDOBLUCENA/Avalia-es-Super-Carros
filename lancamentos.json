@@ -19905,11 +19905,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Gabriela",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pFMk0xSnNSbk5hWjJJMlJtUlRRbFEzTmpjNU1tYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-15T12:33:49.325Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-16T17:21:17.373Z"
   },
   {
     "id": "0e733fd7-99fe-42ef-baa3-4171195b05db",
