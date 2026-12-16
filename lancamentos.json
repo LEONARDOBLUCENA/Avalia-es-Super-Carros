@@ -20048,11 +20048,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "lucas antonio",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taS1ZuSlFVakoyU1RaSExVdFVaMHg0UWtac1EyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-15T18:16:14.173Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-16T17:26:15.109Z"
   },
   {
     "id": "ab97e75a-0a86-4ec3-a909-192dc3df9321",
