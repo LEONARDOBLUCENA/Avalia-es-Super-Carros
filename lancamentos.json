@@ -20114,11 +20114,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Rebenta Baraúna",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoTE5EaFhjSEJmV0RocFJIcHZYMHBqU2tGUFdFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-17T00:03:53.354Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-17T18:26:30.539Z"
   },
   {
     "id": "8815201b-c1ab-4130-af0c-85eead39c343",
