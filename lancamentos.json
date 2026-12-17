@@ -20147,11 +20147,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Fernando Couto",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkSVExVk5RMGg1T1cxSVRFNXFUR1EzTFVOMFUzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-17T00:05:09.019Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-17T18:27:07.011Z"
   },
   {
     "id": "89a8b6e8-9364-4c13-b7db-e989ffa317a2",
