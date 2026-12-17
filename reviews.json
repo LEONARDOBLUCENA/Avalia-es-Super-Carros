@@ -1,5 +1,96 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205VVdIbEpVM05QTmpVeWVHRTNkVzUyTFhCWVZWRRAB",
+    "author_name": "Guilherme Padilha",
+    "rating": 5,
+    "review_text": "Gostei e recomendo",
+    "review_time": "2026-12-17T15:32:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oVFpYSXdWbVJQZFVSNk1rbGZXSEZ0YnpVeWIyYxAB",
+    "author_name": "Megadrive Tectoy",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-17T15:32:05.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2premREUktUR2N5VEVzdFptVkRheTAwY0hsYU1tYxAB",
+    "author_name": "Alessandro Paulo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-17T12:46:10.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWRGRVcFhPSEZwTm5GVloxRmFiMnhSZGtVeGFYYxAB",
+    "author_name": "Lucas",
+    "rating": 5,
+    "review_text": "Experiência incrível, muito legal ter a oportunidade de pilotar as melhores maquinas do mundo automobilístico.",
+    "review_time": "2026-12-17T04:11:00.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CSU9GOUlZbXhrVUcxMGJ6RklOVXRoTm14UVdIYxAB",
+    "author_name": "Marcos Vaz",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-17T00:40:07.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsV2FFY3piSGR4VUZFMmNIbElRMUpyU0dVdGVWRRAB",
+    "author_name": "André Ferreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-16T21:54:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xjNGRERXRSVlpmYjJaeGJVeFlSbkJaUjNGWGRuYxAB",
+    "author_name": "Magno Viana Dos Santos",
+    "rating": 5,
+    "review_text": "Indico 100%",
+    "review_time": "2026-12-16T20:35:06.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSeVQwOUlPR1F3VjJ3dFVISlVSbUZxYWs1emRHYxAB",
+    "author_name": "Fernanda Ferreira",
+    "rating": 5,
+    "review_text": "Ótima experiência",
+    "review_time": "2026-12-16T20:28:39.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSdlpYSmZjM0JGT0Zoc05FczRkVXRvZUVGTE9YYxAB",
+    "author_name": "Junior Ferreira",
+    "rating": 4,
+    "review_text": "Acho que para melhor experiência poderia ter uma pista aberta pra aproveitar melhor o carro, é legal de ir mas não ficou no top 5 de Gramado, teria melhores locais",
+    "review_time": "2026-12-16T20:26:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poNmMxZDZWV1ZtWmtWRVprcE5kMUkyVTFwaFgxRRAB",
+    "author_name": "Karin Rodrigues",
+    "rating": 5,
+    "review_text": "Uma experiência ótima",
+    "review_time": "2026-12-16T19:48:34.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twakxXZERTRzlaWlZOU1QxRTRjVjlIZFRGclRXYxAB",
+    "author_name": "Diego de Paula das Graças",
+    "rating": 2,
+    "review_text": "Para quem vai fazer o passeio de carro, talvez seja interessante.<br><br>Mas para quem como nós que fomos apenas visitar, não vale a pena.<br><br>Tudo o que se vai fazer querem vender algo a mais, se torna até constrangedor vc explicar que foi apenas pra visitar.<br><br>E a empatia de alguns funcionários, deixa a desejar, quando vc diz que apenas vai visitar.<br><br>Meu filho foi na expectativa de ver a McLaren, e não estava lá.<br><br>Sou um apreciador de carros, mas essa experiência ficou muito abaixo das expectativas.",
+    "review_time": "2026-12-16T18:21:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoTE5EaFhjSEJmV0RocFJIcHZYMHBqU2tGUFdFRRAB",
+    "author_name": "Rebeca Baraúna",
+    "rating": 5,
+    "review_text": "Ameeei a Lohane! Que atendimento top!",
+    "review_time": "2026-12-16T17:49:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWQlJWUk9jMjVLWldSblF6SlVZV2d0WTI5dlQzYxAB",
+    "author_name": "Free Audesc",
+    "rating": 5,
+    "review_text": "Atendimento da Lohane foi absurdamente sublime!",
+    "review_time": "2026-12-16T17:43:34.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkSVExVk5RMGg1T1cxSVRFNXFUR1EzTFVOMFUzYxAB",
     "author_name": "Fernando Couto",
     "rating": 5,
