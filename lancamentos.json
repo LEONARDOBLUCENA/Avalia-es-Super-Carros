@@ -20306,5 +20306,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-17T22:11:43.661Z",
     "confirmed_at": null
+  },
+  {
+    "id": "00bf3d8e-02b0-4aaa-a3aa-a05cd9fb1a35",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Riliery Kauane Oliveira Chaves",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-17T22:13:00.548Z",
+    "confirmed_at": null
   }
 ]
