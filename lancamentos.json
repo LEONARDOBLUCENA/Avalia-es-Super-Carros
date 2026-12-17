@@ -20218,5 +20218,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-17T19:08:34.339Z",
     "confirmed_at": null
+  },
+  {
+    "id": "548f944e-910f-4f3f-a3d8-2e8b51ae4637",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Marcus coelho",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-17T19:26:18.474Z",
+    "confirmed_at": null
   }
 ]
