@@ -20240,5 +20240,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-17T22:07:31.118Z",
     "confirmed_at": null
+  },
+  {
+    "id": "9822f16c-6aea-4546-9566-641fe5bd4ec9",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Getulio Lago",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-17T22:09:42.106Z",
+    "confirmed_at": null
   }
 ]
