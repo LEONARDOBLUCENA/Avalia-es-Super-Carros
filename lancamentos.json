@@ -20196,5 +20196,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-17T18:50:22.267Z",
     "confirmed_at": null
+  },
+  {
+    "id": "3905cd45-985b-453c-8ab6-55704d53e017",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Leonice Biasi",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-17T19:01:24.827Z",
+    "confirmed_at": null
   }
 ]
