@@ -20284,5 +20284,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-17T22:11:01.611Z",
     "confirmed_at": null
+  },
+  {
+    "id": "74aa409a-393f-4d66-8281-d9baa27c86b7",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Pedro Silva",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-17T22:11:18.462Z",
+    "confirmed_at": null
   }
 ]
