@@ -20136,11 +20136,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Free Audesc",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWQlJWUk9jMjVLWldSblF6SlVZV2d0WTI5dlQzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-17T00:04:29.769Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-17T18:26:43.201Z"
   },
   {
     "id": "8c711fa3-b5ec-439f-9124-38b500ad8e79",
