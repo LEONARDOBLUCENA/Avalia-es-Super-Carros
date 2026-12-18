@@ -20431,5 +20431,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T20:19:21.069Z",
     "confirmed_at": null
+  },
+  {
+    "id": "462759cf-9fff-4e2d-a5b4-82017162c78c",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Flavisclinicas",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T21:01:56.713Z",
+    "confirmed_at": null
   }
 ]
