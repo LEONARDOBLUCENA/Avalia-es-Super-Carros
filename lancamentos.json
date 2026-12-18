@@ -20398,5 +20398,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T19:57:22.766Z",
     "confirmed_at": null
+  },
+  {
+    "id": "270aa624-ee85-4c2c-a555-97c7ffd9209e",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Letícia Almeida",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T20:18:30.535Z",
+    "confirmed_at": null
   }
 ]
