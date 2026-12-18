@@ -20294,11 +20294,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Pedro Silva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OTGFGZGpabGxaV0U5MGNYTlBjVTFaTUUwdFRHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-17T22:11:18.462Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-18T17:21:24.156Z"
   },
   {
     "id": "7aeafacb-322c-49b1-a508-990a78dffc46",
