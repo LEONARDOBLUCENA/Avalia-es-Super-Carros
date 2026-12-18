@@ -20442,5 +20442,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T21:01:56.713Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e98bc12c-0f81-4455-9678-52478cf8676a",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Jonatan rafael",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T23:13:51.490Z",
+    "confirmed_at": null
   }
 ]
