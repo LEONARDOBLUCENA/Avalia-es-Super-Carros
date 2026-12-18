@@ -20420,5 +20420,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T20:18:52.457Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f8347ac9-427c-48a8-91fb-adf510885eca",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Marina Fernandes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T20:19:21.069Z",
+    "confirmed_at": null
   }
 ]
