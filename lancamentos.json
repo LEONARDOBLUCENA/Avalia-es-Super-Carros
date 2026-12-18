@@ -20125,11 +20125,13 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Rebeca Baraúna",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-17T00:04:10.109Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-18T15:09:17.390Z",
+    "rejected_review_id": null
   },
   {
     "id": "c11aa5ba-e001-40da-a2b1-8613fbeb8889",
