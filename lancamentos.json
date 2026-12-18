@@ -20317,5 +20317,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-17T22:13:00.548Z",
     "confirmed_at": null
+  },
+  {
+    "id": "782c5159-4273-432c-a9f2-a57651e68ae4",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Roger Caiamba",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T13:18:15.725Z",
+    "confirmed_at": null
   }
 ]
