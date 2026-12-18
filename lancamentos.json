@@ -20316,11 +20316,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Riliery Kauane Oliveira Chaves",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25vNGFtOVFjM1pQTW5wdWIzUmtUVXc0Wm04dFJIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-17T22:13:00.548Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-18T17:21:45.185Z"
   },
   {
     "id": "782c5159-4273-432c-a9f2-a57651e68ae4",
