@@ -20453,5 +20453,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T23:13:51.490Z",
     "confirmed_at": null
+  },
+  {
+    "id": "3775002c-4960-4079-9c76-4832f59bb567",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Samantta Rodrigues",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T23:16:30.050Z",
+    "confirmed_at": null
   }
 ]
