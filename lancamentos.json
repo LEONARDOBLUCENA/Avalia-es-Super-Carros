@@ -20387,5 +20387,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T16:25:14.292Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e0ea14a0-30dd-45d5-b464-f3b19d150d5b",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Cássio Serra",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-18T19:57:22.766Z",
+    "confirmed_at": null
   }
 ]
