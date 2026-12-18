@@ -20270,11 +20270,13 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Felipe Nobre",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-17T22:10:24.424Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-18T16:37:08.900Z",
+    "rejected_review_id": null
   },
   {
     "id": "5737cad1-66df-4489-ae71-39c5d681095c",
