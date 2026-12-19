@@ -20508,5 +20508,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:48:55.759Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1aeb8b32-41c4-4b56-97f8-91b53b36c6ce",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Juan Amorim",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:49:08.887Z",
+    "confirmed_at": null
   }
 ]
