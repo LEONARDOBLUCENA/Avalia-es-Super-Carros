@@ -20585,5 +20585,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:54:30.134Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e0c8bdaa-14e3-4887-bb17-a75ae83715ce",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "André Ferreira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:58:06.003Z",
+    "confirmed_at": null
   }
 ]
