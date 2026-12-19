@@ -20640,5 +20640,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T14:43:37.621Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ee775d75-89de-4660-b22c-e9c607853a5d",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "João Victor Rocha Rodrigues",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T15:12:14.478Z",
+    "confirmed_at": null
   }
 ]
