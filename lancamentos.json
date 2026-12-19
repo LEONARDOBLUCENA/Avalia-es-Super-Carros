@@ -20662,5 +20662,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T18:51:35.101Z",
     "confirmed_at": null
+  },
+  {
+    "id": "b500545a-33b9-476f-8a08-3c31b69d2ddc",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Gisleine Aquino",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T20:21:41.253Z",
+    "confirmed_at": null
   }
 ]
