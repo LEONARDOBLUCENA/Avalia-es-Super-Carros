@@ -20475,5 +20475,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-18T23:17:13.649Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d8b9c2b9-5c93-4535-8363-745324f9d38c",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Russef Kub",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:45:49.531Z",
+    "confirmed_at": null
   }
 ]
