@@ -20607,5 +20607,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:59:11.300Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f8cc8728-f3fa-4547-9bad-081e42e0c4f6",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Joao Geraldo Garcia",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:59:26.709Z",
+    "confirmed_at": null
   }
 ]
