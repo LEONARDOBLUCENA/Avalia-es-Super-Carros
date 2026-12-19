@@ -20486,5 +20486,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:45:49.531Z",
     "confirmed_at": null
+  },
+  {
+    "id": "ac0b2f82-23d3-4903-b4b2-38a9134a30a2",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Ricardo Lisboa Prates",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:46:20.088Z",
+    "confirmed_at": null
   }
 ]
