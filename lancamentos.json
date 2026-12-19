@@ -20563,5 +20563,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:53:35.287Z",
     "confirmed_at": null
+  },
+  {
+    "id": "84bceb8b-6dbf-453f-be60-8a3c2a1d3de1",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Guilherme Padilha",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:54:18.198Z",
+    "confirmed_at": null
   }
 ]
