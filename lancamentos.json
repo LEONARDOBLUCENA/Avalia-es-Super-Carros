@@ -20684,5 +20684,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T20:22:00.295Z",
     "confirmed_at": null
+  },
+  {
+    "id": "49549d8d-65b3-46df-95fd-7eb99c8385f2",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Lorena Freitas",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T20:22:19.372Z",
+    "confirmed_at": null
   }
 ]
