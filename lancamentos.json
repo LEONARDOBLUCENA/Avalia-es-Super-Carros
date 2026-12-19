@@ -20574,5 +20574,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:54:18.198Z",
     "confirmed_at": null
+  },
+  {
+    "id": "33ad4f57-7e08-42b3-830b-2e10f3ba6699",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "cleyton knof",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:54:30.134Z",
+    "confirmed_at": null
   }
 ]
