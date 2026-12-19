@@ -20596,5 +20596,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T13:58:06.003Z",
     "confirmed_at": null
+  },
+  {
+    "id": "210577a9-9799-482d-ba0f-e48957fee4ac",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Luciana Santa Ritta Silverio",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T13:59:11.300Z",
+    "confirmed_at": null
   }
 ]
