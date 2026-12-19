@@ -20673,5 +20673,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-19T20:21:41.253Z",
     "confirmed_at": null
+  },
+  {
+    "id": "66814749-c822-4657-8dc7-7da07f6f95eb",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Renato Silva",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-19T20:22:00.295Z",
+    "confirmed_at": null
   }
 ]
