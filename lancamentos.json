@@ -20893,5 +20893,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T01:28:11.716Z",
     "confirmed_at": null
+  },
+  {
+    "id": "7dd0287e-0349-47d0-87ac-01f5a3d360f6",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Maiara de Lima",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T04:05:46.287Z",
+    "confirmed_at": null
   }
 ]
