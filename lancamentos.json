@@ -21179,5 +21179,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T15:40:29.179Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2fcf6369-9a0c-47bb-a3c9-ae0ccf93968d",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "daniela queiroz",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T17:36:50.870Z",
+    "confirmed_at": null
   }
 ]
