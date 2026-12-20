@@ -20937,5 +20937,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T11:42:43.808Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2417c185-c605-42b6-a4ce-2414e74a4239",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Antonio Augusto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T11:43:02.239Z",
+    "confirmed_at": null
   }
 ]
