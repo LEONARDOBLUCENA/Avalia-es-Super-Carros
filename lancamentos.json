@@ -20882,5 +20882,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T01:27:21.589Z",
     "confirmed_at": null
+  },
+  {
+    "id": "38c66e23-4b77-4605-84e9-25edea1aac7e",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Marcelo Rodrigues Menezes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T01:28:11.716Z",
+    "confirmed_at": null
   }
 ]
