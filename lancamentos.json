@@ -20805,5 +20805,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T01:23:23.776Z",
     "confirmed_at": null
+  },
+  {
+    "id": "3803d22c-e0aa-4480-a116-2f332671b5e4",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Luiz assis",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T01:23:36.819Z",
+    "confirmed_at": null
   }
 ]
