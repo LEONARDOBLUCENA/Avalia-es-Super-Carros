@@ -21025,5 +21025,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T12:28:10.595Z",
     "confirmed_at": null
+  },
+  {
+    "id": "a299e1e0-5032-4d25-8c84-11f2d63fe147",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Rodrigo Amaral",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T12:34:49.312Z",
+    "confirmed_at": null
   }
 ]
