@@ -20926,5 +20926,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T11:42:30.619Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2933a264-5f94-4688-9fc3-aeb922c93abf",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "o Zini",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T11:42:43.808Z",
+    "confirmed_at": null
   }
 ]
