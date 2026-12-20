@@ -20948,5 +20948,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T11:43:02.239Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f359b78c-fda1-4a18-976f-6847bea24819",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Rosa Leal",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T11:43:43.562Z",
+    "confirmed_at": null
   }
 ]
