@@ -21234,5 +21234,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T17:39:20.134Z",
     "confirmed_at": null
+  },
+  {
+    "id": "df0ba954-1fff-406c-bcf3-cc8815fb0cf5",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Antony Almeida",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T20:44:26.221Z",
+    "confirmed_at": null
   }
 ]
