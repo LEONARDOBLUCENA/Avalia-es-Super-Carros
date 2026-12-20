@@ -21124,5 +21124,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T14:44:12.394Z",
     "confirmed_at": null
+  },
+  {
+    "id": "fb7a7c3b-d502-4f35-baa9-dfa04ed8f9b9",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "João Pedro epifanio nonato",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T15:00:19.175Z",
+    "confirmed_at": null
   }
 ]
