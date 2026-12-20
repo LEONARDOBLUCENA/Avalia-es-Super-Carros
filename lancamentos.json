@@ -21245,5 +21245,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T20:44:26.221Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d36d7b9c-6584-488a-a51a-59361e58c421",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Leandro Giu Perozzo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T20:45:24.604Z",
+    "confirmed_at": null
   }
 ]
