@@ -20827,5 +20827,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T01:24:08.929Z",
     "confirmed_at": null
+  },
+  {
+    "id": "eeee3849-e022-4519-92f6-142ca17cfbc5",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Alexia silva oliveira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T01:24:47.548Z",
+    "confirmed_at": null
   }
 ]
