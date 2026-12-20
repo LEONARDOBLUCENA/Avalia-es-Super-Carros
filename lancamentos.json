@@ -21256,5 +21256,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T20:45:24.604Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e4e821dd-bc21-40a1-9945-bc51e0d11614",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Karine Bianchin",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T22:56:21.590Z",
+    "confirmed_at": null
   }
 ]
