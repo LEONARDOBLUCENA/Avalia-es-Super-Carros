@@ -21201,5 +21201,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T17:37:21.446Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f0b69600-07ce-4b88-b0ae-bf71f04b6a68",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Gustavo Rubens",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T17:37:46.038Z",
+    "confirmed_at": null
   }
 ]
