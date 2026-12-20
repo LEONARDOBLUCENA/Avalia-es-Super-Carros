@@ -20904,5 +20904,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T04:05:46.287Z",
     "confirmed_at": null
+  },
+  {
+    "id": "96b4ad3a-9877-426e-a098-810a22665699",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "André Recker",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T04:06:59.812Z",
+    "confirmed_at": null
   }
 ]
