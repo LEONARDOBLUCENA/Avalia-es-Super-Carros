@@ -20959,5 +20959,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T11:43:43.562Z",
     "confirmed_at": null
+  },
+  {
+    "id": "56327898-cf01-44fe-9a7f-4cdb9b984bf6",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Ana Paula Fonseca",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T12:14:32.848Z",
+    "confirmed_at": null
   }
 ]
