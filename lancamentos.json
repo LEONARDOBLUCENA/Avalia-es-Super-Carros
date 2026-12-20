@@ -21135,5 +21135,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T15:00:19.175Z",
     "confirmed_at": null
+  },
+  {
+    "id": "42d24240-9d10-4abd-95c1-4675d548f34e",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Janot vicentine",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T15:38:54.833Z",
+    "confirmed_at": null
   }
 ]
