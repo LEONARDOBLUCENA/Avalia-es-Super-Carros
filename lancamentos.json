@@ -20750,5 +20750,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T01:20:55.467Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2c69cfda-e289-4791-9c5f-da5c63499eca",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Francine pistoletti",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T01:21:58.450Z",
+    "confirmed_at": null
   }
 ]
