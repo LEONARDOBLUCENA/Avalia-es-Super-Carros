@@ -20981,5 +20981,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T12:16:07.125Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5d85f21f-ab81-4693-ae0c-9d0cfcf947d7",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Samuel Kitamura",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T12:16:18.990Z",
+    "confirmed_at": null
   }
 ]
