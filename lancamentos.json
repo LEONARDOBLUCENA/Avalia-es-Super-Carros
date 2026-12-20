@@ -20992,5 +20992,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T12:16:18.990Z",
     "confirmed_at": null
+  },
+  {
+    "id": "28ae4e45-84b7-4834-9f0a-cd03b9166a2d",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "TIAGO GUIMARÃES MADEIRA",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T12:16:46.278Z",
+    "confirmed_at": null
   }
 ]
