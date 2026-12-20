@@ -20915,5 +20915,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T04:06:59.812Z",
     "confirmed_at": null
+  },
+  {
+    "id": "9072441e-45ea-4385-b81a-de801187981a",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Sidiani Solin",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T11:42:30.619Z",
+    "confirmed_at": null
   }
 ]
