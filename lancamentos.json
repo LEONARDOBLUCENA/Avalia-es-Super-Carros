@@ -20970,5 +20970,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T12:14:32.848Z",
     "confirmed_at": null
+  },
+  {
+    "id": "532434cc-9233-4f2c-9fae-9a9585da5a60",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Kristiane Netto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T12:16:07.125Z",
+    "confirmed_at": null
   }
 ]
