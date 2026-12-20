@@ -20794,5 +20794,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-20T01:23:10.290Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d6e33b77-a2cc-42f6-82d6-e5d43b2d5c15",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Maicon cunha",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-20T01:23:23.776Z",
+    "confirmed_at": null
   }
 ]
