@@ -21564,5 +21564,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T13:47:28.422Z",
     "confirmed_at": null
+  },
+  {
+    "id": "36fe96a7-b6f5-4c28-8c74-2addf1ba434a",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Alessandra Vidal",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T14:58:34.157Z",
+    "confirmed_at": null
   }
 ]
