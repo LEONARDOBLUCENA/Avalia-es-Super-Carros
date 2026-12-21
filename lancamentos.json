@@ -21410,5 +21410,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:36:15.385Z",
     "confirmed_at": null
+  },
+  {
+    "id": "91b76194-9350-4a4c-be80-638edb5f9471",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Marindia Melo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:37:25.621Z",
+    "confirmed_at": null
   }
 ]
