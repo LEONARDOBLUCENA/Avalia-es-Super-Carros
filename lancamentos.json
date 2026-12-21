@@ -21322,5 +21322,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:30:08.005Z",
     "confirmed_at": null
+  },
+  {
+    "id": "18a2779b-f8f5-4f87-bef0-c8b7db841373",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Rafawe10",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:30:32.592Z",
+    "confirmed_at": null
   }
 ]
