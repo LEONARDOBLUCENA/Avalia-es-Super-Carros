@@ -21586,5 +21586,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T15:56:35.968Z",
     "confirmed_at": null
+  },
+  {
+    "id": "7b62fae8-a312-4fa3-8e97-8da2ea11d31f",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Ester Raposo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T17:22:54.427Z",
+    "confirmed_at": null
   }
 ]
