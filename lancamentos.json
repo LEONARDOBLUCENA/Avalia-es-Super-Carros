@@ -21597,5 +21597,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T17:22:54.427Z",
     "confirmed_at": null
+  },
+  {
+    "id": "02527491-1a84-43ec-bbae-ee93d5cb2f7b",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Charles G",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T17:29:20.623Z",
+    "confirmed_at": null
   }
 ]
