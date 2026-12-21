@@ -21619,5 +21619,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T17:29:40.704Z",
     "confirmed_at": null
+  },
+  {
+    "id": "15ae7651-1114-4b8c-8289-f7519fc861b4",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Lucas Kramer",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T21:29:36.674Z",
+    "confirmed_at": null
   }
 ]
