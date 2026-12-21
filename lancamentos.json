@@ -21421,5 +21421,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:37:25.621Z",
     "confirmed_at": null
+  },
+  {
+    "id": "96d5ccee-9381-4dd6-92a5-6edcec09ecd8",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Klauber Barros",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:37:43.083Z",
+    "confirmed_at": null
   }
 ]
