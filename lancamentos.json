@@ -21366,5 +21366,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:32:31.137Z",
     "confirmed_at": null
+  },
+  {
+    "id": "65f16481-e55c-4038-9519-a28c22035e40",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Lauren Alvanoz",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:33:03.513Z",
+    "confirmed_at": null
   }
 ]
