@@ -21608,5 +21608,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T17:29:20.623Z",
     "confirmed_at": null
+  },
+  {
+    "id": "739cb23e-0c69-4714-8343-08b70beeff77",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Felipe Brandão",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T17:29:40.704Z",
+    "confirmed_at": null
   }
 ]
