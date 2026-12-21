@@ -21531,5 +21531,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:43:07.346Z",
     "confirmed_at": null
+  },
+  {
+    "id": "93128dcb-7bc2-43c9-b514-8ec350e5b5dc",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Rafael Do Rosário",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:59:08.172Z",
+    "confirmed_at": null
   }
 ]
