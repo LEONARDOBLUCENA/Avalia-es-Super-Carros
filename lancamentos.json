@@ -21630,5 +21630,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T21:29:36.674Z",
     "confirmed_at": null
+  },
+  {
+    "id": "0151a53e-060e-42df-a652-a6b4023bbcac",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "CHEILA CRISTINE APPEL KRAMER",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T21:30:12.646Z",
+    "confirmed_at": null
   }
 ]
