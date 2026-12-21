@@ -21454,5 +21454,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:39:10.006Z",
     "confirmed_at": null
+  },
+  {
+    "id": "0b138e4b-d37a-46cf-93a1-307ae1e4d091",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Fabiana Lacerda",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:39:21.147Z",
+    "confirmed_at": null
   }
 ]
