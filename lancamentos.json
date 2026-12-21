@@ -21520,5 +21520,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:42:03.005Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1f7c6c44-c33b-4c7f-b8fd-3fd9279c99ac",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Diego Rocha",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:43:07.346Z",
+    "confirmed_at": null
   }
 ]
