@@ -21399,5 +21399,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-21T00:35:24.717Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e2c252d9-8869-48ec-bdc1-4c5ea256c7cd",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Deborah Sales",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-21T00:36:15.385Z",
+    "confirmed_at": null
   }
 ]
