@@ -21707,5 +21707,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-22T12:58:05.503Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d4c8ca40-ff02-43c5-8866-2e731c68482f",
+    "setor": "Fotos",
+    "vendedora": "Mayara",
+    "cliente_nome_informado": "Rebeca Macedo Montenegro",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-22T14:20:40.767Z",
+    "confirmed_at": null
   }
 ]
