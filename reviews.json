@@ -1,5 +1,166 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xneWMyd3pRVTlTVWprNWFUVnVNMmhTZDFKQ09HYxAB",
+    "author_name": "Alan Vitor",
+    "rating": 5,
+    "review_text": "Ótimo",
+    "review_time": "2026-12-22T15:51:19.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWNFZFdGlURkJ2YlhWcE4xOU9aR3R1VTNoS2QzYxAB",
+    "author_name": "esmeralda ferreira",
+    "rating": 5,
+    "review_text": "Foi uma excelente experiência e um ótimo atendimento da Valentina.",
+    "review_time": "2026-12-22T15:51:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ZelFXZFhUVzFJVmpKb1JrUmpOekZpWTBsQmRYYxAB",
+    "author_name": "Leticia Uchoa Cardoso",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T15:15:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4cGRuTjRjRk5yVUdwQ05raFVUbE5FTmpSMFNuYxAB",
+    "author_name": "Marcus Prestes",
+    "rating": 5,
+    "review_text": "Lugar espetacular, atendimento excelente da Valentina . Obrigado Super Carros por este experiência.",
+    "review_time": "2026-12-22T14:53:19.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WVFFWQldORFJKWmtOUWFWWlhUbWh6WlRKYVdGRRAB",
+    "author_name": "Vinícius Prestes",
+    "rating": 5,
+    "review_text": "O Lugar é sencional l, o atendimento é incrível, a experiência e ótima, um dos melhores lugares de gramado, vc pode dirigir esses carros mega tops, a atendente Valentina tem uma ótima educação.<br>Vinícius",
+    "review_time": "2026-12-22T14:53:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVNGFIQkhNbkpMWWpGdVRHUjVSVEJWWTNOSmVXYxAB",
+    "author_name": "Eduardo Puhl",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T14:36:41.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Rd2NURmFla1p3VHpFMlVHeGZTelZuYWxKaVZYYxAB",
+    "author_name": "Douglas Dos Santos Leonardo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T14:27:20.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsbGFUTTVaRUZCT1ZKc2NsWXRVMWhNU1ZWT1lXYxAB",
+    "author_name": "Kayann Martins",
+    "rating": 5,
+    "review_text": "Atendimento maravilhoso, vídeos e fotos de ótima qualidade. Lugar muito bom para passear em gramado! Estao de parabéns",
+    "review_time": "2026-12-22T14:24:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4MFV6VmpRMWRoTFRBMlowVlhZbGhKYnpObFpuYxAB",
+    "author_name": "Marcella Valadares",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T14:09:14.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWWVFuRlhhM1ZCTTJKbVRGUlRhRnB3ZURVelIzYxAB",
+    "author_name": "Sidnei Martins Nunes",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T14:02:12.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21NMlNURTRabFpmYWxkT1ZVTmZMVTFqU0dkWmJXYxAB",
+    "author_name": "Rebeca Macedo Montenegro",
+    "rating": 5,
+    "review_text": "Passeio muito bom, vale a experiência!!",
+    "review_time": "2026-12-22T12:57:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GSlZqaGhiVUppVUdreWVsRkhNbkJ5TnpsSWVVRRAB",
+    "author_name": "Samara Silva",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T12:56:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVmNFVmhSV053V1c1elZtRnllbmxHYlhvemJtYxAB",
+    "author_name": "lucelia silva",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T10:09:06.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCUllWVTFWVkZWZWtkWVNVdHJWbkZhTUhRMWFGRRAB",
+    "author_name": "Zharick Prado",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T09:05:10.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GdFJVMXFVVVozWDB4QldXcDNNbk0xVm01Vk1IYxAB",
+    "author_name": "Maksoud Hindi",
+    "rating": 1,
+    "review_text": "Na entrada e nas vendas prometem muita coisa e cortesias , mas no final quanda vai oagar na saida e tudo cobrado o valor normal e ainda te cobra as cortesias, e caso vc perceba e reclama te tratem muito mal",
+    "review_time": "2026-12-22T03:16:00.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paV1pIRkZhMHN6ZFd4blZVWjZkbmRIYjBjMFMwRRAB",
+    "author_name": "Clara Azevedo",
+    "rating": 5,
+    "review_text": "Experiência incrível e surreal. Atendimento excelente. Agradeço especialmente ao instrutor Tales que me acompanhou e arrasou muito nas minhas fotos e vídeos. Gratidão pela experiência. Amei tudo ❤️",
+    "review_time": "2026-12-21T22:18:06.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobVYzRm9PRXRTZW5wMGF5MVZUbXAzYlhWQ2JYYxAB",
+    "author_name": "Ramon Rudson",
+    "rating": 5,
+    "review_text": "Fantástico. Realizei o sonho de criança em dirigir a Lamborguini. Recomendo a todos a visitarem o espaço!",
+    "review_time": "2026-12-21T22:14:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0NlVHcGFTRVl4UVZsSFZXUlBkMnh6YkV0RlYxRRAB",
+    "author_name": "Adilson Marques",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-21T20:41:39.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tRM1FXVmxiVE5MTUc1NlZIQjNRa0oyUzFCZlZIYxAB",
+    "author_name": "Nando Alba",
+    "rating": 5,
+    "review_text": "Es muito recomendable",
+    "review_time": "2026-12-21T20:28:40.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOMmExZDVkVGxZZEhGT1pVWlZVRWd3WW1jeVgyYxAB",
+    "author_name": "alejandro",
+    "rating": 5,
+    "review_text": "Son Muy amables todos, buen sitio para ir en familia en pareja o en solitario puedes montarte en los coches de tus sueños verlos y simuladores",
+    "review_time": "2026-12-21T20:27:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnMGQxY3lhRlY0YW5WWlVYVjNVMkZCWkRCWllVRRAB",
+    "author_name": "Bruno Alba",
+    "rating": 5,
+    "review_text": "Muito legal",
+    "review_time": "2026-12-21T20:24:17.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTE5URkZUalpuYUV4RVVUZEhPRVpNWDI1bFMzYxAB",
+    "author_name": "Bruna Cerchiari",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-21T20:22:30.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaZk9VNVlUMll5VmxCb01WbEpRVlY2TmpacVRFRRAB",
+    "author_name": "Michel Rodrigues dos Santos",
+    "rating": 5,
+    "review_text": "Muita simpatia.",
+    "review_time": "2026-12-21T20:06:01.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BM1ZWVTJTalJRWVVoT09UWkpUemxrTlZKeExWRRAB",
     "author_name": "thiago raphael",
     "rating": 5,
