@@ -21993,5 +21993,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-23T12:01:39.433Z",
     "confirmed_at": null
+  },
+  {
+    "id": "bc000f2e-2a91-414d-a7e0-e1f9d9791ad3",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Victor Toquetto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-23T23:04:44.654Z",
+    "confirmed_at": null
   }
 ]
