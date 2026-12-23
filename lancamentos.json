@@ -21949,5 +21949,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-23T03:30:56.465Z",
     "confirmed_at": null
+  },
+  {
+    "id": "737d29c9-e684-4e24-860e-9960f86873d0",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Bruna trombini",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-23T03:31:26.047Z",
+    "confirmed_at": null
   }
 ]
