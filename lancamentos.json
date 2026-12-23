@@ -21960,5 +21960,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-23T03:31:26.047Z",
     "confirmed_at": null
+  },
+  {
+    "id": "003a9fc9-3e65-4a8d-b8d2-df112349cc79",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Giovane pereira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-23T03:31:59.113Z",
+    "confirmed_at": null
   }
 ]
