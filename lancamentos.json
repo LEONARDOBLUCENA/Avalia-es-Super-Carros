@@ -20349,11 +20349,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Fabricio Motta",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205ZlRrb3hiazE0Wm1GYVVtUXhXRlUzYkhabVIwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-18T14:22:07.823Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-23T15:21:10.862Z"
   },
   {
     "id": "4d41b259-ce20-4e5e-9486-4564da6f0627",
