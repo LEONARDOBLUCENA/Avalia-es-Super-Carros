@@ -21916,5 +21916,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-22T20:00:30.085Z",
     "confirmed_at": null
+  },
+  {
+    "id": "298e4800-6d19-4cd5-a1ea-b87ed4b11572",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Israel Marcos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-23T03:29:08.174Z",
+    "confirmed_at": null
   }
 ]
