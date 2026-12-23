@@ -20360,11 +20360,11 @@
     "setor": "Fotos",
     "vendedora": "Vitória",
     "cliente_nome_informado": "Vitória Póvoa",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1RGRreHFkbGRsYm1aRGFVNUdVamsyZVhkRU5GRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-18T15:03:53.526Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-23T15:21:32.744Z"
   },
   {
     "id": "1fe63ab0-652f-4508-bbda-5b4a1e6ba3ae",
