@@ -21971,5 +21971,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-23T03:31:59.113Z",
     "confirmed_at": null
+  },
+  {
+    "id": "aa4ee02d-8ec6-4383-bfa3-4d391f5d9008",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Marcella Valadares",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-23T03:34:10.365Z",
+    "confirmed_at": null
   }
 ]
