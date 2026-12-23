@@ -1,5 +1,285 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobVFXbEZkelJCYjBNelh5MUpaSFV6Wm5aNWMyYxAB",
+    "author_name": "Kathya Schmitt",
+    "rating": 5,
+    "review_text": "Super atenciosa",
+    "review_time": "2026-12-23T16:54:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSUlEzQjJhRkpNUVhCTlF6SlBRMDlJU25aeU5GRRAB",
+    "author_name": "Manoel Eudâmidas Damasceno Segundo",
+    "rating": 5,
+    "review_text": "Gostei muito! Experiência fantástica. Em especial pro Gonçalves e a Valentina!!!",
+    "review_time": "2026-12-23T16:43:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVVVXdEVOemROTVVkalYxWkJaVTUyT0hkelVrRRAB",
+    "author_name": "Fred",
+    "rating": 5,
+    "review_text": "Excelente! Super atenciosa!",
+    "review_time": "2026-12-23T15:40:21.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205MVRERjVUMGxuTlY5ak5UWnFSR3hsZWxsbWVHYxAB",
+    "author_name": "Moisés Teixeira",
+    "rating": 5,
+    "review_text": "Excelente atendimento",
+    "review_time": "2026-12-23T15:40:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WMVNHVXlTV0pZYm1sQ2MyOU5YMDFJZGxjMU1sRRAB",
+    "author_name": "Andrezza Medeiros",
+    "rating": 5,
+    "review_text": "Incrível",
+    "review_time": "2026-12-23T15:31:06.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3NGRHUmFRemRXYWxONkxURnRWR1F4Y0hCNlpFRRAB",
+    "author_name": "julio cesar",
+    "rating": 5,
+    "review_text": "Ótima experiência!",
+    "review_time": "2026-12-23T15:30:37.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOcVYyRTJTV0pVWTJoU2MxcHBNa1ZzVmtWTFVrRRAB",
+    "author_name": "Marcella Coelho",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-23T15:25:44.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KaVpXOWZlVXRZTjJkYU4xTkRla0pvTm5WM01tYxAB",
+    "author_name": "lenilson dias",
+    "rating": 5,
+    "review_text": "Excelente atendimento",
+    "review_time": "2026-12-23T15:22:55.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMVltdEJTM0I0UjIwNU1XVmpYM05hUTJWd1kyYxAB",
+    "author_name": "JANIO Batista lucy JUNIOR JUNIOR",
+    "rating": 5,
+    "review_text": "Tá de parabéns . Lorrane . Super educada e atenciosa",
+    "review_time": "2026-12-23T15:16:20.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVNU56TlNSVkp1U3kxelVsQkZibUY0YVZsUFEyYxAB",
+    "author_name": "Janio Junior",
+    "rating": 5,
+    "review_text": "Vale muito a pena. Experiência incrível. Fomos muito bem atendidos por todos em especial lohane.",
+    "review_time": "2026-12-23T15:15:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21jMlVYbFFWVU5UV0ZJeFYzb3RhbFJHTjBwRFVVRRAB",
+    "author_name": "tyago dias ludwig",
+    "rating": 5,
+    "review_text": "Experiência incrível  Atendimento impecável",
+    "review_time": "2026-12-23T15:14:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toc2QyRkRYMEpEYWxGNmMzbHBVVTluYXpaRVdWRRAB",
+    "author_name": "Kevin De Souza Martins",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-23T15:13:50.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbkxXSmZhVWgzYWxCalIwWlpWalJmZEVJelQyYxAB",
+    "author_name": "Joao Rolim",
+    "rating": 5,
+    "review_text": "Atendimento do Gabriel Gonçalves excelente, muito educado e bom de negociação !",
+    "review_time": "2026-12-23T14:52:31.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ReVNEZGlUWEl5WlVWRU9VTkhSSEo2U0U1aGJHYxAB",
+    "author_name": "Eli",
+    "rating": 5,
+    "review_text": "Excelente atendimento",
+    "review_time": "2026-12-23T14:52:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKc1NGSjZSazVsYTBvMlZFc3RUbko2VmtsTFEzYxAB",
+    "author_name": "João Vitor",
+    "rating": 5,
+    "review_text": "o atendimento do gabriel gonçalves é excelente 👏🏻👏🏻👏🏻",
+    "review_time": "2026-12-23T14:51:10.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKNlZUZ3RkekEyYzJsT1JHdFJTalZtYVhwcFdYYxAB",
+    "author_name": "Victor Toquetto",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-23T14:24:14.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kVGVFdHRSRkJMVkdaV1lWWTRUekZVTTB0WmFIYxAB",
+    "author_name": "Érick Leandro Dalabona",
+    "rating": 5,
+    "review_text": "ótimo atendimento",
+    "review_time": "2026-12-23T14:14:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ONlV6RmFORmRCUm1GcGRHVTNUbkprY1RCdldsRRAB",
+    "author_name": "Thay Rodrigues",
+    "rating": 5,
+    "review_text": "Simulador foi show bola,meninos gente boa demais e muito educados !!",
+    "review_time": "2026-12-23T14:08:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkWGRrSk9PVmxSTjBKQ1JFSnlTWFV3VVRKeWNsRRAB",
+    "author_name": "Zania Joias",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-23T13:57:53.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFeVVWaDRNME5HWWxGTk5rSnRPRXB5VTNjM1lsRRAB",
+    "author_name": "Iago Chaves Soares",
+    "rating": 5,
+    "review_text": "Parece que está dirigindo de verdade",
+    "review_time": "2026-12-23T13:29:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNdGRrcHdWV1JDTTAxM1VFSnRlRXhNVGpCaFIxRRAB",
+    "author_name": "Israel Marcos",
+    "rating": 5,
+    "review_text": "Foi muito excelente! Todos me atenderam muito bem, com maior relevância da Regiane, que tem uma energia incrível. Parabéns a todos!",
+    "review_time": "2026-12-22T22:15:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21scVYwSkpRV1IyV1RKaVkxWXdOVll6V1Y5aGQzYxAB",
+    "author_name": "Debora Belmiro",
+    "rating": 5,
+    "review_text": "Atendimento top!<br>Equipe muito boa.<br>Parabéns a todos!",
+    "review_time": "2026-12-22T21:27:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGaVFVRnRhSGMyVVdOSFRFSlFiME5rZUVoWU5IYxAB",
+    "author_name": "WELLINGTON ELIAS",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T21:22:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pocVJUUnpRUzFTVlcxaFJGRkRjMDA1TTFOWExWRRAB",
+    "author_name": "Ninthia Souza",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T21:22:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poUE9YaHplRkZTYWtweU5rTTFXRzlmY2poUFNsRRAB",
+    "author_name": "Pedrão",
+    "rating": 2,
+    "review_text": "Talvez não seja interessante nem para quem é fã de carros esportivos. Ingresso caríssimo. São poucos carros expostos (menos de dez). Um simulador muito ultrapassado e caro. O interessante seria fazer o teste drive, mas o preço assusta, além da grande espera (corre o risco de ter que agendar para o dia seguinte). O carro mais simples, uma porsche, custa 190 reais para dirigir menos de 5 km. O teste drive mais caro deles chega a custar quase R$3.500,00. Só perdi meu tempo lá. Até desisti de voltar no dia seguinte para fazer o teste drive.",
+    "review_time": "2026-12-22T20:58:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4MlJrb3RTRTFOVVZGVmFISlJiMWxNVVhsclgwRRAB",
+    "author_name": "Joyce Cavalcanti",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T20:30:41.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21FdFNWWnFZMmgxVlRkeWIzWlZSbFpUWHpGdFdsRRAB",
+    "author_name": "Luiz Gustavo Freitas",
+    "rating": 5,
+    "review_text": "Muito bom atendimento e experiência recomendo para todos",
+    "review_time": "2026-12-22T20:21:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25jek9GbHlRa1JDVWw4MlQycG9PRjh3T1dWc1RrRRAB",
+    "author_name": "Wendell Andrade",
+    "rating": 4,
+    "review_text": "O atrativo é para um público bem específico,  mas para quem gosta é legal. Eu não sou fã,  apenas vim por ter ganho o ingresso no city tour. Mas para quem gosta o atendimento é bom, pessoas educadas e tem os carros para esbanjar....",
+    "review_time": "2026-12-22T20:13:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOdFlXMVpSR1owTXpGNFJtOXFTbFl3YkU1ZlRrRRAB",
+    "author_name": "thais lopes",
+    "rating": 5,
+    "review_text": "Maravilhoso atendimento, da Valentina",
+    "review_time": "2026-12-22T20:02:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psUFNrbE9iMDFLWlRjeWJ6ZE1iVkJvVUc1dWNYYxAB",
+    "author_name": "Fatima Pinto Carvalho",
+    "rating": 5,
+    "review_text": "Sensacional",
+    "review_time": "2026-12-22T19:54:46.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ONE9XbEpWREk0YVRRMWNrWlVWWEJxZGw4MVZuYxAB",
+    "author_name": "Adelaide Souza",
+    "rating": 5,
+    "review_text": "Ótima",
+    "review_time": "2026-12-22T19:54:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsTE5IbE1UMHh0T0VKVmJHSnRVVFp5VEVkWVQxRRAB",
+    "author_name": "Bruna Trombini",
+    "rating": 5,
+    "review_text": "Regiane ótima atendente, atenciosa e educada.",
+    "review_time": "2026-12-22T19:14:44.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOaVUxSmhiUzA0ZVZSV1YwWnJOR0ptYkZwWlMxRRAB",
+    "author_name": "Giovane Pereira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T19:14:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOUWFuRkhRblZ0YzBkemFUaFFlSFYwV0dzMldHYxAB",
+    "author_name": "Silvano Andreani",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T19:12:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KblQzTkZVRTV1TTNZeVNXTm1VV0ZWVmtOVlQyYxAB",
+    "author_name": "Carolina Sánchez",
+    "rating": 5,
+    "review_text": "Excelente atención, pasamos lindo fue un gran plan sobretodo mi hijo (12Y) disfrutó en grande.<br><br>Lindas fotos y experiencias. Gracias a Gabriel que nos atendió excelente y a Valentina que nos vendió las fotos y nos atendió muy bien",
+    "review_time": "2026-12-22T19:02:06.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21VeFJGSk1Sa0YxZG5Jd1RURkdVbVJTZUdFelJHYxAB",
+    "author_name": "Walexandra Prange",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T17:57:36.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204M1JsTjJaMVJwTVdSTVNHVlpOWFpTT0VWRGNuYxAB",
+    "author_name": "Thiago Rocha",
+    "rating": 5,
+    "review_text": "Foi muito bem atendido.",
+    "review_time": "2026-12-22T17:56:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoeWNqbFJjRzlCV0VGT2NFSkZSVWwyWHpGcVJuYxAB",
+    "author_name": "Cristtiane Britto",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T17:37:52.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxTVpGZFBRM2hXYlRsWUxUQmlRbFZ6UmpKMU0xRRAB",
+    "author_name": "Marcos Alexsandro Neves de Oliveira",
+    "rating": 5,
+    "review_text": "Muito boa",
+    "review_time": "2026-12-22T16:37:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTWExVkJPV054VGtRd2RsZFRiVWR0WDNCbVVWRRAB",
+    "author_name": "Andrea Fernandes",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-22T16:19:15.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xneWMyd3pRVTlTVWprNWFUVnVNMmhTZDFKQ09HYxAB",
     "author_name": "Alan Vitor",
     "rating": 5,
