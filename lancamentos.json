@@ -21938,5 +21938,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-23T03:30:24.934Z",
     "confirmed_at": null
+  },
+  {
+    "id": "14798df4-89b8-4145-b8e2-d5e2d6af372e",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Ninthia Souza",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-23T03:30:56.465Z",
+    "confirmed_at": null
   }
 ]
