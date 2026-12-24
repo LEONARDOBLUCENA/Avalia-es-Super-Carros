@@ -22250,5 +22250,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T20:39:09.959Z",
     "confirmed_at": null
+  },
+  {
+    "id": "fa15b335-3d09-47da-97e8-ee9ee327973f",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "nathalia pires",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T20:39:38.568Z",
+    "confirmed_at": null
   }
 ]
