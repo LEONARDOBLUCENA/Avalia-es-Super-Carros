@@ -20448,11 +20448,11 @@
     "setor": "Fotos",
     "vendedora": "Vitória",
     "cliente_nome_informado": "Jonatan rafael",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kUk9WTjBWbXh4TW5KS1kyRTNORXBRTTJVeldHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-18T23:13:51.490Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:46:22.295Z"
   },
   {
     "id": "3775002c-4960-4079-9c76-4832f59bb567",
