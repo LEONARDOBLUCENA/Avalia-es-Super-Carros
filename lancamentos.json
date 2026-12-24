@@ -22147,5 +22147,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T13:56:15.500Z",
     "confirmed_at": null
+  },
+  {
+    "id": "6bea23e9-4b7a-4c44-a9f3-b905ec68276b",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Leticia Uchoa Cardoso",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T13:58:01.380Z",
+    "confirmed_at": null
   }
 ]
