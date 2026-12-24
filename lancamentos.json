@@ -22048,5 +22048,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T00:59:16.843Z",
     "confirmed_at": null
+  },
+  {
+    "id": "692ccb46-501e-46e1-92d0-9e209be225d7",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "julio cesar",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T00:59:37.607Z",
+    "confirmed_at": null
   }
 ]
