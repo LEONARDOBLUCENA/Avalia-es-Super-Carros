@@ -22184,5 +22184,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T17:35:35.679Z",
     "confirmed_at": null
+  },
+  {
+    "id": "c9fc8998-3ce2-492f-8e38-496fa6cf33f5",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Kevin De Souza Martins",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T17:36:37.639Z",
+    "confirmed_at": null
   }
 ]
