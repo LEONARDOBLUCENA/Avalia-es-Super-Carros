@@ -20679,11 +20679,11 @@
     "setor": "Fotos",
     "vendedora": "Vitória",
     "cliente_nome_informado": "Renato Silva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKZldtdDRXbmhXWW5wcWVXSTBNV3BVT0VKV2RHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T20:22:00.295Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:46:14.346Z"
   },
   {
     "id": "49549d8d-65b3-46df-95fd-7eb99c8385f2",
