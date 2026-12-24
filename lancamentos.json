@@ -21581,11 +21581,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Thaís Tagliarini Ferreira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkemQwdG9hRlI2UkdkSlMzaEhjblJLYmtoS1NFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T15:56:35.968Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:45:29.943Z"
   },
   {
     "id": "7b62fae8-a312-4fa3-8e97-8da2ea11d31f",
