@@ -22283,5 +22283,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T20:40:22.248Z",
     "confirmed_at": null
+  },
+  {
+    "id": "cc48b161-9559-429f-a610-168c370c7d6d",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Federico Quirico",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T20:40:34.696Z",
+    "confirmed_at": null
   }
 ]
