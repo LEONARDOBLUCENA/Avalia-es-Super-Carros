@@ -21924,11 +21924,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Israel Marcos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNdGRrcHdWV1JDTTAxM1VFSnRlRXhNVGpCaFIxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-23T03:29:08.174Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T15:06:41.705Z"
   },
   {
     "id": "aee5f9df-b5b7-46e9-bb23-2305a288c058",
