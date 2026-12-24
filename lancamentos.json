@@ -22125,5 +22125,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T02:05:33.897Z",
     "confirmed_at": null
+  },
+  {
+    "id": "8faa26c3-5fab-4215-9daa-b7d42ea1f9cd",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Kathya Schmitt",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T02:06:23.548Z",
+    "confirmed_at": null
   }
 ]
