@@ -22217,5 +22217,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T20:35:27.341Z",
     "confirmed_at": null
+  },
+  {
+    "id": "19a2c23f-52d1-49ec-878f-e45b74ae0c78",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Fabiana Dieger",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T20:36:06.772Z",
+    "confirmed_at": null
   }
 ]
