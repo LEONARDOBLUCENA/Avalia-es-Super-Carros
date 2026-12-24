@@ -21603,11 +21603,11 @@
     "setor": "Fotos",
     "vendedora": "Vitória",
     "cliente_nome_informado": "Charles G",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsU2FsRktjbk16V0ZBelJHNXdia1UwYVhvemQxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T17:29:20.623Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:47:20.257Z"
   },
   {
     "id": "739cb23e-0c69-4714-8343-08b70beeff77",
