@@ -22043,11 +22043,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "JANIO Batista lucy JUNIOR JUNIOR",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMVltdEJTM0I0UjIwNU1XVmpYM05hUTJWd1kyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T00:59:16.843Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:43:30.659Z"
   },
   {
     "id": "692ccb46-501e-46e1-92d0-9e209be225d7",
