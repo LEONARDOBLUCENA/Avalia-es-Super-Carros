@@ -21352,11 +21352,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Luciane Tavassos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210blJqRTJhWEpKY0RRd1pHdE9TRmh4VjI5ZmVXYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:31:42.378Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T15:07:01.880Z"
   },
   {
     "id": "6536799b-64e5-4556-9798-96116140d7b7",
