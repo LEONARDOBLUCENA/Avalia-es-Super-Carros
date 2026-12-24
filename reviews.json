@@ -1,5 +1,236 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKRlVFOUJOREpaYzJwUlJXZDVNalpaVG10dGIxRRAB",
+    "author_name": "Matheus Pizzi",
+    "rating": 5,
+    "review_text": "Ótima experiência!!",
+    "review_time": "2026-12-24T16:58:38.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wVFozZHdXbHAyYm5KdU4wODBaMWcxYlVNdGIzYxAB",
+    "author_name": "Val Alves",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T16:26:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsM1NGcFVOblJQYVhwd2RYTXlkMU5RYVU1MGIwRRAB",
+    "author_name": "José Luis Delgado",
+    "rating": 1,
+    "review_text": "NO CUMPLEN CON LO QUE VENDEN, LLEGADO EL MOMENTO NO HAY EL CARRO QUE PEDISTE Y TE INTENTAN VENDER OTRO DE MAYOR PRECIO, MUY MALA ATENCIÓN NO LO RECOMIENDO",
+    "review_time": "2026-12-24T16:25:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wdVdscFBlbEZGTUZkNlNtVjJWSFV4UjJOcE9XYxAB",
+    "author_name": "nathalia pires",
+    "rating": 5,
+    "review_text": "Nós amamos o passei, uma experiência top, eu super indico a Lohane fez um pacote top e pegamos as fotos desse momento incrível! ✨",
+    "review_time": "2026-12-24T16:19:05.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OaGEyRlBVMmx6YVRoSmVXZFpOMTltYm1Oc1IyYxAB",
+    "author_name": "Edgar Seabra",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:44:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNd09FbDZSVVJsUmpJNFprVllUVzh0Y2xsblYwRRAB",
+    "author_name": "Felipe Santiago",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:25:09.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWbWNFSnJiV2QyUzFKeWJWSmtVelJzVUVjelQzYxAB",
+    "author_name": "Dielly Nathalia dos Santos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:23:59.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xNk5FWnRWbGt3ZGsxZlIxOXpTRlZpYVVKTmVrRRAB",
+    "author_name": "Guisela Weizenmann",
+    "rating": 2,
+    "review_text": "Indico só pra quem curte muito carro. É fila pra validar o ticket, é fila pra entrar e assistir um vídeo desnecessário em uma sala quente. E depois tem mais fila pra realmente entrar. O passeio de carro é agendado, e tem que ficar numa outra fila pra isso tmb.",
+    "review_time": "2026-12-24T15:09:31.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21NNFVVdHJaM2sxVEVVd1IwUm5SM3BGVG5SSFRsRRAB",
+    "author_name": "Adriano",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:06:06.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsVmVqSnJkMU56V2sxZlRtZDNNM2RmTjJSemExRRAB",
+    "author_name": "Fabiana Dieger",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:05:40.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaMlNtSm5aM05KZUV4U2QwUk1UbVExVldkblJHYxAB",
+    "author_name": "Gabriella Brito",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T14:57:48.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sRlEyVnBNMVJGZGxoV1MxQkhla2RDTUdWTGFtYxAB",
+    "author_name": "Claudia Regina Borba Besen",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T14:56:21.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGSVNuQmpYeTFxUjJwMFZURXpaRnBDY1VaUlMwRRAB",
+    "author_name": "Tatiana Trintinaglia Kuosinski",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T14:30:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaWGRuRnVaRmw2TldSWFJuRnBjRmhhWmxWSFNFRRAB",
+    "author_name": "Flavio Ferreira De Carvalho",
+    "rating": 5,
+    "review_text": "Curtimos muito o passeio ótimo atendimento do início ao fim!",
+    "review_time": "2026-12-24T14:29:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kTU16TnJaR3A0WDBOeVptRlNlWEpaWmtWRGVWRRAB",
+    "author_name": "Eduardo Barbosa",
+    "rating": 5,
+    "review_text": "Otima<br>Pessoal atencioso<br>Todo mundo muito cordial",
+    "review_time": "2026-12-24T14:07:31.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkRGRubEZaMU5KVkhOcFF6ZGliSFYzWVVsVlJtYxAB",
+    "author_name": "Maria concebida Barbosa dos santos",
+    "rating": 5,
+    "review_text": "Amei",
+    "review_time": "2026-12-24T14:02:36.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pObE1EWnZaVkEwWkhsUWR6QTNiWEZTZVROeVNWRRAB",
+    "author_name": "Linélcio Santos",
+    "rating": 5,
+    "review_text": "Muito bom..",
+    "review_time": "2026-12-24T13:23:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ZeE9FWm5lVkJSY2s0eWVGTlJhVFZsVFhoTVRVRRAB",
+    "author_name": "Juan Maldonado Paula",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T13:23:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WM2JuaHFjVlpzYXpkRVZtRjRXRWd3ZVhkWWRsRRAB",
+    "author_name": "Vinicius Lopes",
+    "rating": 5,
+    "review_text": "Muito legal e a parte que vc estar tirando fotos e muito boa para guardar recordação.<br>Nota:1000",
+    "review_time": "2026-12-23T22:07:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SaFRVWkRjM0ZYYzJ0SlNtb3paMDVHZG5wS09WRRAB",
+    "author_name": "Oséias Bessa",
+    "rating": 1,
+    "review_text": "Não gostei. Simuladores não duram muito tempo. Não podemos entrar nos carros, não podemos tirar fotos nos carros, somente fotos deles. Tem poucos carros que ficam cercados por fita que impossibilita de chegar perto dos carros. Não recomendo.",
+    "review_time": "2026-12-23T21:40:23.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SNk5sbHlXSEoxYVZWVk9IcEpSWGN5TUVnMloxRRAB",
+    "author_name": "Bruno Hemann",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-23T21:36:10.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Kc1UwWklZMFF6TVVZM2RURnRaMFkyYkVkc1dHYxAB",
+    "author_name": "Elton",
+    "rating": 5,
+    "review_text": "Sensacional principalmente com o atendimento que recebi da Val",
+    "review_time": "2026-12-23T21:03:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5S1kySk1SblJJVVhkSGJVOXFkRTVyUzNaelMzYxAB",
+    "author_name": "Helena Bitencurt",
+    "rating": 5,
+    "review_text": "Tivemos uma experiência maravilhosa no Super Carros, em Gramado! Nós gostamos muito dos simuladores, o passeio de Camaro amarelo pela avenida e as fotos para guardar de recordação.<br><br>Mas, sem dúvida, o ponto alto foi a volta de Camaro pela avenida! Uma experiência emocionante, divertida e que arrancou muitos sorrisos. Foi um daqueles momentos especiais da viagem que ficam na memória.<br><br>Atendimento muito bom, atrações interessantes e uma experiência que vale a pena conhecer. Recomendamos muito, especialmente para quem viaja com crianças e gosta de carros esportivos!<br><br>Com certeza, foi um dos passeios que nós  mais gostamos em Gramado! 👏🏼",
+    "review_time": "2026-12-23T20:48:27.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKbmJITlBNV1ZWUjFSdVZsYzRkeTB5YUVRMVUxRRAB",
+    "author_name": "Karol Dario",
+    "rating": 5,
+    "review_text": "Amei a experiência.  Ótimo atendimento da Regiane, muito simpática e comunicativa!",
+    "review_time": "2026-12-23T20:02:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prd1JrMDJXblpFVEVWQ2RWQTFaek5hVVd0Q1VsRRAB",
+    "author_name": "Karina Pacheco",
+    "rating": 5,
+    "review_text": "Maravilhoso,os carros lindos e muita coisa pra se ver e fazer adoramos",
+    "review_time": "2026-12-23T19:28:53.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kQlJHNHRSa3cwYVd4TlpsQktMV1pPZUVoMFVYYxAB",
+    "author_name": "Carlos Henrique Pianissola",
+    "rating": 5,
+    "review_text": "Muito bem",
+    "review_time": "2026-12-23T19:09:52.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4VFpGSjNVemh4UjNGTFVtSmpOV3B6WjNsVlYyYxAB",
+    "author_name": "Fabiana Rodrigues Lopes",
+    "rating": 5,
+    "review_text": "Top,maravilhoso",
+    "review_time": "2026-12-23T19:09:10.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Ga1RVbEpTV2hDYVV4TVJFZEpXbko1U0VGcGMyYxAB",
+    "author_name": "Sarah Rodrigues Pianissola",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-23T19:09:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prM0xXeHRWMGxmV1V3M05tcE1ibFJaYW05SlNtYxAB",
+    "author_name": "Kerollayne Carvalho",
+    "rating": 5,
+    "review_text": "Ótimo atendimento",
+    "review_time": "2026-12-23T18:34:54.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCamRpMVJUVTkxVDJ0aVNVWlNhazlKYW1kV1NHYxAB",
+    "author_name": "Gustavo Carvalho",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-23T18:34:33.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210WVEwOU1RblZYTkhGVFZWcG1MWEpaVG5ZMExXYxAB",
+    "author_name": "Celso Cezar",
+    "rating": 5,
+    "review_text": "Experiência muito positiva. Vale a pena!<br>Equipe muito atenciosa em Canela. Um destaque especial para a Renata, que nos atendeu muito bem, e ao Jonh, que foi bastante atencioso com meu filho de 04 anos, apresentando os detalhes da porsche.",
+    "review_time": "2026-12-23T18:22:44.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWM1kxSXRiSGs1YURoMk5tSkRTVUZhWDJJNWRIYxAB",
+    "author_name": "Wolf Wagner",
+    "rating": 2,
+    "review_text": "Experiência péssima. Claro q os carros são interessantes,  o passeio eh bom,  e pra mim foi um sonho realizado.  Mas para por aí. Estão permanentemente te vendendo extras, que mesmo com alguns preços puxados, até entendo.  Mas são invasivos,  insistentes,  constrangedores, a ponto de pra cada item oferecido eu ter que responder 5 vezes que não queria. Ao terminar o passeio , eu nem tinha saído do carro e os fotógrafos já estavam em cima de mim  falando \"olha pra lá,  coloque a mão aqui... \" sendo que sequer me foi perguntado se eu queria. Nem tive a opção de não querer, e ainda os profissionais com uma \"direção de fotografia\" constrangedora pra mim e minha família. Enfim só vá se tem algum modelo que realmente te atraia.",
+    "review_time": "2026-12-23T18:18:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21saGRqUlBjMFJEY1ZKamRWcEZSa3hJVVhWak1rRRAB",
+    "author_name": "Felipe Moura",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-23T17:49:02.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobVFXbEZkelJCYjBNelh5MUpaSFV6Wm5aNWMyYxAB",
     "author_name": "Kathya Schmitt",
     "rating": 5,
@@ -12,6 +243,13 @@
     "rating": 5,
     "review_text": "Gostei muito! Experiência fantástica. Em especial pro Gonçalves e a Valentina!!!",
     "review_time": "2026-12-23T16:43:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wMU1FbHpReTAwVERadGVHMUJPRkl6TVcxSVZsRRAB",
+    "author_name": "vitória posselt",
+    "rating": 5,
+    "review_text": "Perfeita, experiência maravilhosa",
+    "review_time": "2026-12-23T15:53:50.000Z"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVVVXdEVOemROTVVkalYxWkJaVTUyT0hkelVrRRAB",
