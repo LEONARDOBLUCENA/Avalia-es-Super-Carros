@@ -20459,11 +20459,11 @@
     "setor": "Fotos",
     "vendedora": "Vitória",
     "cliente_nome_informado": "Samantta Rodrigues",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCNk0xQmpjRE5uUjBSU2JFMW9hWFZCTW1WMFRtYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-18T23:16:30.050Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:46:33.126Z"
   },
   {
     "id": "c79216d6-ab6c-4f82-b3ff-6e09bed47721",
