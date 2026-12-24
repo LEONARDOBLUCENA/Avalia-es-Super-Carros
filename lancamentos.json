@@ -22228,5 +22228,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T20:36:06.772Z",
     "confirmed_at": null
+  },
+  {
+    "id": "9cba434f-d48d-4468-a09d-6ab5824cb78e",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Dielly Nathalia dos Santos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T20:38:56.323Z",
+    "confirmed_at": null
   }
 ]
