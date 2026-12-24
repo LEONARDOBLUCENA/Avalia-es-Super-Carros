@@ -20736,11 +20736,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Rosangela coelho correia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205cWIyMUNOMWx4TUdOcE4wMDVMVE5KY1hSbE1tYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:20:35.509Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:59:48.102Z"
   },
   {
     "id": "d47f0549-23bb-4d02-a98f-c3e6ad6807e6",
