@@ -22158,5 +22158,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T13:58:01.380Z",
     "confirmed_at": null
+  },
+  {
+    "id": "93d3b7b7-df38-4563-b52b-6662c0ea7836",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Tatiana Trintinaglia Kuosinski",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T14:36:42.499Z",
+    "confirmed_at": null
   }
 ]
