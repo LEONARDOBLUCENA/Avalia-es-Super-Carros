@@ -21636,11 +21636,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "CHEILA CRISTINE APPEL KRAMER",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxNVdWVklialk0VVdSM1UxRmZaM2gwUkZoRlNHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T21:30:12.646Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-24T14:45:19.900Z"
   },
   {
     "id": "78cebf1f-881e-4bb7-8647-15c130098f9a",
