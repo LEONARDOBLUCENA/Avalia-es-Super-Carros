@@ -22173,5 +22173,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T14:36:42.499Z",
     "confirmed_at": null
+  },
+  {
+    "id": "30262c77-f137-429a-98ed-01458b27f719",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Marcella Coelho",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T17:35:35.679Z",
+    "confirmed_at": null
   }
 ]
