@@ -22092,5 +22092,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-24T01:12:13.797Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1ebd3cda-1a94-44c5-a51e-91024150eb91",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Karol Dario",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-24T02:04:44.228Z",
+    "confirmed_at": null
   }
 ]
