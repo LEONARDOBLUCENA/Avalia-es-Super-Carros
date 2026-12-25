@@ -22448,5 +22448,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T23:48:50.216Z",
     "confirmed_at": null
+  },
+  {
+    "id": "bce0ecb4-7865-41df-8c71-b5ea8b054a38",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Walter Pigatin",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T23:50:01.968Z",
+    "confirmed_at": null
   }
 ]
