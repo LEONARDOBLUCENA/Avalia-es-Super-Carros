@@ -22393,5 +22393,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T23:08:57.899Z",
     "confirmed_at": null
+  },
+  {
+    "id": "80ace0e8-afc6-4af7-bb46-a813f9bb10eb",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Pierre Secondo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T23:46:27.010Z",
+    "confirmed_at": null
   }
 ]
