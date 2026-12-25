@@ -1,5 +1,215 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21nMlFWbENTR3BxT1VKaFoyRjBTa3R6UVd4RE9WRRAB",
+    "author_name": "Larissa Sprenger",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T16:45:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oa0xVNHRhbGt5VG05cFgyWmlRM1IwY1ZWcE5sRRAB",
+    "author_name": "Davi de Oliveira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T16:45:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4aWNsbHRSalpNTUZsVlFXZEZRakpwU3pCa1dsRRAB",
+    "author_name": "Bartolomeu Brito",
+    "rating": 5,
+    "review_text": "EXCELENTE atendimento",
+    "review_time": "2026-12-25T16:23:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201RFpGRmpWa0pDUkRkNlFYbDFTVFJqWVZkUExXYxAB",
+    "author_name": "Valdinei Pereira",
+    "rating": 5,
+    "review_text": "Lugar top",
+    "review_time": "2026-12-25T16:12:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVNuUTBjbUp1Y1c5WFdUTlZUbWxYZVhaSFlVRRAB",
+    "author_name": "Matheus Oliveira",
+    "rating": 3,
+    "review_text": "Legal",
+    "review_time": "2026-12-25T15:21:22.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GdWEzQXRWMkkxWjBsTFExbDJVRlpJTFRsc1QxRRAB",
+    "author_name": "Maria Luiza Alves",
+    "rating": 2,
+    "review_text": "",
+    "review_time": "2026-12-25T15:20:58.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CM1RrMTJVbU5TWVRKMWRsbDFUa0Z1WDJaQlNFRRAB",
+    "author_name": "Rodrigo Elias",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T14:36:14.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGUGRreFpOR1JCYzBVemFsWkJZMEl0ZUVwVFNGRRAB",
+    "author_name": "Tomas de Angelo",
+    "rating": 2,
+    "review_text": "1° - Sensação de pagar por algo e parecer que estão te fazendo um favor.<br>2° - Lugar tem 20/30 milhões em carros e não tem um ar condicionado descente. 30°c e nenhum ar funcionando. Bizarro.",
+    "review_time": "2026-12-25T14:32:45.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4TFdURkZaRFU0UkUxbmJVcFhNWHBLWkV0M1JHYxAB",
+    "author_name": "Walter Pigatin",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T14:27:40.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205VmNuUTVhV2QyUXpCdGN6UTJNekp3ZW5WMVprRRAB",
+    "author_name": "Luh Excursões",
+    "rating": 5,
+    "review_text": "Os carros são incríveis e o atendimento excelente!  O instrutor Matheus e a atendente Lohane foram super atenciosos",
+    "review_time": "2026-12-25T14:25:19.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGZlYzTnNkakpIVjBvdFJVdzBXRFJ3VlVaMVdVRRAB",
+    "author_name": "Leide Azevedo",
+    "rating": 1,
+    "review_text": "Em pleno verão, deixaram o ar-condicionado desligado. Ambiente insalubre.",
+    "review_time": "2026-12-25T14:19:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOT1ZVcE5MWFZWVkZOWldHVTVSRkIwU21JM1VGRRAB",
+    "author_name": "Yoscar Fajardo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T14:11:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psM1EwazJWR1pJUm1aalZrOUdVMDlyYUZaelRFRRAB",
+    "author_name": "Flávia Andrade",
+    "rating": 5,
+    "review_text": "Regiane foi maravilhosa no nosso atendimento!!",
+    "review_time": "2026-12-25T14:00:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4bmEzTnRkQzEwV0hSMFVuVnBZWEYxYXpWeExWRRAB",
+    "author_name": "EMERSON DUTRA ACOSTA",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T13:51:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKRFgxZE9jMll0YWpFMlRqSktUMTh0ZFY5TVMyYxAB",
+    "author_name": "O Lopes",
+    "rating": 5,
+    "review_text": "ótimo atendimento, funcionários gentis e atenciosos",
+    "review_time": "2026-12-25T13:35:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s0MmQxWmFhbWMzUWprMlRrTXliamhYUTBFemVsRRAB",
+    "author_name": "Clinica Multiestetica Dra Gabriela Delgado",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-25T13:29:34.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCTlRYbG5ZVlp5YW14cGFWOXhNMWx5WlZveFFYYxAB",
+    "author_name": "Otto",
+    "rating": 1,
+    "review_text": "Foi péssimo , fila para tudo , perde a metade do dia no estabelecimento, lugar quente nao tem lugar para sentar, meia duzia de gente para atender.",
+    "review_time": "2026-12-25T12:22:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2swM1RHOXRaM052UlVKaVdFVmFVVU5sVDJ0S2NFRRAB",
+    "author_name": "Leonardo Eleutério",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T20:48:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMFowNXhVRGRJUlcxRVoyWmFTR0Z1U0VkUGRuYxAB",
+    "author_name": "Guilherme Bueno",
+    "rating": 5,
+    "review_text": "Recomendo demais, ótimo atendimento",
+    "review_time": "2026-12-24T20:10:54.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGUmRIaHpUVEJNTjA1Q2VrNU5hV1U0ZVdsME1XYxAB",
+    "author_name": "Rebeca Bello",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T19:31:51.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcGNWSXhPVll4Vm1KeVRHdzFha1p5VEhkb2MwRRAB",
+    "author_name": "Óticas Fabi",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T19:31:42.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sRFRFaFpXRTlDTm5wNE1sOXRVMHR2TTNCc1dYYxAB",
+    "author_name": "Léo Ribeiro",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T19:28:14.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCa2RVSjNTbTR3UjBsTGVXWlVkREZoV0ZGWVlXYxAB",
+    "author_name": "Natalia Garrido",
+    "rating": 5,
+    "review_text": "Muito bom o atendimento.",
+    "review_time": "2026-12-24T19:28:05.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWUlNHNXdSakJMY0VGMFMxaDJOVmhGTjJkS1ZrRRAB",
+    "author_name": "Larissa Kaylane",
+    "rating": 5,
+    "review_text": "Ótimo atendimento",
+    "review_time": "2026-12-24T19:13:27.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OWFJsaHJZMTlLWjNsVGNubFVVbms1ZWw5WWFrRRAB",
+    "author_name": "Cocão 019",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T19:07:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taWlRFdEhhVk5KTVdGVU1WZHVhVlExVEVweGEwRRAB",
+    "author_name": "Marcos Vilioti",
+    "rating": 5,
+    "review_text": "Lugar top......",
+    "review_time": "2026-12-24T19:02:03.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xacGFHcFdMVmhGTURnNVlUaDJlVTQxWVc4NGJWRRAB",
+    "author_name": "Santiago",
+    "rating": 5,
+    "review_text": "Very good!!",
+    "review_time": "2026-12-24T18:53:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GRE1uTnRNRVZMYlc1NlJqUTBZVmt6V0RWU1VHYxAB",
+    "author_name": "Carlos Eduardo Martinelli (Dudu)",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T17:51:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Sek0yOVNRbWd4T1RjeGNuTkVRekphVWtwRlgzYxAB",
+    "author_name": "Federico Quirico",
+    "rating": 5,
+    "review_text": "Excelente atención",
+    "review_time": "2026-12-24T17:27:18.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xScVNXaDFjV3hCTTNGdGMydG9kVFUyVFMxeFJsRRAB",
+    "author_name": "Aline Bachi",
+    "rating": 5,
+    "review_text": "Muito legal divertido.",
+    "review_time": "2026-12-24T17:13:13.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKRlVFOUJOREpaYzJwUlJXZDVNalpaVG10dGIxRRAB",
     "author_name": "Matheus Pizzi",
     "rating": 5,
@@ -28,6 +238,20 @@
     "review_time": "2026-12-24T16:19:05.000Z"
   },
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GelgxZElUa0ZuTUdKaFdHeFdRbVZTZG10a1ZrRRAB",
+    "author_name": "Daluci Maria Miksza",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T16:00:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5aGRrc3pkV2hSWkVZMFFrbGlWWHBzTjNGclRGRRAB",
+    "author_name": "Lorena Bogáz",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:50:54.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OaGEyRlBVMmx6YVRoSmVXZFpOMTltYm1Oc1IyYxAB",
     "author_name": "Edgar Seabra",
     "rating": 5,
@@ -47,6 +271,13 @@
     "rating": 5,
     "review_text": "",
     "review_time": "2026-12-24T15:23:59.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210eFZVNVhRemRJWWt4TmFHTldaa05qV1RGbGJIYxAB",
+    "author_name": "Matheus De Oliveira Vanjura",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-24T15:23:33.000Z"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xNk5FWnRWbGt3ZGsxZlIxOXpTRlZpYVVKTmVrRRAB",
