@@ -22404,5 +22404,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T23:46:27.010Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5ff3a53b-5220-42c7-87db-7178de09d8bb",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Lucineia Dalleaste",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T23:47:18.005Z",
+    "confirmed_at": null
   }
 ]
