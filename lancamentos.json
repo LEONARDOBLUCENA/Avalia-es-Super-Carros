@@ -22305,5 +22305,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T00:21:15.836Z",
     "confirmed_at": null
+  },
+  {
+    "id": "e41ad07a-3514-4000-a503-743a37fc9b58",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Léo Ribeiro",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T00:21:36.931Z",
+    "confirmed_at": null
   }
 ]
