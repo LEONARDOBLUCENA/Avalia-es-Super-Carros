@@ -22459,5 +22459,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T23:50:01.968Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1666aaf4-dca7-4e6a-bf44-739e4d2686d9",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Flávia andrade",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T23:50:45.809Z",
+    "confirmed_at": null
   }
 ]
