@@ -22338,5 +22338,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T04:25:25.648Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1ed1a545-402e-4ab9-bc2f-84bb1e084772",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Marcos Vilioti",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T04:28:15.931Z",
+    "confirmed_at": null
   }
 ]
