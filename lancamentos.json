@@ -22360,5 +22360,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T23:05:33.795Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2efd9d19-3ec8-4ec6-9a8e-308ef3d2af85",
+    "setor": "Fotos",
+    "vendedora": "Vitória",
+    "cliente_nome_informado": "Matheus Oliveira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T23:05:52.789Z",
+    "confirmed_at": null
   }
 ]
