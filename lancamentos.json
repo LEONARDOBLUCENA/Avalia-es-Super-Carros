@@ -22327,5 +22327,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-25T04:25:17.104Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d3b64540-33c8-4224-8471-ab1d2528702b",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Guilherme Bueno",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-25T04:25:25.648Z",
+    "confirmed_at": null
   }
 ]
