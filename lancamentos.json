@@ -22547,5 +22547,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:09:42.026Z",
     "confirmed_at": null
+  },
+  {
+    "id": "88066b74-0b09-4b84-beaf-036d93799231",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Rebeca Bello",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:10:14.808Z",
+    "confirmed_at": null
   }
 ]
