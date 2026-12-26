@@ -22602,5 +22602,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:35:56.050Z",
     "confirmed_at": null
+  },
+  {
+    "id": "0e7f5990-b668-428b-8cae-74ae80579e6e",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Valdinei Pereira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:40:04.770Z",
+    "confirmed_at": null
   }
 ]
