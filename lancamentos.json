@@ -22657,5 +22657,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:46:09.265Z",
     "confirmed_at": null
+  },
+  {
+    "id": "83a83283-d54a-43bc-9063-bbb1510b0015",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Clinica Multiestetica Dra Gabriela Delgado",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:47:15.841Z",
+    "confirmed_at": null
   }
 ]
