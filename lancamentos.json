@@ -22503,5 +22503,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:07:08.506Z",
     "confirmed_at": null
+  },
+  {
+    "id": "24b1a2b4-94ab-4d98-9e5b-1d74cf138ba5",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Dielly Nathalia dos Santos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:07:53.396Z",
+    "confirmed_at": null
   }
 ]
