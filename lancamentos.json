@@ -22591,5 +22591,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:35:27.271Z",
     "confirmed_at": null
+  },
+  {
+    "id": "0af9a2c6-a40d-4487-be3a-e2657bcd0be5",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Thales Sant’Anna",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:35:56.050Z",
+    "confirmed_at": null
   }
 ]
