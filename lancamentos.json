@@ -22580,5 +22580,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:33:29.604Z",
     "confirmed_at": null
+  },
+  {
+    "id": "71d22d09-a3c5-45e2-a382-9df0de5b13e7",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "João Ferreira Santana",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:35:27.271Z",
+    "confirmed_at": null
   }
 ]
