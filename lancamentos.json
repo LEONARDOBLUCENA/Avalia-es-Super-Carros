@@ -22635,5 +22635,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:42:00.183Z",
     "confirmed_at": null
+  },
+  {
+    "id": "d1a62464-9283-4320-963f-d95df3d258ee",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Carlos Eduardo Martinelli (Dudu)",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:43:36.993Z",
+    "confirmed_at": null
   }
 ]
