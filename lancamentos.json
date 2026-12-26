@@ -22613,5 +22613,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-26T00:40:04.770Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5c95591d-f808-4d7c-9efe-986fdbfe12cf",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Luh Excursões",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-26T00:41:26.739Z",
+    "confirmed_at": null
   }
 ]
