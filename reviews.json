@@ -1,5 +1,82 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psWE5tdGFielJtVTJsU0xUTXpiRFpqTlhGa1QxRRAB",
+    "author_name": "Sephora Albuquerque",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-27T16:37:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Gck5tVmFSMHBaV0dGemVXOTROWGhwV21Sb1pGRRAB",
+    "author_name": "Romeu Borba",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-27T16:36:50.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxTlVHOU1WV2RtWDB0dWRVZzJhMGw1Y1RSQlRXYxAB",
+    "author_name": "zoraide cristina de albuquerque",
+    "rating": 5,
+    "review_text": "Otima experiência no geral, da entrada até a saída é maravilhoso.",
+    "review_time": "2026-12-27T16:32:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWWlYwUTJjSEF5TVVwNlNFSTNMWHBwWVVsS2FYYxAB",
+    "author_name": "Jéssica Fernanda",
+    "rating": 5,
+    "review_text": "Muito interessante e incrível",
+    "review_time": "2026-12-27T13:48:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psV1RFVlRSMlZ4VGxnek5XZEZWVGhEUm1ZM05IYxAB",
+    "author_name": "Arede's Máquinas e equipamentos",
+    "rating": 5,
+    "review_text": "Muito bom 👍",
+    "review_time": "2026-12-27T13:48:17.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSR1RUUlZPSFJCVHpocFdqbFBOVFE0WlVoYVdYYxAB",
+    "author_name": "Tomas Aristeo",
+    "rating": 5,
+    "review_text": "En pocas palabras: recomendado, excelente experiencia!<br><br>Para referencia, maneje el boxter tornasolado de la primer foto, de los más baratos de la parrilla, y aun así en perfecto estado, un sonido excelente y muy bonito.<br><br>Todos los precios y todas las cosas que te dicen que te van a cobrar son verdad, no hay cargos ocultos y tienen buenas promociones.<br><br>Los autos en perfecto estado, hay restricciones porque se anda en vía pública, pero uno se queda con ganas de poder acelerar mucho más, lógico cuando se maneja uno de estos autos, no se que pueden hacer pero estaría bueno tener algún espacio donde se pueda dar un poquito más de gas!!!<br><br>El instructor que me acompañó era muy buena onda, te charlaba y te indicaba todo muy claramente.<br><br>Compramos la promo con simulador, el cual era por 10 minutos y nos dejaron 30. Así que se recontra agradece, muy divertidos los simuladores y el volante tiene mucha fuerza, se siente parecido a manejar un karting en vida real.<br><br>Debería haber un poco más de espacio de espera, para que cuando aguardas estés cómodo.",
+    "review_time": "2026-12-26T23:03:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaR01FMHllbHBEUkZkV2FXVk1SRzVLUW5oQlZWRRAB",
+    "author_name": "Sinap Motos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-26T21:48:12.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prelZrUTBjbkV4Y21KaE5saEdXbGh5YmpsZmFtYxAB",
+    "author_name": "Willian Rodrigues",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-26T21:23:43.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCTVpWWktTSFJUU0dKa1IxRmhiVUppZEdkTFltYxAB",
+    "author_name": "Bruno Santos",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-26T16:39:24.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFNFF6aHhObGx5VTI5WlNVTTJMV1psTFVNMmVHYxAB",
+    "author_name": "Augusto Menezes Crodelino",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-26T16:08:22.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4NVRrdHFXVkJTV21GUk16VnVWRzVmTW5WNlZGRRAB",
+    "author_name": "Amadeu Crodelino",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-26T16:08:12.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT200NVdqRkxlSFJSVW5ab1kxOTBlak4xTVhjMVpIYxAB",
     "author_name": "Tiago Taboga",
     "rating": 5,
@@ -26,6 +103,20 @@
     "rating": 5,
     "review_text": "Otima experiencia",
     "review_time": "2026-12-26T13:49:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WNlNIZExSV1JVWDFRMmVHVlFlbk55TUZWclRWRRAB",
+    "author_name": "Alice Benevenuto",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-26T13:48:47.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toU09ISlJXVTFNY0RWZlRIZzNNSE16UTBoa1RHYxAB",
+    "author_name": "Ju Sal",
+    "rating": 1,
+    "review_text": "Uma merda ! Marido dirigir c/ instrutor ao lado e esposa no banco traseiro.",
+    "review_time": "2026-12-26T13:31:50.000Z"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkUE1WOHRhWGx3ZVRFeVdsWXRNMHBNTFZSb1JGRRAB",
