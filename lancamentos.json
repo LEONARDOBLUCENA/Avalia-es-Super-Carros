@@ -22712,5 +22712,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-27T02:48:06.084Z",
     "confirmed_at": null
+  },
+  {
+    "id": "080415c3-ed49-447d-a01b-9b5bed89e310",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Alice benevenuto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-27T02:48:38.461Z",
+    "confirmed_at": null
   }
 ]
