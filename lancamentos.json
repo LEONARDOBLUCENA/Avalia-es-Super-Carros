@@ -22734,5 +22734,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-27T13:17:46.711Z",
     "confirmed_at": null
+  },
+  {
+    "id": "6797d876-9ae0-43ed-83ba-4e6e190b290a",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "Arede's Máquinas e equipamentos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-27T13:50:15.927Z",
+    "confirmed_at": null
   }
 ]
