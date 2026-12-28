@@ -22943,5 +22943,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:33:02.326Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1d9af110-06df-4a10-9c4c-44e0bb2ced57",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Miriã Borges Ferreira",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:33:51.139Z",
+    "confirmed_at": null
   }
 ]
