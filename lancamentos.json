@@ -22965,5 +22965,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:34:16.757Z",
     "confirmed_at": null
+  },
+  {
+    "id": "561f2f0a-a80c-492b-bdba-847374468802",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Leticia Alves",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:34:34.473Z",
+    "confirmed_at": null
   }
 ]
