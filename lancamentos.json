@@ -22833,5 +22833,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T01:19:07.457Z",
     "confirmed_at": null
+  },
+  {
+    "id": "4cd6ae0c-cc94-4a93-afd4-014556a784b0",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Douglas Klayvert",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T01:19:38.945Z",
+    "confirmed_at": null
   }
 ]
