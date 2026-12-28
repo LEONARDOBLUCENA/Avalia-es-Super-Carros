@@ -22932,5 +22932,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:32:28.166Z",
     "confirmed_at": null
+  },
+  {
+    "id": "afbff9a7-5d1e-404a-a629-5baafb06cccf",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Keyla Tainá",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:33:02.326Z",
+    "confirmed_at": null
   }
 ]
