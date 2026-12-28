@@ -23020,5 +23020,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:37:03.159Z",
     "confirmed_at": null
+  },
+  {
+    "id": "aa80ffc8-02e6-40f8-aba4-56f7bcbbe5f1",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Andrielle Souza",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:37:28.531Z",
+    "confirmed_at": null
   }
 ]
