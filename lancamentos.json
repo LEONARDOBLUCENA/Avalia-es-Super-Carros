@@ -22811,5 +22811,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T01:02:44.677Z",
     "confirmed_at": null
+  },
+  {
+    "id": "cf2c0d59-927a-41f0-88ab-be4e973438e2",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Millene Lirangi",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T01:18:32.215Z",
+    "confirmed_at": null
   }
 ]
