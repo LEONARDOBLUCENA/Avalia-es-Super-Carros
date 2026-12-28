@@ -22976,5 +22976,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:34:34.473Z",
     "confirmed_at": null
+  },
+  {
+    "id": "8e486c63-cb6c-4636-b15b-545a3d47c585",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Kennys Alves",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:35:13.476Z",
+    "confirmed_at": null
   }
 ]
