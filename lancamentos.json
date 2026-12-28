@@ -22789,5 +22789,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T01:01:26.658Z",
     "confirmed_at": null
+  },
+  {
+    "id": "2235d035-0a45-4002-b261-5b23fbcdfe7c",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Sephora Albuquerque",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T01:01:58.739Z",
+    "confirmed_at": null
   }
 ]
