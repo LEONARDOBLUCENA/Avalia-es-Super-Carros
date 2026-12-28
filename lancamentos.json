@@ -22987,5 +22987,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:35:13.476Z",
     "confirmed_at": null
+  },
+  {
+    "id": "44f1b810-c52c-4948-b9ea-f09cd69eacea",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Vivian Maurer Bortolotto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:36:05.658Z",
+    "confirmed_at": null
   }
 ]
