@@ -22822,5 +22822,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T01:18:32.215Z",
     "confirmed_at": null
+  },
+  {
+    "id": "a9b8742b-4e44-483c-9d1e-7c5566334587",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Daniel Carvalho Advogado",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T01:19:07.457Z",
+    "confirmed_at": null
   }
 ]
