@@ -22899,5 +22899,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:30:36.834Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f4eda86f-1d65-4e0e-b835-3adb005105b1",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Eduardo Masetto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:31:29.500Z",
+    "confirmed_at": null
   }
 ]
