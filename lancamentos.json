@@ -22910,5 +22910,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:31:29.500Z",
     "confirmed_at": null
+  },
+  {
+    "id": "4a82990a-55e3-4353-a894-d07caa94ec28",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Alfa drones soluções e imagens",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:32:08.234Z",
+    "confirmed_at": null
   }
 ]
