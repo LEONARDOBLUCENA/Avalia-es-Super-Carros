@@ -23031,5 +23031,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:37:28.531Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1cf374b1-3cc3-406d-ac95-384a68238f87",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "MG",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:38:31.352Z",
+    "confirmed_at": null
   }
 ]
