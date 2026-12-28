@@ -23042,5 +23042,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:38:31.352Z",
     "confirmed_at": null
+  },
+  {
+    "id": "b3d82764-8949-46bc-b0bb-841f9a301eba",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Raphael Cruz",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:39:47.368Z",
+    "confirmed_at": null
   }
 ]
