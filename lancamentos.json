@@ -22921,5 +22921,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:32:08.234Z",
     "confirmed_at": null
+  },
+  {
+    "id": "a340d12f-abbe-4fd5-b451-d0f28497e425",
+    "setor": "Fotos",
+    "vendedora": "Regiane",
+    "cliente_nome_informado": "Matheus Rizzo",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-28T18:32:28.166Z",
+    "confirmed_at": null
   }
 ]
