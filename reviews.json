@@ -1,5 +1,138 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWdlREQlZSMmRYU1dvMVdFVlJaRGxLVlRack9YYxAB",
+    "author_name": "Lorenzo Dumke",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T19:12:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkTWNHdFZXbGRXWjJkRGRYcDFTR1phYUhWaE4yYxAB",
+    "author_name": "karla souza",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T16:27:08.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SbFVuRkJTV05xYzI0eWRWbDBkSE0yY0ZaNGJIYxAB",
+    "author_name": "Leonardo Pereira",
+    "rating": 5,
+    "review_text": "Extraordinário, vale cada um dia na vida ter essa experiência",
+    "review_time": "2026-12-28T16:16:41.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sdVYzQkdRbkJRTVZOdlJXSkhRMjlxY0hocVJYYxAB",
+    "author_name": "Rodrigo De David Bortolotto",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:39:26.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWSFZsVkdaME5NUlVSSFRubE9lR015U1haWE5uYxAB",
+    "author_name": "Vívian Maurer Bortolotto",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:39:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKMVdFTkpjV1pFYVdOalFVRmxWamhsTW5SSVkwRRAB",
+    "author_name": "Letícia Alves",
+    "rating": 5,
+    "review_text": "Ótimo atendimento da Regiane.",
+    "review_time": "2026-12-28T15:29:33.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoNVNrNUZSVTlJZGt3MlRHaDZhVE5MYzBkd2NrRRAB",
+    "author_name": "Kennys Alves",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:29:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Sa1dsSXpVRVJKVVdWMlZUZzNORFpxU3pob05WRRAB",
+    "author_name": "Miriã Borges Ferreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:18:30.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sWmJYTXlWekJVU0ZKWFUyazJiRkZKUzFNeVQxRRAB",
+    "author_name": "Kaua Ferreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:18:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCQ2RrSklUREJYU3kxUmVGTnhXbEZOVG1aeGNFRRAB",
+    "author_name": "Flavia Lopes",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:16:37.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjNVIyUjVhbmxsUlVFMWQweHlWbXAxVlRkMVFYYxAB",
+    "author_name": "Keyla Tainá",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T15:06:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOSVh6bHZkREphU0hSdmVqWkNUMDVLVkRNelNYYxAB",
+    "author_name": "Matheus Rizzo",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T14:48:36.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sbE5WSkVlVkZtZUVOdU9ITjZkMkkwVTJWVWNWRRAB",
+    "author_name": "Documentos Rauber",
+    "rating": 5,
+    "review_text": "Excelente experiência",
+    "review_time": "2026-12-28T14:27:55.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SRkxVdFRYMWhFYjJkaFNuQlpNalE0YWpSd1ZWRRAB",
+    "author_name": "Alfa Drones Soluções e Imagens",
+    "rating": 5,
+    "review_text": "Perfeita experiência",
+    "review_time": "2026-12-28T13:54:14.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMVNqWmtSSGhrV2xwVGFHTjFkMlozZG10VFVHYxAB",
+    "author_name": "EDUARDO MASETTO",
+    "rating": 5,
+    "review_text": "Um sonho realizado!!! Sensacional 👏🏻👏🏻👏🏻",
+    "review_time": "2026-12-28T13:27:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2swMGVVeG9NMEk0VnpaNVlXMUlNekJuYkU1U1pGRRAB",
+    "author_name": "Vip Salgaderia E Hamburgueria",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T13:26:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoRE5FVkVZVkZyYzBsaWMzQllOM2hEYmpnMVIyYxAB",
+    "author_name": "Lucas Batista",
+    "rating": 3,
+    "review_text": "",
+    "review_time": "2026-12-28T09:45:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3d1IxOURXVU56VVRCQ1N5MHhRemN6Y2pVNWRVRRAB",
+    "author_name": "Douglas Klayvert",
+    "rating": 5,
+    "review_text": "Experiência Incrível, sonho realizado",
+    "review_time": "2026-12-27T19:41:29.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twUlJuazViRVZRYXpGc1dtRTRWR3R6WkY5RFRrRRAB",
+    "author_name": "Giselly Deyvany",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-27T18:19:33.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psWE5tdGFielJtVTJsU0xUTXpiRFpqTlhGa1QxRRAB",
     "author_name": "Sephora Albuquerque",
     "rating": 5,
@@ -19,6 +152,34 @@
     "rating": 5,
     "review_text": "Otima experiência no geral, da entrada até a saída é maravilhoso.",
     "review_time": "2026-12-27T16:32:56.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGMVNFZHRhVVZpVTFwdFVEVm1TRmhvTm5kVlFWRRAB",
+    "author_name": "Carolayne Ferreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-27T15:18:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Jelh6VTFURlJXVVU5a05VdFVkMHRFWWkxV1dYYxAB",
+    "author_name": "Andre Luiz",
+    "rating": 5,
+    "review_text": "Foi bacana e diferente.",
+    "review_time": "2026-12-27T15:17:48.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCc1FUVmhhbHBQZWpreFoxWjJSVk4zVUZndGJXYxAB",
+    "author_name": "Millene Lirangi",
+    "rating": 5,
+    "review_text": "Experiência maravilhosa , super indico e voltarei com certeza",
+    "review_time": "2026-12-27T15:02:31.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOeGNWQm9aV0pyTmxjMFZrOVJabE5FTlVOdFowRRAB",
+    "author_name": "Daniel Carvalho Advogado",
+    "rating": 5,
+    "review_text": "Excelente experiência. Recomendo",
+    "review_time": "2026-12-27T15:02:20.000Z"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWWlYwUTJjSEF5TVVwNlNFSTNMWHBwWVVsS2FYYxAB",
