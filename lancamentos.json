@@ -23075,5 +23075,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-29T13:28:33.098Z",
     "confirmed_at": null
+  },
+  {
+    "id": "7c65a65c-cc00-44de-858a-9d614b5660d9",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "zoraide cristina de albuquerque",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-29T13:30:22.914Z",
+    "confirmed_at": null
   }
 ]
