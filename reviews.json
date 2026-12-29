@@ -1,10 +1,108 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CZlpHNXZORGhEYUVaRloxQm9aRUo0TVVZek1sRRAB",
+    "author_name": "Matheus Vanini",
+    "rating": 5,
+    "review_text": "Muito boa, atendente informou proativamente sobre o local de fila, explicou muito bem, e foi super solicita com as duvidas",
+    "review_time": "2026-12-29T15:54:22.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paUGFFSlBSVXM0ZG1FNFpqWlphVEJFYmpkRk5XYxAB",
+    "author_name": "Leandro Hirano",
+    "rating": 2,
+    "review_text": "O passeio de carro foi muito legal e a venda do vídeo também correu bem. O que decepcionou foi a venda das fotos: a atendente foi mal-educada e se recusou a informar o valor do pacote antes de começarmos a ver as fotos. Quem vende um produto tem que informar o preço — é direito do consumidor saber o valor antes de decidir, e não depois de já ter visto as fotos. Fica o registro para que a empresa reveja esse atendimento, porque a experiência do passeio merece um fechamento à altura.",
+    "review_time": "2026-12-29T15:08:38.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KS01VOUJMVXhDTTNkRmNpMUVRVzVYZUcwMU4xRRAB",
+    "author_name": "Wallace Oliveira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-29T14:44:11.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ST2JHNUVSM2hSY21oU01qbFBaMmxLVXpWb09VRRAB",
+    "author_name": "Osorio Mendes",
+    "rating": 5,
+    "review_text": "Excelente",
+    "review_time": "2026-12-29T13:01:49.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGdmRWOUxjMXBKVVZnMWJuQjNNVWhYWDBWdFgxRRAB",
+    "author_name": "Emerson Silva",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-29T11:57:04.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0MlFXbGpNRnBOWlZjdFl6Wk1kRlJOTmxKeGRHYxAB",
+    "author_name": "Mingui Manucci",
+    "rating": 5,
+    "review_text": "Hermoso lugar.<br>Una decoración nunca vista",
+    "review_time": "2026-12-29T11:30:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxalZXNVVXV0ZPV0c1NVFUVlRjbVphYW5aUVVIYxAB",
+    "author_name": "Lorenzo Algarve Dalla Costa",
+    "rating": 5,
+    "review_text": "Adorei dirigir os super carros, no início, achei meio chato os funcionários tentando empurrar a todo custo alguma promocao/desconto mas depois que faz a parte inicial voce aproveita bem, conhece modelos que nao vem para o Brasil tão facilmente e ate dirige alguns.<br><br>Recomendo reservar antes, ou chegar bem cedo pois caso pegue transito o passeio fica um pouco mais desagradável.<br><br>O passeio gira em torno de 10km em via publica, voce pode ir de carona ou dirigindo. Optar por ir dirigindo um instrutor vai com voce para auxiliar, dar as instruções.<br><br>Recomendo levar dinheiro físico pois eles tem uma máquina de lembrancinhas que so aceita dinheiro e eles nao trocam pix ou crédito.",
+    "review_time": "2026-12-29T05:53:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tObVNtTkRVRkJ2WjIwM1ZVdHhURzB0TFVGZk9YYxAB",
+    "author_name": "Bruno Xavier",
+    "rating": 1,
+    "review_text": "Nao recomendo. Preço alto e simuladores sem graca.  Em Gramado existem opcoes melhores.",
+    "review_time": "2026-12-28T21:06:48.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xjeGIzaDZaM2hTVGtOSldHazFYemR0Y0RBMVJtYxAB",
+    "author_name": "Marcia Muths Oliveira",
+    "rating": 2,
+    "review_text": "Fomos com uma criança de 11 anos que queria participar do simulador. Perguntamos qual o indicado para a idade e por ser a primeira vez, claro que indicaram o mais caro que durou 5min e o menino não conseguiu jogar pois o volante era muito duro até para um adulto e a altura não adequada. Tentamos questionar e fomos atendidos com indiferença.",
+    "review_time": "2026-12-28T21:01:03.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGYVF6ZE1NbEpKWWxsNGExUnlVV2xDVGxGcE5uYxAB",
+    "author_name": "helber Barreto",
+    "rating": 5,
+    "review_text": "Espetacular",
+    "review_time": "2026-12-28T20:43:39.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWdlREQlZSMmRYU1dvMVdFVlJaRGxLVlRack9YYxAB",
     "author_name": "Lorenzo Dumke",
     "rating": 5,
     "review_text": "",
     "review_time": "2026-12-28T19:12:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjNWNsRndNRmxRTVRkUWVVeGtValY1WVdONGNFRRAB",
+    "author_name": "Emanuelle Dutra",
+    "rating": 5,
+    "review_text": "Maravilhoso ótimo atendimento, melhor funcionária",
+    "review_time": "2026-12-28T18:14:23.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsbmEydGxabVJDTW1OaWFYZzBlRGxPTVVFNVVIYxAB",
+    "author_name": "MG",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-28T18:13:54.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paNFdWbHRTV0UyVFRWRVFrcDFhMjB5U0dwYVZIYxAB",
+    "author_name": "Raphael Cruz",
+    "rating": 5,
+    "review_text": "Fui atendido pela Regiane , excelente vendedora , a melhor do super carros !<br>Muito bom serviço , prestativa , paciente e atenciosa , super recomendo !",
+    "review_time": "2026-12-28T18:13:50.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205MFFVUXRWbUoyVEhCT2JtTnhhR1pxZVdsTVZGRRAB",
+    "author_name": "andrielle souza",
+    "rating": 5,
+    "review_text": "Excelente atendimento pela Regiane, paciente e atenciosa no atendimento.",
+    "review_time": "2026-12-28T18:11:47.000Z"
   },
   {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkTWNHdFZXbGRXWjJkRGRYcDFTR1phYUhWaE4yYxAB",
