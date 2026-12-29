@@ -23064,5 +23064,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-28T18:40:50.869Z",
     "confirmed_at": null
+  },
+  {
+    "id": "da8eec7c-08d0-4943-83a0-080b75414206",
+    "setor": "Fotos",
+    "vendedora": "Indianara",
+    "cliente_nome_informado": "karla souza",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-29T13:28:33.098Z",
+    "confirmed_at": null
   }
 ]
