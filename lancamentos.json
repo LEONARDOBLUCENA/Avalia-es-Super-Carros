@@ -22690,11 +22690,13 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Emerson Mendes",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-27T01:26:53.905Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-30T16:11:09.438Z",
+    "rejected_review_id": null
   },
   {
     "id": "cde24ce1-cbbe-48e2-bc5d-27c7679e5ecc",
