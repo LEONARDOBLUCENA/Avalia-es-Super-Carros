@@ -20657,11 +20657,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Flávio Gomes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sweWRtMTNTVFJuY2pWb1RTMTVZbUV3Tm1Jd1ptYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T18:51:35.101Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:30:18.256Z"
   },
   {
     "id": "b500545a-33b9-476f-8a08-3c31b69d2ddc",
