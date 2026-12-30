@@ -22134,11 +22134,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Gustavo Carvalho",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCamRpMVJUVTkxVDJ0aVNVWlNhazlKYW1kV1NHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T02:05:33.897Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:59:59.062Z"
   },
   {
     "id": "8faa26c3-5fab-4215-9daa-b7d42ea1f9cd",
