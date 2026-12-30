@@ -21213,11 +21213,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Gustavo Rubens",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210V1ZWZG1ka3hhV25wMk1rNWhibU5zTW10MlduYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T17:37:46.038Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:25:33.638Z"
   },
   {
     "id": "1080573b-8235-4ac8-b15d-02a0469329d9",
