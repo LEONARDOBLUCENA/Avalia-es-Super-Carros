@@ -21701,11 +21701,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Thiago Augusto da Silva marques",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0a1FYaEZRVkZNUnpkclRuaE1NMHhOT0hWeGMzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T23:33:00.214Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:35:23.570Z"
   },
   {
     "id": "1b750de2-4ce6-4712-a3a8-a856b1f94cbc",
