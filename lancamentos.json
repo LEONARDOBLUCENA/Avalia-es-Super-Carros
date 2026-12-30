@@ -22635,11 +22635,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luh Excursões",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205VmNuUTVhV2QyUXpCdGN6UTJNekp3ZW5WMVprRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-26T00:41:26.739Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:09:37.940Z"
   },
   {
     "id": "9f68561e-d5e8-4a86-89c0-449668e7d9c6",
