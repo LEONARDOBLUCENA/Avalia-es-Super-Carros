@@ -20771,11 +20771,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Nelson U.M",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21VNVRFSmhSRU5JWVZKYVJWVlZVRWRpY214ak9WRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:22:34.402Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:30:45.275Z"
   },
   {
     "id": "46ccfd91-4e81-47c5-a987-64ba81e3f055",
