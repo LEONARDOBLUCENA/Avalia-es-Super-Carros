@@ -22246,11 +22246,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Dielly Nathalia dos Santos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWbWNFSnJiV2QyUzFKeWJWSmtVelJzVUVjelQzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T20:38:56.323Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:01:57.388Z"
   },
   {
     "id": "f9919790-eacb-49c8-a948-bfb3a220096e",
