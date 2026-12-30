@@ -21943,11 +21943,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Wellington Elias",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGaVFVRnRhSGMyVVdOSFRFSlFiME5rZUVoWU5IYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-23T03:30:24.934Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:52:45.104Z"
   },
   {
     "id": "14798df4-89b8-4145-b8e2-d5e2d6af372e",
