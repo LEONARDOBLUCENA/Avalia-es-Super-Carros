@@ -21046,11 +21046,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "Rafael Perez",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psdFF6VXRaREZEVFRWbFRVaDRPVTlHWlRKclIzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T14:03:15.026Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:49:10.704Z"
   },
   {
     "id": "9ae5d611-1762-4de7-a78b-96cba6684075",
