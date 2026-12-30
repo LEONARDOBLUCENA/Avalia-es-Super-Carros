@@ -21327,11 +21327,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Christian dos Santos",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210NFVESTBORVJ2YnpGSFRHc3daMjV3VDNkVk9FRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:30:08.005Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:29:46.960Z"
   },
   {
     "id": "18a2779b-f8f5-4f87-bef0-c8b7db841373",
