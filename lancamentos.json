@@ -22044,11 +22044,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Janio Junior",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVNU56TlNSVkp1U3kxelVsQkZibUY0YVZsUFEyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T00:58:38.257Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:58:34.228Z"
   },
   {
     "id": "465893a3-ec86-4b66-b60c-14cc8ff07129",
