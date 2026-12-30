@@ -20881,11 +20881,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "George wagles lima lopes Lopes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0WWRUVmxZbVJmWVVkRlJGSkNaSEJTY2s1S1JWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:27:21.589Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:32:37.011Z"
   },
   {
     "id": "38c66e23-4b77-4605-84e9-25edea1aac7e",
