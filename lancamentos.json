@@ -20914,11 +20914,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "André Recker",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twdE0wRmhVVVZxUTJsSFNGWlJiVFJLU2xjM04wRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T04:06:59.812Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:33:54.252Z"
   },
   {
     "id": "9072441e-45ea-4385-b81a-de801187981a",
