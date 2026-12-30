@@ -22422,11 +22422,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Lucineia Dalleaste",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aSVNqUkxZMGhpVjFjMlNrOWlibDgyT1c1aVIxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-25T23:47:18.005Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:05:11.667Z"
   },
   {
     "id": "6948eab1-c986-467e-873e-998ad12d4430",
