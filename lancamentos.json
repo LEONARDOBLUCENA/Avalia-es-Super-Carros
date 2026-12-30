@@ -21635,11 +21635,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Lucas Kramer",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toUmJEaFliVFJoTFdnemFUQkNVQzEyUjNSdk9FRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T21:29:36.674Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:34:28.088Z"
   },
   {
     "id": "0151a53e-060e-42df-a652-a6b4023bbcac",
