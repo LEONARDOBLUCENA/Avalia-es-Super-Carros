@@ -20837,11 +20837,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Alexia silva oliveira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KWllVVlBVbFJWVTBObU5UQXhlbkpJTXpWaGVuYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:24:47.548Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:31:53.977Z"
   },
   {
     "id": "d2dfc956-8df0-4cd1-af33-7629a6bb885e",
