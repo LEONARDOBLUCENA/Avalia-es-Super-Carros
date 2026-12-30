@@ -22602,11 +22602,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "João Ferreira Santana",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTVQxVlJXRlk1VlRkYVlrODVXRkF0Wm00eFRtYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-26T00:35:27.271Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:08:51.293Z"
   },
   {
     "id": "0af9a2c6-a40d-4487-be3a-e2657bcd0be5",
