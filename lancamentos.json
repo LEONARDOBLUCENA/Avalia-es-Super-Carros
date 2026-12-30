@@ -22101,11 +22101,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Andrezza Medeiros",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WMVNHVXlTV0pZYm1sQ2MyOU5YMDFJZGxjMU1sRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T01:12:13.797Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:59:23.505Z"
   },
   {
     "id": "1ebd3cda-1a94-44c5-a51e-91024150eb91",
