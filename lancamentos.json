@@ -22624,11 +22624,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Valdinei Pereira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201RFpGRmpWa0pDUkRkNlFYbDFTVFJqWVZkUExXYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-26T00:40:04.770Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:09:28.042Z"
   },
   {
     "id": "5c95591d-f808-4d7c-9efe-986fdbfe12cf",
