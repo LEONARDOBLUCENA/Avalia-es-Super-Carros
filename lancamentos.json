@@ -22846,11 +22846,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Daniel Carvalho Advogado",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOeGNWQm9aV0pyTmxjMFZrOVJabE5FTlVOdFowRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T01:19:07.457Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:35:42.752Z"
   },
   {
     "id": "4cd6ae0c-cc94-4a93-afd4-014556a784b0",
