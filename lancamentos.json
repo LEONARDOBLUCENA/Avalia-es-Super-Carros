@@ -21013,11 +21013,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Marcello Paiva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210eVowMXdhVVpLU1ROU1JUZEdNMWhaUkVOc1dGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T12:27:18.214Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:48:41.456Z"
   },
   {
     "id": "1396fec4-7297-4b65-a274-68aa3eaa2bd7",
