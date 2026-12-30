@@ -22345,11 +22345,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Guilherme Bueno",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMFowNXhVRGRJUlcxRVoyWmFTR0Z1U0VkUGRuYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-25T04:25:25.648Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:03:37.670Z"
   },
   {
     "id": "1ed1a545-402e-4ab9-bc2f-84bb1e084772",
