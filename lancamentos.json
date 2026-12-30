@@ -20947,11 +20947,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Antonio Augusto",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WRU5Fc3hjbG8xZEY5TE5GWk9ZVGw2TmtFME4zYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T11:43:02.239Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:34:46.313Z"
   },
   {
     "id": "f359b78c-fda1-4a18-976f-6847bea24819",
