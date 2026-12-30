@@ -23050,11 +23050,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Andrielle Souza",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205MFFVUXRWbUoyVEhCT2JtTnhhR1pxZVdsTVZGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T18:37:28.531Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:45:26.735Z"
   },
   {
     "id": "1cf374b1-3cc3-406d-ac95-384a68238f87",
