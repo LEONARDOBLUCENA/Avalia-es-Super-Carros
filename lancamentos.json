@@ -21371,11 +21371,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Talia Silva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwSmJIaGxkSEpwUldKblRVSkVUamxFWWxNM1dsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:32:31.137Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:30:19.020Z"
   },
   {
     "id": "65f16481-e55c-4038-9519-a28c22035e40",
