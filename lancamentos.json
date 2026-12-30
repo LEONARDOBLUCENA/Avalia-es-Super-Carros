@@ -21103,11 +21103,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Pedro Henrique Maia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0TVMxOWpNUzF5TlVsdE1rZG9jbE5MU25oQ2IwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T14:37:20.456Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:59:17.143Z"
   },
   {
     "id": "09080d39-7e5d-4760-8002-5e398f4b3814",
