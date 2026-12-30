@@ -20859,11 +20859,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Maria laura maffei martins",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sT2EyRkhPVUZvUzFWclEzUkZTM1JUTFdKWmQwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:25:53.463Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:32:15.081Z"
   },
   {
     "id": "d3ab9885-01fb-48a0-8ada-bcc357c147e3",
