@@ -22813,11 +22813,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Sephora Albuquerque",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psWE5tdGFielJtVTJsU0xUTXpiRFpqTlhGa1QxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T01:01:58.739Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:34:37.028Z"
   },
   {
     "id": "66b80e3d-4bda-4b13-b1a1-7b7e507a1bf0",
