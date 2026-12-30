@@ -22200,11 +22200,13 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Kevin De Souza Martins",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-24T17:36:37.639Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-30T16:01:15.987Z",
+    "rejected_review_id": null
   },
   {
     "id": "97fac407-413c-4d9d-a12a-ce066c72d26d",
