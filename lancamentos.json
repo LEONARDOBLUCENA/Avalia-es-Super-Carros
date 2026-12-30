@@ -22000,11 +22000,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Kayann Martins",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsbGFUTTVaRUZCT1ZKc2NsWXRVMWhNU1ZWT1lXYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-23T12:01:39.433Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:54:06.856Z"
   },
   {
     "id": "bc000f2e-2a91-414d-a7e0-e1f9d9791ad3",
