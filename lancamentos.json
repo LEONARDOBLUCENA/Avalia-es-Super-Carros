@@ -20492,11 +20492,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Ricardo Lisboa Prates",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pJek5IVlBjVjlNZW1wdmVVNDVWbnBsYVVsMVEzYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T13:46:20.088Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:27:06.427Z"
   },
   {
     "id": "a8672628-c519-42d7-a932-e87eeebd2170",
