@@ -21602,11 +21602,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Ester Raposo",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210R1dqVnNSamx5TW1wdFUxWkxhMjFOYm5WSlFtYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T17:22:54.427Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:34:15.566Z"
   },
   {
     "id": "02527491-1a84-43ec-bbae-ee93d5cb2f7b",
