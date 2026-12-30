@@ -22962,11 +22962,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Keyla Tainá",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjNVIyUjVhbmxsUlVFMWQweHlWbXAxVlRkMVFYYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T18:33:02.326Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:43:26.002Z"
   },
   {
     "id": "1d9af110-06df-4a10-9c4c-44e0bb2ced57",
