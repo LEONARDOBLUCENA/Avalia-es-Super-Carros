@@ -21965,11 +21965,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Bruna trombini",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsTE5IbE1UMHh0T0VKVmJHSnRVVFp5VEVkWVQxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-23T03:31:26.047Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:53:22.360Z"
   },
   {
     "id": "003a9fc9-3e65-4a8d-b8d2-df112349cc79",
