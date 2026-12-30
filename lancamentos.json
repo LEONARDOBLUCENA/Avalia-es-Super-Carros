@@ -21558,11 +21558,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "André Vieira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoUFVXcEViV2xuTjBad1VXTjNaRlZaT1dkaVQxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T13:47:15.870Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:33:42.179Z"
   },
   {
     "id": "f8683c0b-4d8c-48e1-9090-ab5281c3bf1a",
