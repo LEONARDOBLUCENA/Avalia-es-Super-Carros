@@ -21481,11 +21481,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Michelly Moreno",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w4eVExcDBPRWN6Ykd0MFkyTnNNVUpuTVc1S2RVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:39:33.163Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:32:26.508Z"
   },
   {
     "id": "0841891c-fec5-4341-a9ec-3f3b2e71dce4",
