@@ -21147,11 +21147,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Janot vicentine",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GMFpGa3hWRUpLUmsxV1VqSjZTMnRrYzJSVWQyYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T15:38:54.833Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:24:37.616Z"
   },
   {
     "id": "089c120c-d626-4e15-91e3-d9361f920df1",
