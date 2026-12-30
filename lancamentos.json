@@ -20815,11 +20815,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Luiz assis",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210ZmNtSTBXR1V3VlhGSFdXSmhaRmhOZFhKNWNVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:23:36.819Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:31:33.676Z"
   },
   {
     "id": "1ed9f3f1-5603-42b1-aaec-7be6676e1982",
