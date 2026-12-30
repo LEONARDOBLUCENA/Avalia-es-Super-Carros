@@ -21125,11 +21125,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Felipe Wobeto",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWMmNscFhXa1JCVEZSU1FVWTBRa05LY3pKbVoxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T14:44:12.394Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:59:36.823Z"
   },
   {
     "id": "fb7a7c3b-d502-4f35-baa9-dfa04ed8f9b9",
