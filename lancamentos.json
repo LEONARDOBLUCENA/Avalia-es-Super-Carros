@@ -20503,11 +20503,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Arthur Welter",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kSmRHWXhUVmhVV2xwS1YwRlBUemxWZGpKaGRWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T13:48:55.759Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:27:45.805Z"
   },
   {
     "id": "1aeb8b32-41c4-4b56-97f8-91b53b36c6ce",
