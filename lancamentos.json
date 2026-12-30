@@ -22668,11 +22668,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Felipe Santiago",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tNd09FbDZSVVJsUmpJNFprVllUVzh0Y2xsblYwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-26T00:46:09.265Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:10:11.969Z"
   },
   {
     "id": "83a83283-d54a-43bc-9063-bbb1510b0015",
