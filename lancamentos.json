@@ -22802,11 +22802,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Romeu borba",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Gck5tVmFSMHBaV0dGemVXOTROWGhwV21Sb1pGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T01:01:26.658Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:34:24.572Z"
   },
   {
     "id": "2235d035-0a45-4002-b261-5b23fbcdfe7c",
