@@ -22466,11 +22466,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Walter Pigatin",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4TFdURkZaRFU0UkUxbmJVcFhNWHBLWkV0M1JHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-25T23:50:01.968Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:06:09.075Z"
   },
   {
     "id": "1666aaf4-dca7-4e6a-bf44-739e4d2686d9",
