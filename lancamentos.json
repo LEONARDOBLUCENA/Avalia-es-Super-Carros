@@ -22995,11 +22995,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Leticia Alves",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKMVdFTkpjV1pFYVdOalFVRmxWamhsTW5SSVkwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T18:34:34.473Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:44:16.375Z"
   },
   {
     "id": "8e486c63-cb6c-4636-b15b-545a3d47c585",
