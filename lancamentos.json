@@ -20624,11 +20624,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Rafael Ribeiro",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twVk1rdG1kMms0Ym1odFduRXhWVFpOVVVwTFVWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T14:18:57.322Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:29:58.192Z"
   },
   {
     "id": "d6b013fb-3e2a-4986-9320-570ad356c07b",
