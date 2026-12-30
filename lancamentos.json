@@ -22477,11 +22477,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Flávia andrade",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psM1EwazJWR1pJUm1aalZrOUdVMDlyYUZaelRFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-25T23:50:45.809Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:06:18.425Z"
   },
   {
     "id": "b8bdc880-08bf-48d3-b99b-900bddff01a2",
