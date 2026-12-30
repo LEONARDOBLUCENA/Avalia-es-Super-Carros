@@ -22613,11 +22613,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Thales Sant’Anna",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ocGVEVkxaVlJFZWxNd09GUmhWbFJvY1U5NWFVRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-26T00:35:56.050Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:09:18.216Z"
   },
   {
     "id": "0e7f5990-b668-428b-8cae-74ae80579e6e",
