@@ -20826,11 +20826,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Rafael lariloran",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w4eVJHaFhNVEJIV21aNlYyWnpNakpTUzI5aE1IYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:24:08.929Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:31:44.324Z"
   },
   {
     "id": "eeee3849-e022-4519-92f6-142ca17cfbc5",
