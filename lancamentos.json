@@ -20991,11 +20991,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Samuel Kitamura",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkWk0zVXRjMnMwU0dwbFEzUnNWV2hhVkRSdE1IYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T12:16:18.990Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:48:21.979Z"
   },
   {
     "id": "28ae4e45-84b7-4834-9f0a-cd03b9166a2d",
