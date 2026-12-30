@@ -20969,11 +20969,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Ana Paula Fonseca",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsT1FuQXljRWt0VlV3MloyUnJkbmxmTTNsT2ExRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T12:14:32.848Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:48:00.297Z"
   },
   {
     "id": "532434cc-9233-4f2c-9fae-9a9585da5a60",
