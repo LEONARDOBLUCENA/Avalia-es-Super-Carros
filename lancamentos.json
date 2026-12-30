@@ -22090,11 +22090,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Iago Chaves Soares",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFeVVWaDRNME5HWWxGTk5rSnRPRXB5VTNjM1lsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T01:09:57.716Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:59:12.841Z"
   },
   {
     "id": "1600767b-b010-44b4-bd05-c0ca3781a19c",
