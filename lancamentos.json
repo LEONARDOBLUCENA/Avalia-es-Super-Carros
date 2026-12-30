@@ -22257,11 +22257,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Lorena Bogáz",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5aGRrc3pkV2hSWkVZMFFrbGlWWHBzTjNGclRGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T20:39:09.959Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:02:07.761Z"
   },
   {
     "id": "fa15b335-3d09-47da-97e8-ee9ee327973f",
