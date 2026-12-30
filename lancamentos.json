@@ -23017,11 +23017,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Vivian Maurer Bortolotto",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWSFZsVkdaME5NUlVSSFRubE9lR015U1haWE5uYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T18:36:05.658Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:44:47.749Z"
   },
   {
     "id": "57a73b3b-528b-4669-8037-3a1426f579fd",
