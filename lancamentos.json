@@ -20870,11 +20870,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Natali teixeira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJeFUyaEJWVjloTUZONk5IVkZUM0JoYTFoUldIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T01:26:27.901Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:32:26.931Z"
   },
   {
     "id": "6e7f01ec-2899-4a1a-8c3a-b029073b9a16",
