@@ -20613,11 +20613,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Joao Geraldo Garcia",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twdlNVZG9Oa2wzYzBkcmNFd3pVbVpwU0dKRVZtYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T13:59:26.709Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:29:43.015Z"
   },
   {
     "id": "05f48e41-36ac-4db6-982a-767034a005b1",
