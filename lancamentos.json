@@ -22156,11 +22156,11 @@
     "setor": "Fotos",
     "vendedora": "Indianara",
     "cliente_nome_informado": "Kevin De Souza Martins",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toc2QyRkRYMEpEYWxGNmMzbHBVVTluYXpaRVdWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T13:56:15.500Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:00:21.669Z"
   },
   {
     "id": "6bea23e9-4b7a-4c44-a9f3-b905ec68276b",
