@@ -21547,11 +21547,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Rafael Do Rosário",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKblJtSmpSVU5MVFhsWk9WRlBXakF3VVRKT1pWRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:59:08.172Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:33:31.743Z"
   },
   {
     "id": "b24247a0-ee90-4e9e-9f4e-f691517b2446",
