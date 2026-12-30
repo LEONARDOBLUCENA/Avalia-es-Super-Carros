@@ -21404,11 +21404,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Isadora Vianna",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SlNXaFhRMmhoVDJKNVVVbDBTbGhXZW1WeWRIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:35:24.717Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:30:58.852Z"
   },
   {
     "id": "e2c252d9-8869-48ec-bdc1-4c5ea256c7cd",
