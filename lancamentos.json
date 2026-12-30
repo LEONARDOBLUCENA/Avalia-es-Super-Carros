@@ -21092,11 +21092,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Bruno Gervasi",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5UGRqTjRiRk5wUmpSa1l6RTNZbE5XTUdwMFNFRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T14:37:00.020Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:59:03.761Z"
   },
   {
     "id": "da9ef832-2efa-45de-a114-db643bdc07ce",
