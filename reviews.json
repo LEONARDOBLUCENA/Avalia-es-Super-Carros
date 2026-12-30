@@ -1,5 +1,89 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGeWRTMHhRVTFrUzFKWmMwUlpZbm93VFZaSU1XYxAB",
+    "author_name": "Isael Ghnó",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-30T16:29:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoYVRWUmFXVFZOVUhSU1ZIRklWRWs0VDBoSU1YYxAB",
+    "author_name": "Tania Soares",
+    "rating": 5,
+    "review_text": "Passeio maravilhoso, atendimento excelente de todos os funcionários!!!!",
+    "review_time": "2026-12-30T13:59:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5VFZEWlZSMmxJTFVRdGR5MVRSSGxoZGxseU1FRRAB",
+    "author_name": "Tiago Barbosa",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-30T13:58:28.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkMU5GUnZjbVIwYWs1ek1saHhWRFJzTVRZNWRIYxAB",
+    "author_name": "Deborah Emmanoelle",
+    "rating": 2,
+    "review_text": "Achei que deixou muito a desejar. Inclusive,  foi o unico local em gramado que não teve um bom atendimento... infelizmente, a funcionária que atende quando a gente tira as fotos foi totalmente mal educada quando fizemos uma pergunta.  Pagamos para entrar e conhecer os veículos e lá dentro da sala, super quente e sem ninguém para fazer questão do atendimento.",
+    "review_time": "2026-12-30T11:23:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMWFVVjNlazFGTVY5aVRuWmZWRVptT0VKWFQyYxAB",
+    "author_name": "Luiz Gustavo",
+    "rating": 1,
+    "review_text": "Não vale a pena o ingresso, nem o passeio, muitos carros estão velhos e mal cuidados, arranhados e sujos, deveria ser um crime cuidarem tão mal assim, fora que os carros estão lotados de adesivos da loja estragando toda a aparência do carro, além disso vários carros divulgados ainda na página já foram vendidos como o Supra ou não estão mais lá disponíveis com a desculpa de “estarem em revisão” no qual nunca voltam. O mais ridícula é: Você não é permitido tirar foto dos carros mais potentes, somente com os fotógrafos deles, nos quais te cobram quase 200 reais por 8 fotos. O outro estabelecimento deles já faliu e esse está indo para o mesmo rumo, fui mal tratado, o lugar é uma bagunça e você nem sequer pode tirar fotos. Fique na rua vendo os carros sairem e terá uma experiência melhor do que pagando para entrar nessa desgraça.",
+    "review_time": "2026-12-30T02:35:55.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGRFJYYzRibDlqWm0xR1lVZHdhbWR0ZFdsVlVFRRAB",
+    "author_name": "Lucas Delric",
+    "rating": 4,
+    "review_text": "Experiência bacana, acho que a disposição do showroom não favorece  muito porém da pra aproveitar bastante",
+    "review_time": "2026-12-30T02:19:13.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214d2RXbzVkbVZ0VFZaaVZrdDNNM0pUTFZWcFgzYxAB",
+    "author_name": "Maercio Silva Jr",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-29T20:09:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21FdFNISmlSMVEwYmtaZllXSkNPVmROT1VkSE5VRRAB",
+    "author_name": "David Almeida",
+    "rating": 1,
+    "review_text": "Não recomendo, foi muito frustrante, o instrutor foi muito chato, não deixa acelerar, nem passar de 60 por hora, vc dirige em uma avenida cheia de trânsito, ele teve coragem de falar pra eu não acelerar de uma vez q poderia estragar a embreagem, e o carro estava no modo econômico, já tive mais emoção dirigindo um fusca, foi como ir em uma churrascaria com fome e só poder comer alface. Esperei o ano todo pra dirigir um super esportivo, gastei mais e mil reais pra nada. Vou me lembrar disso pro resto da vida como uma grande decepção. Sem contar o pessoal o tempo todo tentando te vender upgrade de tudo, fotos a 35 reais cada, video por 50, simulador q vc ganha é fixo, sem graça, aí pra fazer o legal tem que pagar mais 80 ou 100 reais, quando estava na fila ouvi um funcionário falando \"tenho q vender 8 mil por dia se não tô ferrado\".",
+    "review_time": "2026-12-29T19:10:35.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2todFgxaFpVWE55TVdkTVNVbzFRbFpOT0dGU1pHYxAB",
+    "author_name": "Rogério Câmara",
+    "rating": 5,
+    "review_text": "Inesquecível.",
+    "review_time": "2026-12-29T18:51:23.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xacWEzWmFhamRDV21WeVJVbHFTVnBtTlVNeWJGRRAB",
+    "author_name": "Caio Victor",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-29T18:47:16.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OUFpteGxlV1p4Y2xSd1NrbHRNRzVOVEY4dGEyYxAB",
+    "author_name": "Gabrielle Gapski",
+    "rating": 3,
+    "review_text": "",
+    "review_time": "2026-12-29T18:24:39.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kweFZ6bHFRVlZhYm5abVRsQXhOa2xsTjFWeWNXYxAB",
+    "author_name": "Marco Aurélio Grassi Giaconi",
+    "rating": 2,
+    "review_text": "o monitor passou alguem na nossa frente no simulador e muita demora no passeio dos carros (bem acima do que falaram na entrada)",
+    "review_time": "2026-12-29T17:53:06.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CZlpHNXZORGhEYUVaRloxQm9aRUo0TVVZek1sRRAB",
     "author_name": "Matheus Vanini",
     "rating": 5,
