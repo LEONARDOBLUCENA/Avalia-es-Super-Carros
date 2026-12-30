@@ -20580,11 +20580,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "cleyton knof",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poaVVHbFhkVlYxZUROd2JESTNaemd3Y0VSMlowRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-19T13:54:30.134Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:29:10.921Z"
   },
   {
     "id": "e0c8bdaa-14e3-4887-bb17-a75ae83715ce",
