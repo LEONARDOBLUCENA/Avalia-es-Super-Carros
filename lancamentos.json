@@ -21136,11 +21136,11 @@
     "setor": "Fotos",
     "vendedora": "Mayara",
     "cliente_nome_informado": "João Pedro epifanio nonato",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KQlp6QjZZVWxTYW1wdE1GUnVaRlpMV0V4MlMxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T15:00:19.175Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:59:47.128Z"
   },
   {
     "id": "42d24240-9d10-4abd-95c1-4675d548f34e",
