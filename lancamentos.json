@@ -20936,11 +20936,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "o Zini",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sSVdrWnNkMmN5YTBsUk5XdEdPRkY2Tm5nMGJIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-20T11:42:43.808Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T14:34:21.724Z"
   },
   {
     "id": "2417c185-c605-42b6-a4ce-2414e74a4239",
