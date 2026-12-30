@@ -22022,11 +22022,11 @@
     "setor": "Fotos",
     "vendedora": "Vitória",
     "cliente_nome_informado": "vitória posselt",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wMU1FbHpReTAwVERadGVHMUJPRkl6TVcxSVZsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-23T23:05:33.102Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:54:17.764Z"
   },
   {
     "id": "f00fc099-52a4-4bc6-ba40-da562b5fbd84",
