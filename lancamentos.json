@@ -21079,11 +21079,13 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Mauri Gervasi gervasi",
-    "status": "pendente",
+    "status": "rejeitado",
     "review_id": null,
     "mes_referencia": null,
     "created_at": "2026-12-20T14:36:47.248Z",
-    "confirmed_at": null
+    "confirmed_at": null,
+    "rejected_at": "2026-12-30T14:57:33.418Z",
+    "rejected_review_id": null
   },
   {
     "id": "f7a81168-4ee1-4bb2-80e7-b58500ed9b4c",
