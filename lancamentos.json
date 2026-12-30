@@ -22033,11 +22033,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Vinicius Lopes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WM2JuaHFjVlpzYXpkRVZtRjRXRWd3ZVhkWWRsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-24T00:54:08.592Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:54:27.110Z"
   },
   {
     "id": "dea00493-849f-44e7-b035-4f02fb7fc99b",
