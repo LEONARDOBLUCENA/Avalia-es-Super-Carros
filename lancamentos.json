@@ -21437,11 +21437,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Klauber Barros",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5cVVWZG1kVlowZW1ONFNIZE9kbkIxYmtsNlZsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-21T00:37:43.083Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:31:32.873Z"
   },
   {
     "id": "ab33226a-b48e-41a5-be31-0672fe5305b4",
