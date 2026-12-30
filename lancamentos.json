@@ -23061,11 +23061,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "MG",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsbmEydGxabVJDTW1OaWFYZzBlRGxPTVVFNVVIYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-28T18:38:31.352Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T16:46:18.905Z"
   },
   {
     "id": "b3d82764-8949-46bc-b0bb-841f9a301eba",
