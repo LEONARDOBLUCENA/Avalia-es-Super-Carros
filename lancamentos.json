@@ -21976,11 +21976,11 @@
     "setor": "Fotos",
     "vendedora": "Regiane",
     "cliente_nome_informado": "Giovane pereira",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOaVUxSmhiUzA0ZVZSV1YwWnJOR0ptYkZwWlMxRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-23T03:31:59.113Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:53:34.756Z"
   },
   {
     "id": "aa4ee02d-8ec6-4383-bfa3-4d391f5d9008",
