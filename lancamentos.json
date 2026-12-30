@@ -21822,11 +21822,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Estacione Park",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xc2JEQTRWazl3TWxRNVpERkhWemxzYUd0d2JuYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2026-12-22T19:55:00.951Z",
-    "confirmed_at": null
+    "confirmed_at": "2026-12-30T15:41:28.252Z"
   },
   {
     "id": "9df4e49e-09ad-4362-8fc5-5667d59a1429",
