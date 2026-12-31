@@ -23165,5 +23165,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-31T18:54:17.889Z",
     "confirmed_at": null
+  },
+  {
+    "id": "8266e8bf-52fb-4074-a838-feb73441f941",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Emerson Silva",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-31T18:54:36.539Z",
+    "confirmed_at": null
   }
 ]
