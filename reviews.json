@@ -1,5 +1,68 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkb05IVnBSV2RuYjFCQ1FWRmlkV1V5TUdJMk9IYxAB",
+    "author_name": "carla britomed",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-31T17:38:01.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSNldsUkpNa3RZYXpoeWRFbHpWV1Y0VGxONk9FRRAB",
+    "author_name": "Matheus William",
+    "rating": 5,
+    "review_text": "Perfeito, atendimento ótimo e carros incríveis!",
+    "review_time": "2026-12-31T17:27:15.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGRkxYazRkVGR6T0hJd04wdGFTbFl3Tm5acWEwRRAB",
+    "author_name": "Lucas Padilha",
+    "rating": 4,
+    "review_text": "",
+    "review_time": "2026-12-31T15:59:25.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGMFowNWxjbHBRT0VGNkxXZHFXV1pRT0dST1VsRRAB",
+    "author_name": "Katharine Emidio",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-31T15:41:12.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsNmVHaGhhREJ5V1hSRlIySkhha2w0VVV0cFQxRRAB",
+    "author_name": "Renata Ferreira",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-31T15:34:41.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWaGNGZ3RURGhuWW5sRVJURjZZV05aUjJod1MyYxAB",
+    "author_name": "Nathalia Oliveira",
+    "rating": 5,
+    "review_text": "Foi muito boa, pessoal super atencioso!!",
+    "review_time": "2026-12-31T14:54:36.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oRFYzaHdOV2xrUjFCblJEbG9RV2M0Ykc1clFrRRAB",
+    "author_name": "DevPlayCode",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-31T14:54:36.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4NVJGUkZiMjlQZEZaaGRERklRM0oxWTJ0Qk4yYxAB",
+    "author_name": "Jonathan Marketing",
+    "rating": 2,
+    "review_text": "Fui mas não fiquei feliz eu peguei um instrutor que não deixava eu sentir o carro eu só dei um passeio não senti o carro me senti decepcionado poxa podia deixar acelerar se for pra andar por andar não compensa e andei com um carro turbo ainda pra sentir",
+    "review_time": "2026-12-30T22:49:57.000Z"
+  },
+  {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsSFYyNDJjVmQzYzBVME5rbEhRMHhHVTJVd2NrRRAB",
+    "author_name": "ALLEC DE MENEZES FONSECA",
+    "rating": 5,
+    "review_text": "",
+    "review_time": "2026-12-30T17:55:17.000Z"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGeWRTMHhRVTFrUzFKWmMwUlpZbm93VFZaSU1XYxAB",
     "author_name": "Isael Ghnó",
     "rating": 5,
