@@ -23154,5 +23154,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-31T18:54:05.051Z",
     "confirmed_at": null
+  },
+  {
+    "id": "01614a5b-56d1-44e2-bb59-7f397d47542b",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "halber Barreto",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-31T18:54:17.889Z",
+    "confirmed_at": null
   }
 ]
