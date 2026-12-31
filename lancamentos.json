@@ -23121,5 +23121,16 @@
     "mes_referencia": null,
     "created_at": "2026-12-31T18:51:55.463Z",
     "confirmed_at": null
+  },
+  {
+    "id": "5e009d1a-d8f9-42d9-9697-64e2445fa59a",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Bruno Santos",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2026-12-31T18:52:02.559Z",
+    "confirmed_at": null
   }
 ]
