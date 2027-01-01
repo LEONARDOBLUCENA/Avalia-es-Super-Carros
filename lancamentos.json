@@ -23209,5 +23209,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-01T04:13:24.819Z",
     "confirmed_at": null
+  },
+  {
+    "id": "4ed11cb3-4d0e-46f1-ae83-3e4e302c6fe7",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "carla britomed",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-01T04:13:59.797Z",
+    "confirmed_at": null
   }
 ]
