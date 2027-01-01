@@ -23220,5 +23220,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-01T04:13:59.797Z",
     "confirmed_at": null
+  },
+  {
+    "id": "acd9e6db-db7a-4bd4-bd8d-55d58569d603",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Karen Lopes",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-01T04:14:22.701Z",
+    "confirmed_at": null
   }
 ]
