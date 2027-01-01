@@ -23253,5 +23253,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-01T04:15:09.177Z",
     "confirmed_at": null
+  },
+  {
+    "id": "f212d82a-0f09-4031-b30e-9036b42f0ae8",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Rogério Câmara",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-01T04:17:07.657Z",
+    "confirmed_at": null
   }
 ]
