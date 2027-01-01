@@ -23242,5 +23242,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-01T04:14:45.595Z",
     "confirmed_at": null
+  },
+  {
+    "id": "3c793d4c-6ac5-4702-ac4b-9230cf834600",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Zenildo Junior Soares",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-01T04:15:09.177Z",
+    "confirmed_at": null
   }
 ]
