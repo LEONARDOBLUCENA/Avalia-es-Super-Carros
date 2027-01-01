@@ -23187,5 +23187,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-01T04:12:42.396Z",
     "confirmed_at": null
+  },
+  {
+    "id": "21fe7869-cdd3-41f3-b28d-883658e452eb",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Katharine Emidio",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-01T04:13:13.688Z",
+    "confirmed_at": null
   }
 ]
