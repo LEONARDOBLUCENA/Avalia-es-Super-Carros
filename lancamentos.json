@@ -23261,11 +23261,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Rogério Câmara",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2todFgxaFpVWE55TVdkTVNVbzFRbFpOT0dGU1pHYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2027-01-01T04:17:07.657Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:57:10.942Z"
   },
   {
     "id": "81a30c72-06b4-459d-9e64-b7e47b872128",
