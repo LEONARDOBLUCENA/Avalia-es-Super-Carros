@@ -23316,11 +23316,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Lívia Fernanda Bento da Silva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GeGMySmpRMU5sU3pkdFNsUkpOakJYVVhWSmMzYxAB",
+    "mes_referencia": "2027-01",
     "created_at": "2027-01-02T02:06:19.356Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:58:10.595Z"
   },
   {
     "id": "1d4e4993-0130-4d0f-8f99-6474b8b9ce98",
