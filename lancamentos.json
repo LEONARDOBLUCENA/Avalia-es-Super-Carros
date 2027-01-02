@@ -23349,11 +23349,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Biomédico Tailan Fróes",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twMFgxTkJXRGxPT0Rack1XcFVTM2hFTTFCQmJuYxAB",
+    "mes_referencia": "2027-01",
     "created_at": "2027-01-02T02:07:28.906Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:58:46.028Z"
   },
   {
     "id": "ef645578-24f3-4fb9-bf4f-098d5bf54006",
