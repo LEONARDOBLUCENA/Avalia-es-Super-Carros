@@ -23327,11 +23327,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Breno Vilela",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSMGRGZ3RaSEZVZVVkMU4wRnRWa1JPYUc1bWJsRRAB",
+    "mes_referencia": "2027-01",
     "created_at": "2027-01-02T02:06:35.628Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:58:22.438Z"
   },
   {
     "id": "fa9a82a6-e989-43c5-aed1-38f47257e8ab",
