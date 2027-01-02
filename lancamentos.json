@@ -23275,5 +23275,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-01T04:17:28.862Z",
     "confirmed_at": null
+  },
+  {
+    "id": "8d8c24a4-9280-4827-8edd-937f692f3629",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Santiago Misa",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-02T02:05:08.549Z",
+    "confirmed_at": null
   }
 ]
