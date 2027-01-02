@@ -23206,11 +23206,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Lucas Padilha",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGRkxYazRkVGR6T0hJd04wdGFTbFl3Tm5acWEwRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2027-01-01T04:13:24.819Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:56:12.858Z"
   },
   {
     "id": "4ed11cb3-4d0e-46f1-ae83-3e4e302c6fe7",
