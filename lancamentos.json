@@ -23330,5 +23330,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-02T02:06:35.628Z",
     "confirmed_at": null
+  },
+  {
+    "id": "fa9a82a6-e989-43c5-aed1-38f47257e8ab",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "diego marques",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-02T02:07:10.275Z",
+    "confirmed_at": null
   }
 ]
