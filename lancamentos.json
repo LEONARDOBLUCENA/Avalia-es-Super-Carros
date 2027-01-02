@@ -23272,11 +23272,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Caio Victor",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xacWEzWmFhamRDV21WeVJVbHFTVnBtTlVNeWJGRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2027-01-01T04:17:28.862Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:57:21.673Z"
   },
   {
     "id": "8d8c24a4-9280-4827-8edd-937f692f3629",
