@@ -23360,10 +23360,10 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Luis Guilherme Silva",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZMk5tbzVTMk42VW1odVYxSk9OblZQYWtndFdsRRAB",
+    "mes_referencia": "2027-01",
     "created_at": "2027-01-02T02:07:49.916Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:58:56.377Z"
   }
 ]
