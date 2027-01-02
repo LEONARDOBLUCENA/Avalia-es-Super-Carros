@@ -23294,11 +23294,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Marisa",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kVVowUllUR3hyYnpsNFdEWlhia1ZLUW1kU1MxRRAB",
+    "mes_referencia": "2027-01",
     "created_at": "2027-01-02T02:05:15.209Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:57:47.121Z"
   },
   {
     "id": "697989c6-b004-4f86-b9bf-d103cc842e0b",
