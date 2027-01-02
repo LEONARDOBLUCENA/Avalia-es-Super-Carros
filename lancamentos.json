@@ -23286,5 +23286,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-02T02:05:08.549Z",
     "confirmed_at": null
+  },
+  {
+    "id": "766accb1-9f13-4c9c-91f1-ad8521748ea4",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Marisa",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-02T02:05:15.209Z",
+    "confirmed_at": null
   }
 ]
