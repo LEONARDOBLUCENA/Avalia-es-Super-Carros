@@ -23195,11 +23195,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Katharine Emidio",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGMFowNWxjbHBRT0VGNkxXZHFXV1pRT0dST1VsRRAB",
+    "mes_referencia": "2026-12",
     "created_at": "2027-01-01T04:13:13.688Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:56:02.699Z"
   },
   {
     "id": "2cb9d797-84c9-4297-b2f1-08130dc26fdb",
