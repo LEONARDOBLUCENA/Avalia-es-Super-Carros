@@ -23250,11 +23250,11 @@
     "setor": "Fotos",
     "vendedora": "Lohane",
     "cliente_nome_informado": "Zenildo Junior Soares",
-    "status": "pendente",
-    "review_id": null,
-    "mes_referencia": null,
+    "status": "confirmado",
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSUU5scG5ZVFJJUmkxVlYyZDVjMU40WTI1NU5HYxAB",
+    "mes_referencia": "2026-12",
     "created_at": "2027-01-01T04:15:09.177Z",
-    "confirmed_at": null
+    "confirmed_at": "2027-01-02T20:56:54.906Z"
   },
   {
     "id": "f212d82a-0f09-4031-b30e-9036b42f0ae8",
