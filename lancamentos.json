@@ -23319,5 +23319,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-02T02:06:19.356Z",
     "confirmed_at": null
+  },
+  {
+    "id": "1d4e4993-0130-4d0f-8f99-6474b8b9ce98",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Breno Vilela",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-02T02:06:35.628Z",
+    "confirmed_at": null
   }
 ]
