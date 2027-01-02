@@ -23308,5 +23308,16 @@
     "mes_referencia": null,
     "created_at": "2027-01-02T02:05:40.081Z",
     "confirmed_at": null
+  },
+  {
+    "id": "a64942bb-cb5e-46b1-b1a9-8cd4b4766a46",
+    "setor": "Fotos",
+    "vendedora": "Lohane",
+    "cliente_nome_informado": "Lívia Fernanda Bento da Silva",
+    "status": "pendente",
+    "review_id": null,
+    "mes_referencia": null,
+    "created_at": "2027-01-02T02:06:19.356Z",
+    "confirmed_at": null
   }
 ]
